@@ -34,16 +34,16 @@
       },
       {
         "fighter1": {
-          "name": "Serghei Spivac (Polar Bear)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/e2f6b2769aaedd6c",
-          "division_ranking": "10"
+          "name": "Luke Riley",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/b1de86d835638319",
+          "division_ranking": ""
         },
         "fighter2": {
-          "name": "Mario Pinto",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/39d309957c5c210d",
-          "division_ranking": "10"
+          "name": "Gabriel Santos (Mosquitinho)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f2f140ce7532e327",
+          "division_ranking": ""
         },
-        "weightClass": "Heavyweight",
+        "weightClass": "Featherweight",
         "scheduledRounds": 3
       },
       {
@@ -90,20 +90,6 @@
       },
       {
         "fighter1": {
-          "name": "Bruno Silva (Bulldog)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/294aa73dbf37d281",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Jafel Filho (Pastor)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/65adf3856c4d9256",
-          "division_ranking": ""
-        },
-        "weightClass": "Flyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
           "name": "Uran Satybaldiev (Gorilla)",
           "ufcstats_url": "http://ufcstats.com/fighter-details/02f484417a6fa69d",
           "division_ranking": ""
@@ -114,48 +100,6 @@
           "division_ranking": ""
         },
         "weightClass": "Light Heavyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Marco Tulio (Matuto)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/9384e71bca6c409d",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "JunYong Park (The Iron Turtle)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/285ae0b4a68221f4",
-          "division_ranking": ""
-        },
-        "weightClass": "Middleweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Pavel Andrusca",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/93f9c19ae41d2a97",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Mahammadali Osmanli (The Ineffable)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/2bbdbc925f4323ac",
-          "division_ranking": ""
-        },
-        "weightClass": "Bantamweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Modestino Rodrigues",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/48e43b65f7838878",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Matthieu Duclos",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/ec322adbabbfa6e7",
-          "division_ranking": ""
-        },
-        "weightClass": "Middleweight",
         "scheduledRounds": 3
       },
       {
@@ -174,20 +118,6 @@
       },
       {
         "fighter1": {
-          "name": "Luke Riley",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/b1de86d835638319",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Gabriel Santos (Mosquitinho)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/f2f140ce7532e327",
-          "division_ranking": ""
-        },
-        "weightClass": "Featherweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
           "name": "Mateusz Rebecki",
           "ufcstats_url": "http://ufcstats.com/fighter-details/849c5d9979df5357",
           "division_ranking": ""
@@ -198,6 +128,76 @@
           "division_ranking": ""
         },
         "weightClass": "Lightweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Modestino Rodrigues",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/48e43b65f7838878",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Matthieu Duclos",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/ec322adbabbfa6e7",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Bruno Silva (Bulldog)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/294aa73dbf37d281",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Jafel Filho (Pastor)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/65adf3856c4d9256",
+          "division_ranking": ""
+        },
+        "weightClass": "Flyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Pavel Andrusca",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/93f9c19ae41d2a97",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Mahammadali Osmanli (The Ineffable)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/2bbdbc925f4323ac",
+          "division_ranking": ""
+        },
+        "weightClass": "Bantamweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Marco Tulio (Matuto)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/9384e71bca6c409d",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "JunYong Park (The Iron Turtle)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/285ae0b4a68221f4",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Anvarbek Daniyalbekov",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/859e0dafd04fe1ca",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Robert Bryczek",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f96856f9d69fd7e4",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
         "scheduledRounds": 3
       }
     ],
@@ -319,6 +319,34 @@
           "division_ranking": ""
         },
         "weightClass": "Flyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Chase Hooper (The Dream)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/971246648e162f0d",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Chris Padilla (Taco)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/06626b6287e1ae1e",
+          "division_ranking": ""
+        },
+        "weightClass": "Lightweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Chris Gutierrez (El Guapo)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/45f0cc9d18f35137",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Cody Haddon",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/8e6654e9f0461b8f",
+          "division_ranking": ""
+        },
+        "weightClass": "Bantamweight",
         "scheduledRounds": 3
       }
     ],
@@ -534,6 +562,146 @@
         },
         "weightClass": "Welterweight",
         "scheduledRounds": 5
+      },
+      {
+        "fighter1": {
+          "name": "Pat Sabatini",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/b8bbdeff718dbb7d",
+          "division_ranking": "13"
+        },
+        "fighter2": {
+          "name": "Vinicius Oliveira (LokDog)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/18d01f7f8338ae72",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Neil Magny (The Haitian Sensation)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/84b3e7d38f2d2ec5",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Daniil Donchenko",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/70dd69b6a703257e",
+          "division_ranking": ""
+        },
+        "weightClass": "Welterweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Azamat Bekoev (Iron)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/3bc3f60b21cddc6a",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Eric McConico",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/9508cc6184cb2450",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Yadier del Valle (The Cuban Problem)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/70380ccdc81915b8",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Ezra Elliott",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/b852ad2b35354fcb",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Trent Miller",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/2b6a37a97541a4fd",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Nick Klein (Blue Collar)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/7eaa5e31c2dd86aa",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Ramon Taveras (The Savage)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/c5ccd878231c5407",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Roman Gabriel Puga",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/44f95ae20a6238e5",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Jamall Emmers (Pretty Boy)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/e00a3dee329a51f7",
+          "division_ranking": "13"
+        },
+        "fighter2": {
+          "name": "Ramiro Jimenez",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/1c02b964466c10e4",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Anna Melisano (Bandana)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/40a7ec5d1ad6ffa8",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Marina Spasic (Maki Beki)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/5847c1a960bb23af",
+          "division_ranking": ""
+        },
+        "weightClass": "Women's Strawweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Ty Miller (Thriller)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/0859524157a19045",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Christopher Alvidrez",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f4abf9aeda861283",
+          "division_ranking": ""
+        },
+        "weightClass": "Welterweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Smilla Sundell",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/b6a871a01c66438a",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Melissa Mullins (No Mess)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/bd532e9a2b93870c",
+          "division_ranking": ""
+        },
+        "weightClass": "Women's Bantamweight",
+        "scheduledRounds": 3
       }
     ],
     "ufcEventId": 1354,
