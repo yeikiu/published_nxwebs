@@ -1,0 +1,139 @@
+# Fight-Radar
+
+> Free UFC fight analysis: the Radar's pre-fight picks (winner, method and duration) for every upcoming UFC card, a public track record of those picks, side-by-side fighter comparisons with radar charts, and a free picks game against the Radar and other fans. In English, Spanish, Portuguese and French.
+
+The Radar is Fight-Radar's prediction model, built on public UFC fight statistics. It does not call every fight: when the data is too thin or the matchup too close, it makes no pick. Picks are published before each event and graded against the official result afterwards. For information and entertainment only; not betting advice.
+
+Section pages live behind "#" and need JavaScript to render. The .html and .json links below work without it.
+
+**The Radar's pre-fight picks**
+
+Published on 2026-11-29, before these events. Once an event has taken place, its graded picks move to the track record.
+
+**UFC Fight Night: Adesanya vs. Magomedov (2026-12-05, Riyadh, Riyadh, Saudi Arabia)**
+
+- Israel Adesanya vs Shara Magomedov (Middleweight, 5 rounds): winner Shara Magomedov; method Decision; duration OVER 2.5 rounds
+- Ian Machado Garry vs Yaroslav Amosov (Welterweight, 3 rounds): winner Ian Machado Garry; method KO/TKO; duration OVER 1.5 rounds
+- Luke Riley vs Gabriel Santos (Featherweight, 3 rounds): winner Luke Riley; method KO/TKO; duration OVER 1.5 rounds
+- Levan Chokheli vs Islam Dulatov (Welterweight, 3 rounds): method KO/TKO
+- Mairon Santos vs Akbar Abdullaev (Lightweight, 3 rounds): no pick
+- Magomed Tuchalov vs Ion Cutelaba (Light Heavyweight, 3 rounds): winner Magomed Tuchalov; method Submission
+- Uran Satybaldiev vs Ivan Gnizditskiy (Light Heavyweight, 3 rounds): no pick
+- Abdul Hussein vs Hecher Sosa (Bantamweight, 3 rounds): winner Abdul Hussein; method Submission; duration OVER 1.5 rounds
+- Mateusz Rebecki vs Elves Brener (Lightweight, 3 rounds): winner Elves Brener; method Decision; duration OVER 1.5 rounds
+- Modestino Rodrigues vs Matthieu Duclos (Middleweight, 3 rounds): no pick
+- Bruno Silva vs Jafel Filho (Flyweight, 3 rounds): winner Jafel Filho; method KO/TKO; duration OVER 1.5 rounds
+- Pavel Andrusca vs Mahammadali Osmanli (Bantamweight, 3 rounds): winner Pavel Andrusca; duration OVER 1.5 rounds
+- Marco Tulio vs JunYong Park (Middleweight, 3 rounds): winner Marco Tulio; method KO/TKO; duration OVER 1.5 rounds
+- Anvarbek Daniyalbekov vs Robert Bryczek (Middleweight, 3 rounds): no pick
+
+**UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
+
+- Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes; duration OVER 2.5 rounds
+- Alex Pereira vs Sergei Pavlovich (Heavyweight, 3 rounds): winner Sergei Pavlovich; method KO/TKO; duration OVER 1.5 rounds
+- Brandon Moreno vs Charles Johnson (Flyweight, 3 rounds): winner Brandon Moreno; method Decision; duration OVER 1.5 rounds
+- Damian Pinas vs Baisangur Susurkaev (Middleweight, 3 rounds): winner Damian Pinas; method KO/TKO; duration OVER 1.5 rounds
+- Kyler Phillips vs Ethyn Ewing (Bantamweight, 3 rounds): winner Ethyn Ewing; method Decision; duration OVER 1.5 rounds
+- Quentin Pasley vs Junior Tafa (Light Heavyweight, 3 rounds): no pick
+- Jacqueline Cavalcanti vs Michelle Montague (Women's Bantamweight, 3 rounds): winner Jacqueline Cavalcanti; method Decision; duration OVER 1.5 rounds
+- Roque Conceicao vs Nilson Rojas (Flyweight, 3 rounds): no pick
+- Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper; method Submission; duration OVER 1.5 rounds
+- Chris Gutierrez vs Cody Haddon (Bantamweight, 3 rounds): winner Cody Haddon; method Decision; duration OVER 1.5 rounds
+
+**UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
+
+- Yair Rodriguez vs Steve Garcia (Featherweight, 5 rounds): winner Steve Garcia; method KO/TKO
+- Daniel Rodriguez vs Roberto Soldic (Welterweight, 3 rounds): winner Roberto Soldic; method Decision; duration OVER 1.5 rounds
+- Chidi Njokuani vs Ignacio Bahamondes (Welterweight, 3 rounds): winner Ignacio Bahamondes; method KO/TKO; duration OVER 1.5 rounds
+- Geoff Neal vs Chris Curtis (Welterweight, 3 rounds): winner Geoff Neal; method Decision; duration OVER 1.5 rounds
+- Ryan Spann vs Louie Sutherland (Heavyweight, 3 rounds): winner Louie Sutherland; method KO/TKO; duration UNDER 1.5 rounds
+- Kennedy Nzechukwu vs Elisha Ellison (Heavyweight, 3 rounds): winner Kennedy Nzechukwu; method KO/TKO
+- Gilbert Urbina vs Robert Valentin (Middleweight, 3 rounds): winner Gilbert Urbina; method KO/TKO; duration UNDER 1.5 rounds
+- Alden Coria vs Michael Aljarouj (Flyweight, 3 rounds): winner Alden Coria; method Submission; duration OVER 1.5 rounds
+- Diego Ferreira vs MarQuel Mederos (Lightweight, 3 rounds): winner MarQuel Mederos; method Decision; duration OVER 1.5 rounds
+- Magomed Zaynukov vs Piero Guaylupo (Lightweight, 3 rounds): no pick
+- John Garza vs Toshiomi Kazama (Bantamweight, 3 rounds): winner John Garza; method KO/TKO; duration OVER 1.5 rounds
+- Steven Asplund vs Gokhan Saricam (Heavyweight, 3 rounds): winner Steven Asplund; method KO/TKO; duration OVER 1.5 rounds
+- Sam Hughes vs Karolina Kowalkiewicz (Women's Strawweight, 3 rounds): winner Sam Hughes; method Decision; duration OVER 1.5 rounds
+
+**UFC Fight Night: Bonfim vs. Brady (2027-01-23, Las Vegas, Nevada, USA)**
+
+- Gabriel Bonfim vs Sean Brady (Welterweight, 5 rounds): winner Gabriel Bonfim; duration OVER 2.5 rounds
+- Pat Sabatini vs Vinicius Oliveira (Featherweight, 3 rounds): winner Vinicius Oliveira; method Submission; duration OVER 1.5 rounds
+- Neil Magny vs Daniil Donchenko (Welterweight, 3 rounds): winner Daniil Donchenko; duration OVER 1.5 rounds
+- Azamat Bekoev vs Eric McConico (Middleweight, 3 rounds): winner Azamat Bekoev; method KO/TKO; duration UNDER 1.5 rounds
+- Yadier del Valle vs Ezra Elliott (Featherweight, 3 rounds): winner Ezra Elliott; method KO/TKO; duration OVER 1.5 rounds
+- Trent Miller vs Nick Klein (Middleweight, 3 rounds): no pick
+- Ramon Taveras vs Roman Gabriel Puga (Featherweight, 3 rounds): no pick
+- Jamall Emmers vs Ramiro Jimenez (Featherweight, 3 rounds): no pick
+- Anna Melisano vs Marina Spasic (Women's Strawweight, 3 rounds): method KO/TKO; duration OVER 1.5 rounds
+- Ty Miller vs Christopher Alvidrez (Welterweight, 3 rounds): no pick
+- Smilla Sundell vs Melissa Mullins (Women's Bantamweight, 3 rounds): no pick
+
+**UFC 336: Van vs. Kape (2027-01-30, Toronto, Ontario, Canada)**
+
+- Joshua Van vs Manel Kape (Flyweight, 5 rounds): winner Joshua Van; method KO/TKO; duration OVER 2.5 rounds
+- Carlos Prates vs Michael Morales (Welterweight, 5 rounds): winner Michael Morales; method KO/TKO; duration OVER 2.5 rounds
+- Lance Gibson Jr. vs Michael Johnson (Lightweight, 3 rounds): winner Lance Gibson Jr.; method Decision; duration OVER 1.5 rounds
+- Serhiy Sidey vs Louis Lee Scott (Bantamweight, 3 rounds): no pick
+- Cam Nelson vs Sean Clancy Jr. (Welterweight, 3 rounds): no pick
+- Tanner Boser vs Jose Montanha (Heavyweight, 3 rounds): winner Jose Montanha; method KO/TKO
+- Marc-Andre Barriault vs Tresean Gore (Middleweight, 3 rounds): winner Tresean Gore; method KO/TKO; duration OVER 1.5 rounds
+- Gable Steveson vs Terrance Chatman (Heavyweight, 3 rounds): winner Gable Steveson; method KO/TKO
+- Julien Leblanc vs Vlasto Cepo (Middleweight, 3 rounds): method KO/TKO
+
+**UFC Fight Night: Salkilld vs. Saint Denis (2027-02-06, Sydney, New South Wales, Australia)**
+
+- Quillan Salkilld vs Benoit Saint Denis (Lightweight, 5 rounds): winner Quillan Salkilld; method KO/TKO; duration UNDER 2.5 rounds
+- Bogdan Guskov vs Robert Whittaker (Light Heavyweight, 3 rounds): winner Robert Whittaker; method KO/TKO; duration OVER 1.5 rounds
+- Marwan Rahiki vs JooSang Yoo (Featherweight, 3 rounds): winner Marwan Rahiki; method KO/TKO; duration OVER 1.5 rounds
+- Kaan Ofli vs Joanderson Brito (Featherweight, 3 rounds): winner Joanderson Brito; method Decision; duration OVER 1.5 rounds
+- George Mangos vs Dagiisuren Chagnaadorj (Featherweight, 3 rounds): no pick
+- Rabindra Dhant vs Ryo Tajima (Bantamweight, 3 rounds): no pick
+- Jiniushiyue vs Takaya Suzuki (Flyweight, 3 rounds): no pick
+- Meng Bo vs BoHyun Park (Women's Strawweight, 3 rounds): no pick
+- Jonathan Micallef vs Sam Patterson (Welterweight, 3 rounds): winner Sam Patterson; method Decision; duration OVER 1.5 rounds
+
+**UFC Fight Night: Pyfer vs. Nickal (2027-02-13, Cleveland, Ohio, USA)**
+
+- Joe Pyfer vs Bo Nickal (Middleweight, 5 rounds): winner Bo Nickal; method KO/TKO; duration OVER 2.5 rounds
+
+**Track record**
+
+The Radar's pre-fight picks, graded on 19 UFC events from 2026-07-18 to 2026-11-21: 243 fights, 109 of them without a pick. Updated 2026-11-30.
+
+- Winner: 68 of 116 correct (59%)
+- Method: 67 of 130 correct (52%)
+- Duration: 75 of 109 correct (69%)
+
+The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
+
+## Fight previews
+
+- [Israel Adesanya vs Shara Magomedov](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_israel-adesanya_vs_shara-magomedov.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Ian Machado Garry vs Yaroslav Amosov](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_ian-machado-garry_vs_yaroslav-amosov.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Serghei Spivac vs Mario Pinto](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_serghei-spivac_vs_mario-pinto.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Magomed Tuchalov vs Ion Cutelaba](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_magomed-tuchalov_vs_ion-cutelaba.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Bruno Silva vs Jafel Filho](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_bruno-silva_vs_jafel-filho.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Marco Tulio vs JunYong Park](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_marco-tulio_vs_junyong-park.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Pavel Andrusca vs Mahammadali Osmanli](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_pavel-andrusca_vs_mahammadali-osmanli.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Abdul Hussein vs Hecher Sosa](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_abdul-hussein_vs_hecher-sosa.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Luke Riley vs Gabriel Santos](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_luke-riley_vs_gabriel-santos.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+- [Mateusz Rebecki vs Elves Brener](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_mateusz-rebecki_vs_elves-brener.html): UFC Fight Night: Adesanya vs. Magomedov, 2026-12-05
+
+## Sections
+
+- [Home](https://fight-radar.com/#/en): the upcoming UFC cards with the Radar's pick for each fight, and side-by-side fighter comparison with radar charts (striking, takedowns, control, finishing threat)
+- [Track record](https://fight-radar.com/#/en/track-record): every pick the Radar made before the fight, graded against the official result
+- [Backtesting](https://fight-radar.com/#/en/backtesting): how the current model would have done on past events; a retrodiction, not pre-fight picks
+- [Leaderboard](https://fight-radar.com/#/en/leaderboard): fans ranked by how accurate their picks are
+- [How it works](https://fight-radar.com/#/en/how-it-works): rules of the free picks game
+- [Data Center](https://fight-radar.com/#/en/data-center): searchable database of UFC fighters with statistics and profiles
+- [Rankings](https://fight-radar.com/#/en/rankings): UFC division rankings
+- [News](https://fight-radar.com/#/en/news): MMA news and videos from public feeds
+
+## Data
+
+- [Upcoming predictions (JSON)](https://fight-radar.com/data/upcoming_predictions.json): every fight on the upcoming cards; the "radar" field is the Radar's pick (winner URL, method, duration) and "prediction" holds each market with a 0-100 confidence
+- [Track record (JSON)](https://fight-radar.com/data/track_record.json): every pick the Radar made in advance, with the official result and whether it was right
+- [Upcoming events (JSON)](https://fight-radar.com/data/upcoming_events.json): the upcoming UFC cards the site shows
