@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-11-29, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-01, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Adesanya vs. Magomedov (2026-12-05, Riyadh, Riyadh, Saudi Arabia)**
 
