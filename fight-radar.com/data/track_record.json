@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T17:00:00.312Z",
+  "generatedAt": "2026-12-01T10:05:27.262Z",
   "provenance": {
-    "appVersion": "2.0.3",
+    "appVersion": "2.0.4",
     "radarCompetitorId": "fight-radar"
   },
   "summary": {
@@ -409,7 +409,7 @@
               "calibratedConfidence": 60.8
             }
           },
-          "pickedAt": "2026-11-15T06:05:53.53247+00:00",
+          "pickedAt": "2026-11-15T06:11:16.381041+00:00",
           "abstained": false
         },
         {
@@ -891,7 +891,7 @@
               "calibratedConfidence": 73.2
             }
           },
-          "pickedAt": "2026-11-10T23:42:10.183379+00:00",
+          "pickedAt": "2026-11-10T23:49:17.24323+00:00",
           "abstained": false
         },
         {

@@ -100,7 +100,7 @@ Published on 2026-12-01, before these events. Once an event has taken place, its
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 19 UFC events from 2026-07-18 to 2026-11-21: 243 fights, 109 of them without a pick. Updated 2026-11-30.
+The Radar's pre-fight picks, graded on 19 UFC events from 2026-07-18 to 2026-11-21: 243 fights, 109 of them without a pick. Updated 2026-12-01.
 
 - Winner: 68 of 116 correct (59%)
 - Method: 67 of 130 correct (52%)
