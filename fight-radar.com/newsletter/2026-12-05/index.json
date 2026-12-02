@@ -2,7 +2,7 @@
   "event": "UFC Fight Night: Adesanya vs. Magomedov",
   "event_date": "5 de diciembre de 2026",
   "event_date_iso": "2026-12-05",
-  "generated_at": "2026-11-25T22:02:50Z",
+  "generated_at": "2026-12-02T09:07:53Z",
   "locales": [
     "en",
     "es",
@@ -35,15 +35,15 @@
       }
     },
     {
-      "fighter_a": "Serghei Spivac",
-      "fighter_b": "Mario Pinto",
-      "slug_a": "serghei-spivac",
-      "slug_b": "mario-pinto",
+      "fighter_a": "Luke Riley",
+      "fighter_b": "Gabriel Santos",
+      "slug_a": "luke-riley",
+      "slug_b": "gabriel-santos",
       "files": {
-        "es": "newsletter/2026-12-05/es/newsletter_serghei-spivac_vs_mario-pinto.html",
-        "en": "newsletter/2026-12-05/en/newsletter_serghei-spivac_vs_mario-pinto.html",
-        "pt": "newsletter/2026-12-05/pt/newsletter_serghei-spivac_vs_mario-pinto.html",
-        "fr": "newsletter/2026-12-05/fr/newsletter_serghei-spivac_vs_mario-pinto.html"
+        "es": "newsletter/2026-12-05/es/newsletter_luke-riley_vs_gabriel-santos.html",
+        "en": "newsletter/2026-12-05/en/newsletter_luke-riley_vs_gabriel-santos.html",
+        "pt": "newsletter/2026-12-05/pt/newsletter_luke-riley_vs_gabriel-santos.html",
+        "fr": "newsletter/2026-12-05/fr/newsletter_luke-riley_vs_gabriel-santos.html"
       }
     },
     {
@@ -59,6 +59,30 @@
       }
     },
     {
+      "fighter_a": "Abdul Hussein",
+      "fighter_b": "Hecher Sosa",
+      "slug_a": "abdul-hussein",
+      "slug_b": "hecher-sosa",
+      "files": {
+        "es": "newsletter/2026-12-05/es/newsletter_abdul-hussein_vs_hecher-sosa.html",
+        "en": "newsletter/2026-12-05/en/newsletter_abdul-hussein_vs_hecher-sosa.html",
+        "pt": "newsletter/2026-12-05/pt/newsletter_abdul-hussein_vs_hecher-sosa.html",
+        "fr": "newsletter/2026-12-05/fr/newsletter_abdul-hussein_vs_hecher-sosa.html"
+      }
+    },
+    {
+      "fighter_a": "Mateusz Rebecki",
+      "fighter_b": "Elves Brener",
+      "slug_a": "mateusz-rebecki",
+      "slug_b": "elves-brener",
+      "files": {
+        "es": "newsletter/2026-12-05/es/newsletter_mateusz-rebecki_vs_elves-brener.html",
+        "en": "newsletter/2026-12-05/en/newsletter_mateusz-rebecki_vs_elves-brener.html",
+        "pt": "newsletter/2026-12-05/pt/newsletter_mateusz-rebecki_vs_elves-brener.html",
+        "fr": "newsletter/2026-12-05/fr/newsletter_mateusz-rebecki_vs_elves-brener.html"
+      }
+    },
+    {
       "fighter_a": "Bruno Silva",
       "fighter_b": "Jafel Filho",
       "slug_a": "bruno-silva",
@@ -68,18 +92,6 @@
         "en": "newsletter/2026-12-05/en/newsletter_bruno-silva_vs_jafel-filho.html",
         "pt": "newsletter/2026-12-05/pt/newsletter_bruno-silva_vs_jafel-filho.html",
         "fr": "newsletter/2026-12-05/fr/newsletter_bruno-silva_vs_jafel-filho.html"
-      }
-    },
-    {
-      "fighter_a": "Marco Tulio",
-      "fighter_b": "JunYong Park",
-      "slug_a": "marco-tulio",
-      "slug_b": "junyong-park",
-      "files": {
-        "es": "newsletter/2026-12-05/es/newsletter_marco-tulio_vs_junyong-park.html",
-        "en": "newsletter/2026-12-05/en/newsletter_marco-tulio_vs_junyong-park.html",
-        "pt": "newsletter/2026-12-05/pt/newsletter_marco-tulio_vs_junyong-park.html",
-        "fr": "newsletter/2026-12-05/fr/newsletter_marco-tulio_vs_junyong-park.html"
       }
     },
     {
@@ -95,39 +107,15 @@
       }
     },
     {
-      "fighter_a": "Abdul Hussein",
-      "fighter_b": "Hecher Sosa",
-      "slug_a": "abdul-hussein",
-      "slug_b": "hecher-sosa",
+      "fighter_a": "Marco Tulio",
+      "fighter_b": "JunYong Park",
+      "slug_a": "marco-tulio",
+      "slug_b": "junyong-park",
       "files": {
-        "es": "newsletter/2026-12-05/es/newsletter_abdul-hussein_vs_hecher-sosa.html",
-        "en": "newsletter/2026-12-05/en/newsletter_abdul-hussein_vs_hecher-sosa.html",
-        "pt": "newsletter/2026-12-05/pt/newsletter_abdul-hussein_vs_hecher-sosa.html",
-        "fr": "newsletter/2026-12-05/fr/newsletter_abdul-hussein_vs_hecher-sosa.html"
-      }
-    },
-    {
-      "fighter_a": "Luke Riley",
-      "fighter_b": "Gabriel Santos",
-      "slug_a": "luke-riley",
-      "slug_b": "gabriel-santos",
-      "files": {
-        "es": "newsletter/2026-12-05/es/newsletter_luke-riley_vs_gabriel-santos.html",
-        "en": "newsletter/2026-12-05/en/newsletter_luke-riley_vs_gabriel-santos.html",
-        "pt": "newsletter/2026-12-05/pt/newsletter_luke-riley_vs_gabriel-santos.html",
-        "fr": "newsletter/2026-12-05/fr/newsletter_luke-riley_vs_gabriel-santos.html"
-      }
-    },
-    {
-      "fighter_a": "Mateusz Rebecki",
-      "fighter_b": "Elves Brener",
-      "slug_a": "mateusz-rebecki",
-      "slug_b": "elves-brener",
-      "files": {
-        "es": "newsletter/2026-12-05/es/newsletter_mateusz-rebecki_vs_elves-brener.html",
-        "en": "newsletter/2026-12-05/en/newsletter_mateusz-rebecki_vs_elves-brener.html",
-        "pt": "newsletter/2026-12-05/pt/newsletter_mateusz-rebecki_vs_elves-brener.html",
-        "fr": "newsletter/2026-12-05/fr/newsletter_mateusz-rebecki_vs_elves-brener.html"
+        "es": "newsletter/2026-12-05/es/newsletter_marco-tulio_vs_junyong-park.html",
+        "en": "newsletter/2026-12-05/en/newsletter_marco-tulio_vs_junyong-park.html",
+        "pt": "newsletter/2026-12-05/pt/newsletter_marco-tulio_vs_junyong-park.html",
+        "fr": "newsletter/2026-12-05/fr/newsletter_marco-tulio_vs_junyong-park.html"
       }
     }
   ]
