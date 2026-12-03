@@ -1,5 +1,5 @@
 {
-  "event": "UFC Fight Night: Adesanya vs. Magomedov",
+  "event": "UFC Fight Night: Adesanya vs. Kopylov",
   "event_date": "5 de diciembre de 2026",
   "event_date_iso": "2026-12-05",
   "generated_at": "2026-12-02T09:07:53Z",
@@ -12,14 +12,14 @@
   "fights": [
     {
       "fighter_a": "Israel Adesanya",
-      "fighter_b": "Shara Magomedov",
+      "fighter_b": "Roman Kopylov",
       "slug_a": "israel-adesanya",
-      "slug_b": "shara-magomedov",
+      "slug_b": "roman-kopylov",
       "files": {
-        "es": "newsletter/2026-12-05/es/newsletter_israel-adesanya_vs_shara-magomedov.html",
-        "en": "newsletter/2026-12-05/en/newsletter_israel-adesanya_vs_shara-magomedov.html",
-        "pt": "newsletter/2026-12-05/pt/newsletter_israel-adesanya_vs_shara-magomedov.html",
-        "fr": "newsletter/2026-12-05/fr/newsletter_israel-adesanya_vs_shara-magomedov.html"
+        "es": "newsletter/2026-12-05/es/newsletter_israel-adesanya_vs_roman-kopylov.html",
+        "en": "newsletter/2026-12-05/en/newsletter_israel-adesanya_vs_roman-kopylov.html",
+        "pt": "newsletter/2026-12-05/pt/newsletter_israel-adesanya_vs_roman-kopylov.html",
+        "fr": "newsletter/2026-12-05/fr/newsletter_israel-adesanya_vs_roman-kopylov.html"
       }
     },
     {
