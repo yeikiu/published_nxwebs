@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-02, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-03, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Adesanya vs. Magomedov (2026-12-05, Riyadh, Riyadh, Saudi Arabia)**
 
@@ -100,7 +100,7 @@ Published on 2026-12-02, before these events. Once an event has taken place, its
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 19 UFC events from 2026-07-18 to 2026-11-21: 243 fights, 109 of them without a pick. Updated 2026-12-01.
+The Radar's pre-fight picks, graded on 19 UFC events from 2026-07-18 to 2026-11-21: 243 fights, 109 of them without a pick. Updated 2026-12-02.
 
 - Winner: 68 of 116 correct (59%)
 - Method: 67 of 130 correct (52%)
