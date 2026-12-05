@@ -1,22 +1,498 @@
 {
-  "generatedAt": "2026-12-03T17:33:47.216Z",
+  "generatedAt": "2026-12-05T22:32:24.192Z",
   "provenance": {
-    "appVersion": "2.0.8",
+    "appVersion": "2.0.9",
     "radarCompetitorId": "fight-radar"
   },
   "summary": {
-    "totalEvents": 19,
-    "totalFights": 243,
-    "abstentions": 109,
-    "winnerCorrect": 68,
-    "winnerAttempts": 116,
-    "methodCorrect": 67,
-    "methodAttempts": 130,
-    "durationCorrect": 75,
-    "durationAttempts": 109,
-    "dimensionsWithConfidence": 355
+    "totalEvents": 20,
+    "totalFights": 257,
+    "abstentions": 113,
+    "winnerCorrect": 76,
+    "winnerAttempts": 125,
+    "methodCorrect": 68,
+    "methodAttempts": 139,
+    "durationCorrect": 81,
+    "durationAttempts": 117,
+    "dimensionsWithConfidence": 381
   },
   "events": [
+    {
+      "dateKey": "05-12-2026",
+      "eventName": "UFC Fight Night: Adesanya vs. Kopylov",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "fights": [
+        {
+          "fightId": "f09e4be8797bf25f",
+          "fightOrder": 1,
+          "fighter1": "Israel Adesanya",
+          "fighter2": "Roman Kopylov",
+          "fighter1Url": "http://ufcstats.com/fighter-details/1338e2c7480bdf9e",
+          "fighter2Url": "http://ufcstats.com/fighter-details/9d83f6da776ff7d6",
+          "fighter1Image": "img/israel_adesanya.png",
+          "fighter2Image": "img/roman_kopylov.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 5,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/9d83f6da776ff7d6",
+            "resultType": "Decision",
+            "round": 5,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/9d83f6da776ff7d6",
+              "label": "Roman Kopylov",
+              "correct": true,
+              "rawConfidence": 56.9,
+              "calibratedConfidence": 56.9
+            },
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 45.1,
+              "calibratedConfidence": 45.1
+            },
+            "duration": {
+              "value": "under",
+              "correct": false,
+              "rawConfidence": 50.9,
+              "calibratedConfidence": 50.9
+            }
+          },
+          "pickedAt": "2026-12-03T17:08:51.51096+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "ae98be361f397b1d",
+          "fightOrder": 2,
+          "fighter1": "Ian Machado Garry",
+          "fighter2": "Yaroslav Amosov",
+          "fighter1Url": "http://ufcstats.com/fighter-details/442c9011034ae1fd",
+          "fighter2Url": "http://ufcstats.com/fighter-details/f139d6836efd43dd",
+          "fighter1Image": "img/ian_machado_garry.png",
+          "fighter2Image": "img/yaroslav_amosov.png",
+          "weightClass": "Welterweight",
+          "scheduledRounds": 5,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/442c9011034ae1fd",
+            "resultType": "KO",
+            "round": 4,
+            "time": "3:48"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/442c9011034ae1fd",
+              "label": "Ian Machado Garry",
+              "correct": true,
+              "rawConfidence": 61.4,
+              "calibratedConfidence": 61.4
+            },
+            "method": {
+              "value": "ko",
+              "correct": true,
+              "rawConfidence": 52.5,
+              "calibratedConfidence": 52.5
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 65.5,
+              "calibratedConfidence": 65.5
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "d346b88e4c61f864",
+          "fightOrder": 3,
+          "fighter1": "Luke Riley",
+          "fighter2": "Gabriel Santos",
+          "fighter1Url": "http://ufcstats.com/fighter-details/b1de86d835638319",
+          "fighter2Url": "http://ufcstats.com/fighter-details/f2f140ce7532e327",
+          "fighter1Image": "img/luke_riley.png",
+          "fighter2Image": "img/gabriel_santos.png",
+          "weightClass": "Featherweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/b1de86d835638319",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/b1de86d835638319",
+              "label": "Luke Riley",
+              "correct": true,
+              "rawConfidence": 60.6,
+              "calibratedConfidence": 60.6
+            },
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 57.8,
+              "calibratedConfidence": 57.8
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 59.3,
+              "calibratedConfidence": 59.3
+            }
+          },
+          "pickedAt": "2026-11-24T06:52:04.613618+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "71ecd73c4ebf3bb4",
+          "fightOrder": 4,
+          "fighter1": "Levan Chokheli",
+          "fighter2": "Islam Dulatov",
+          "fighter1Url": "http://ufcstats.com/fighter-details/a69a7120cf26669d",
+          "fighter2Url": "http://ufcstats.com/fighter-details/e803242fb2e41112",
+          "fighter1Image": "img/levan_chokheli.png",
+          "fighter2Image": "img/islam_dulatov.png",
+          "weightClass": "Welterweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/a69a7120cf26669d",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 47.8,
+              "calibratedConfidence": 47.8
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "69b58789a66bd3ba",
+          "fightOrder": 5,
+          "fighter1": "Mairon Santos",
+          "fighter2": "Akbar Abdullaev",
+          "fighter1Url": "http://ufcstats.com/fighter-details/480779d7f9a424d3",
+          "fighter2Url": "http://ufcstats.com/fighter-details/24cb8f04de1310cb",
+          "fighter1Image": "img/mairon_santos_the_legend.png",
+          "fighter2Image": "img/akbar_abdullaev.png",
+          "weightClass": "Lightweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/480779d7f9a424d3",
+            "resultType": "KO",
+            "round": 2,
+            "time": "0:44"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        },
+        {
+          "fightId": "6a08de6b35fb8517",
+          "fightOrder": 6,
+          "fighter1": "Magomed Tuchalov",
+          "fighter2": "Ion Cutelaba",
+          "fighter1Url": "http://ufcstats.com/fighter-details/bc5a51159ec2fdf2",
+          "fighter2Url": "http://ufcstats.com/fighter-details/cd13728ae1151f46",
+          "fighter1Image": "img/magomed_tuchalov_tiger.png",
+          "fighter2Image": "img/ion_cutelaba.png",
+          "weightClass": "Light_Heavyweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/bc5a51159ec2fdf2",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/bc5a51159ec2fdf2",
+              "label": "Magomed Tuchalov",
+              "correct": true,
+              "rawConfidence": 59.4,
+              "calibratedConfidence": 59.4
+            },
+            "method": {
+              "value": "submission",
+              "correct": false,
+              "rawConfidence": 38,
+              "calibratedConfidence": 38
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "d7a4d87b54eba4d2",
+          "fightOrder": 7,
+          "fighter1": "Uran Satybaldiev",
+          "fighter2": "Ivan Gnizditskiy",
+          "fighter1Url": "http://ufcstats.com/fighter-details/02f484417a6fa69d",
+          "fighter2Url": "http://ufcstats.com/fighter-details/057a241e4ba90c4d",
+          "fighter1Image": "img/uran_satybaldiev.png",
+          "fighter2Image": "img/ivan_gnizditskiy_samurai.png",
+          "weightClass": "Light_Heavyweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/02f484417a6fa69d",
+            "resultType": "KO",
+            "round": 2,
+            "time": "4:03"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        },
+        {
+          "fightId": "0e11588eb6d88c0d",
+          "fightOrder": 8,
+          "fighter1": "Abdul Hussein",
+          "fighter2": "Hecher Sosa",
+          "fighter1Url": "http://ufcstats.com/fighter-details/0e6bc8d1d6c0ad90",
+          "fighter2Url": "http://ufcstats.com/fighter-details/ec3bd30378d63dd1",
+          "fighter1Image": "img/abdul_hussein_king.png",
+          "fighter2Image": "img/hecher_sosa_guanche_warrior_1.png",
+          "weightClass": "Bantamweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/0e6bc8d1d6c0ad90",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/0e6bc8d1d6c0ad90",
+              "label": "Abdul Hussein",
+              "correct": true,
+              "rawConfidence": 60.9,
+              "calibratedConfidence": 60.9
+            },
+            "method": {
+              "value": "submission",
+              "correct": false,
+              "rawConfidence": 71.8,
+              "calibratedConfidence": 71.8
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 62.8,
+              "calibratedConfidence": 62.8
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "b65392a2aceb7bec",
+          "fightOrder": 9,
+          "fighter1": "Mateusz Rebecki",
+          "fighter2": "Elves Brener",
+          "fighter1Url": "http://ufcstats.com/fighter-details/849c5d9979df5357",
+          "fighter2Url": "http://ufcstats.com/fighter-details/48a9a128784d53d1",
+          "fighter1Image": "img/mateusz_rebecki.png",
+          "fighter2Image": "img/elves_brener.png",
+          "weightClass": "Lightweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/48a9a128784d53d1",
+            "resultType": "KO",
+            "round": 2,
+            "time": "4:01"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/48a9a128784d53d1",
+              "label": "Elves Brener",
+              "correct": true,
+              "rawConfidence": 53.3,
+              "calibratedConfidence": 53.3
+            },
+            "method": {
+              "value": "decision",
+              "correct": false,
+              "rawConfidence": 47.2,
+              "calibratedConfidence": 47.2
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 66.4,
+              "calibratedConfidence": 66.4
+            }
+          },
+          "pickedAt": "2026-11-26T09:03:52.955187+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "3ff95f8e7f9df1d1",
+          "fightOrder": 10,
+          "fighter1": "Modestino Rodrigues",
+          "fighter2": "Matthieu Letho-Duclos",
+          "fighter1Url": "http://ufcstats.com/fighter-details/48e43b65f7838878",
+          "fighter2Url": "http://ufcstats.com/fighter-details/ec322adbabbfa6e7",
+          "fighter1Image": "img/modestino_rodrigues.png",
+          "fighter2Image": "img/matthieu_duclos.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/ec322adbabbfa6e7",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        },
+        {
+          "fightId": "621a95e24b992216",
+          "fightOrder": 11,
+          "fighter1": "Bruno Silva",
+          "fighter2": "Jafel Filho",
+          "fighter1Url": "http://ufcstats.com/fighter-details/294aa73dbf37d281",
+          "fighter2Url": "http://ufcstats.com/fighter-details/65adf3856c4d9256",
+          "fighter1Image": "img/bruno_silva_bulldog.png",
+          "fighter2Image": "img/jafel_filho.png",
+          "weightClass": "Flyweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/65adf3856c4d9256",
+            "resultType": "Submission",
+            "round": 1,
+            "time": "3:23"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/65adf3856c4d9256",
+              "label": "Jafel Filho",
+              "correct": true,
+              "rawConfidence": 55,
+              "calibratedConfidence": 55
+            },
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 43.2,
+              "calibratedConfidence": 43.2
+            },
+            "duration": {
+              "value": "over",
+              "correct": false,
+              "rawConfidence": 60.1,
+              "calibratedConfidence": 60.1
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "a183fac7d0243250",
+          "fightOrder": 12,
+          "fighter1": "Pavel Andrusca",
+          "fighter2": "Mahammadali Osmanli",
+          "fighter1Url": "http://ufcstats.com/fighter-details/93f9c19ae41d2a97",
+          "fighter2Url": "http://ufcstats.com/fighter-details/2bbdbc925f4323ac",
+          "fighter1Image": "img/pavel_andrusca.png",
+          "fighter2Image": "img/mahammadali_osmanli_the_ineffable.png",
+          "weightClass": "Bantamweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/93f9c19ae41d2a97",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/93f9c19ae41d2a97",
+              "label": "Pavel Andrusca",
+              "correct": true,
+              "rawConfidence": 56.8,
+              "calibratedConfidence": 56.8
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 73.4,
+              "calibratedConfidence": 73.4
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "fdaa520022543f69",
+          "fightOrder": 13,
+          "fighter1": "Marco Tulio",
+          "fighter2": "JunYong Park",
+          "fighter1Url": "http://ufcstats.com/fighter-details/9384e71bca6c409d",
+          "fighter2Url": "http://ufcstats.com/fighter-details/285ae0b4a68221f4",
+          "fighter1Image": "img/marco_tulio.png",
+          "fighter2Image": "img/junyong_park.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/285ae0b4a68221f4",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/9384e71bca6c409d",
+              "label": "Marco Tulio",
+              "correct": false,
+              "rawConfidence": 69.7,
+              "calibratedConfidence": 69.7
+            },
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 47.9,
+              "calibratedConfidence": 47.9
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 56.8,
+              "calibratedConfidence": 56.8
+            }
+          },
+          "pickedAt": "2026-11-10T09:02:13.528968+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "33657e28094dee81",
+          "fightOrder": 14,
+          "fighter1": "Anvarbek Daniyalbekov",
+          "fighter2": "Robert Bryczek",
+          "fighter1Url": "http://ufcstats.com/fighter-details/859e0dafd04fe1ca",
+          "fighter2Url": "http://ufcstats.com/fighter-details/f96856f9d69fd7e4",
+          "fighter1Image": "img/anvarbek_daniyalbekov_the_destroyer.png",
+          "fighter2Image": "img/robert_bryczek.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/859e0dafd04fe1ca",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        }
+      ]
+    },
     {
       "dateKey": "21-11-2026",
       "eventName": "UFC Fight Night: Prochazka vs. Stirling",
@@ -409,7 +885,7 @@
               "calibratedConfidence": 60.8
             }
           },
-          "pickedAt": "2026-11-15T06:11:16.381041+00:00",
+          "pickedAt": "2026-11-15T06:05:53.53247+00:00",
           "abstained": false
         },
         {
@@ -891,7 +1367,7 @@
               "calibratedConfidence": 73.2
             }
           },
-          "pickedAt": "2026-11-10T23:49:17.24323+00:00",
+          "pickedAt": "2026-11-10T23:42:10.183379+00:00",
           "abstained": false
         },
         {

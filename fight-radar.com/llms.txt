@@ -8,37 +8,20 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-03, before these events. Once an event has taken place, its graded picks move to the track record.
-
-**UFC Fight Night: Adesanya vs. Kopylov (2026-12-05, Riyadh, Riyadh, Saudi Arabia)**
-
-- Israel Adesanya vs Roman Kopylov (Middleweight, 5 rounds): winner Roman Kopylov; method KO/TKO; duration UNDER 2.5 rounds
-- Ian Machado Garry vs Yaroslav Amosov (Welterweight, 3 rounds): winner Ian Machado Garry; method KO/TKO; duration OVER 1.5 rounds
-- Luke Riley vs Gabriel Santos (Featherweight, 3 rounds): winner Luke Riley; method KO/TKO; duration OVER 1.5 rounds
-- Levan Chokheli vs Islam Dulatov (Welterweight, 3 rounds): method KO/TKO
-- Mairon Santos vs Akbar Abdullaev (Lightweight, 3 rounds): no pick
-- Magomed Tuchalov vs Ion Cutelaba (Light Heavyweight, 3 rounds): winner Magomed Tuchalov; method Submission
-- Uran Satybaldiev vs Ivan Gnizditskiy (Light Heavyweight, 3 rounds): no pick
-- Abdul Hussein vs Hecher Sosa (Bantamweight, 3 rounds): winner Abdul Hussein; method Submission; duration OVER 1.5 rounds
-- Mateusz Rebecki vs Elves Brener (Lightweight, 3 rounds): winner Elves Brener; method Decision; duration OVER 1.5 rounds
-- Modestino Rodrigues vs Matthieu Duclos (Middleweight, 3 rounds): no pick
-- Bruno Silva vs Jafel Filho (Flyweight, 3 rounds): winner Jafel Filho; method KO/TKO; duration OVER 1.5 rounds
-- Pavel Andrusca vs Mahammadali Osmanli (Bantamweight, 3 rounds): winner Pavel Andrusca; duration OVER 1.5 rounds
-- Marco Tulio vs JunYong Park (Middleweight, 3 rounds): winner Marco Tulio; method KO/TKO; duration OVER 1.5 rounds
-- Anvarbek Daniyalbekov vs Robert Bryczek (Middleweight, 3 rounds): no pick
+Published on 2026-12-05, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
 - Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes; duration OVER 2.5 rounds
 - Alex Pereira vs Sergei Pavlovich (Heavyweight, 3 rounds): winner Sergei Pavlovich; method KO/TKO; duration OVER 1.5 rounds
 - Brandon Moreno vs Charles Johnson (Flyweight, 3 rounds): winner Brandon Moreno; method Decision; duration OVER 1.5 rounds
-- Damian Pinas vs Baisangur Susurkaev (Middleweight, 3 rounds): winner Damian Pinas; method KO/TKO; duration OVER 1.5 rounds
+- Damian Pinas vs Chris Ewert (Middleweight, 3 rounds): no pick
 - Kyler Phillips vs Ethyn Ewing (Bantamweight, 3 rounds): winner Ethyn Ewing; method Decision; duration OVER 1.5 rounds
+- Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper; method Submission; duration OVER 1.5 rounds
+- Chris Gutierrez vs Cody Haddon (Bantamweight, 3 rounds): winner Cody Haddon; method Decision; duration OVER 1.5 rounds
 - Quentin Pasley vs Junior Tafa (Light Heavyweight, 3 rounds): no pick
 - Jacqueline Cavalcanti vs Michelle Montague (Women's Bantamweight, 3 rounds): winner Jacqueline Cavalcanti; method Decision; duration OVER 1.5 rounds
 - Roque Conceicao vs Nilson Rojas (Flyweight, 3 rounds): no pick
-- Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper; method Submission; duration OVER 1.5 rounds
-- Chris Gutierrez vs Cody Haddon (Bantamweight, 3 rounds): winner Cody Haddon; method Decision; duration OVER 1.5 rounds
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
 
@@ -100,11 +83,11 @@ Published on 2026-12-03, before these events. Once an event has taken place, its
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 19 UFC events from 2026-07-18 to 2026-11-21: 243 fights, 109 of them without a pick. Updated 2026-12-03.
+The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-05.
 
-- Winner: 68 of 116 correct (59%)
-- Method: 67 of 130 correct (52%)
-- Duration: 75 of 109 correct (69%)
+- Winner: 76 of 125 correct (61%)
+- Method: 68 of 139 correct (49%)
+- Duration: 81 of 117 correct (69%)
 
 The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
 
