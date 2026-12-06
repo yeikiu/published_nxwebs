@@ -9,7 +9,7 @@
  "tilewidth": 16,
  "tileheight": 16,
  "columns": 16,
- "tilecount": 213,
+ "tilecount": 218,
  "margin": 0,
  "spacing": 0,
  "tiles": [
@@ -4490,6 +4490,131 @@
      "name": "rotulo",
      "type": "string",
      "value": "casa"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "properties": [
+    {
+     "name": "nombre",
+     "type": "string",
+     "value": "centro_top_i"
+    },
+    {
+     "name": "colision",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "zona",
+     "type": "string",
+     "value": "exterior"
+    },
+    {
+     "name": "luz",
+     "type": "int",
+     "value": 14
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "properties": [
+    {
+     "name": "nombre",
+     "type": "string",
+     "value": "centro_top_c"
+    },
+    {
+     "name": "colision",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "zona",
+     "type": "string",
+     "value": "exterior"
+    },
+    {
+     "name": "luz",
+     "type": "int",
+     "value": 14
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "properties": [
+    {
+     "name": "nombre",
+     "type": "string",
+     "value": "centro_top_d"
+    },
+    {
+     "name": "colision",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "zona",
+     "type": "string",
+     "value": "exterior"
+    },
+    {
+     "name": "luz",
+     "type": "int",
+     "value": 14
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "properties": [
+    {
+     "name": "nombre",
+     "type": "string",
+     "value": "centro_top_m"
+    },
+    {
+     "name": "colision",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "zona",
+     "type": "string",
+     "value": "exterior"
+    },
+    {
+     "name": "luz",
+     "type": "int",
+     "value": 14
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "properties": [
+    {
+     "name": "nombre",
+     "type": "string",
+     "value": "centro_cristal"
+    },
+    {
+     "name": "colision",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "zona",
+     "type": "string",
+     "value": "exterior"
+    },
+    {
+     "name": "luz",
+     "type": "int",
+     "value": 22
     }
    ]
   }
