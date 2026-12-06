@@ -1,6 +1,6 @@
 # Fight-Radar
 
-> Free UFC fight analysis: the Radar's pre-fight picks (winner, method and duration) for every upcoming UFC card, a public track record of those picks, side-by-side fighter comparisons with radar charts, and a free picks game against the Radar and other fans. In English, Spanish, Portuguese and French.
+> Free UFC fight analysis: the Radar's pre-fight picks (winner, method and duration) for every upcoming UFC card and side-by-side fighter comparisons with radar charts. In English, Spanish, Portuguese and French.
 
 The Radar is Fight-Radar's prediction model, built on public UFC fight statistics. It does not call every fight: when the data is too thin or the matchup too close, it makes no pick. Picks are published before each event and graded against the official result afterwards. For information and entertainment only; not betting advice.
 
@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-05, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-05, before these events.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
@@ -81,14 +81,6 @@ Published on 2026-12-05, before these events. Once an event has taken place, its
 
 - Joe Pyfer vs Bo Nickal (Middleweight, 5 rounds): winner Bo Nickal; method KO/TKO; duration OVER 2.5 rounds
 
-**Track record**
-
-The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-05.
-
-- Winner: 76 of 125 correct (61%)
-- Method: 68 of 139 correct (49%)
-- Duration: 81 of 117 correct (69%)
-
 The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
 
 ## Fight previews
@@ -106,10 +98,6 @@ The fight previews below each include radar charts, the Radar's pick for each ma
 ## Sections
 
 - [Home](https://fight-radar.com/#/en): the upcoming UFC cards with the Radar's pick for each fight, and side-by-side fighter comparison with radar charts (striking, takedowns, control, finishing threat)
-- [Track record](https://fight-radar.com/#/en/track-record): every pick the Radar made before the fight, graded against the official result
-- [Backtesting](https://fight-radar.com/#/en/backtesting): how the current model would have done on past events; a retrodiction, not pre-fight picks
-- [Leaderboard](https://fight-radar.com/#/en/leaderboard): fans ranked by how accurate their picks are
-- [How it works](https://fight-radar.com/#/en/how-it-works): rules of the free picks game
 - [Data Center](https://fight-radar.com/#/en/data-center): searchable database of UFC fighters with statistics and profiles
 - [Rankings](https://fight-radar.com/#/en/rankings): UFC division rankings
 - [News](https://fight-radar.com/#/en/news): MMA news and videos from public feeds
@@ -117,5 +105,4 @@ The fight previews below each include radar charts, the Radar's pick for each ma
 ## Data
 
 - [Upcoming predictions (JSON)](https://fight-radar.com/data/upcoming_predictions.json): every fight on the upcoming cards; the "radar" field is the Radar's pick (winner URL, method, duration) and "prediction" holds each market with a 0-100 confidence
-- [Track record (JSON)](https://fight-radar.com/data/track_record.json): every pick the Radar made in advance, with the official result and whether it was right
 - [Upcoming events (JSON)](https://fight-radar.com/data/upcoming_events.json): the upcoming UFC cards the site shows
