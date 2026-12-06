@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T21:58:37.813Z",
+  "generatedAt": "2026-12-06T15:56:44.757Z",
   "provenance": {
     "registryAt": "2026-10-15T19:15:42.892Z"
   },
@@ -20,30 +20,30 @@
   "holdout": {
     "fraction": 0.2,
     "events": 26,
-    "firstEvent": "16-05-2026",
-    "lastEvent": "21-11-2026",
-    "fights": 323
+    "firstEvent": "30-05-2026",
+    "lastEvent": "05-12-2026",
+    "fights": 324
   },
   "markets": {
     "winner": {
       "high": {
-        "n": 54,
-        "correct": 36,
-        "hitRate": 0.6667,
-        "stdError": 0.0642,
+        "n": 52,
+        "correct": 35,
+        "hitRate": 0.6731,
+        "stdError": 0.0651,
         "ci95": {
-          "low": 0.5336,
-          "high": 0.7776
+          "low": 0.5376,
+          "high": 0.7848
         }
       },
       "medium": {
-        "n": 165,
-        "correct": 104,
-        "hitRate": 0.6303,
-        "stdError": 0.0376,
+        "n": 168,
+        "correct": 111,
+        "hitRate": 0.6607,
+        "stdError": 0.0365,
         "ci95": {
-          "low": 0.5545,
-          "high": 0.7002
+          "low": 0.5862,
+          "high": 0.728
         }
       },
       "low": {
@@ -54,77 +54,77 @@
         "ci95": null
       },
       "all": {
-        "n": 219,
-        "correct": 140,
-        "hitRate": 0.6393,
-        "stdError": 0.0324,
+        "n": 220,
+        "correct": 146,
+        "hitRate": 0.6636,
+        "stdError": 0.0319,
         "ci95": {
-          "low": 0.5738,
-          "high": 0.7
+          "low": 0.5989,
+          "high": 0.7228
         }
       }
     },
     "method": {
       "high": {
-        "n": 6,
+        "n": 7,
         "correct": 5,
-        "hitRate": 0.8333,
-        "stdError": 0.1521,
+        "hitRate": 0.7143,
+        "stdError": 0.1707,
         "ci95": {
-          "low": 0.4365,
-          "high": 0.9699
+          "low": 0.3589,
+          "high": 0.9178
         }
       },
       "medium": {
-        "n": 97,
-        "correct": 53,
-        "hitRate": 0.5464,
-        "stdError": 0.0505,
+        "n": 98,
+        "correct": 58,
+        "hitRate": 0.5918,
+        "stdError": 0.0496,
         "ci95": {
-          "low": 0.4474,
-          "high": 0.6418
+          "low": 0.4929,
+          "high": 0.6839
         }
       },
       "low": {
-        "n": 116,
-        "correct": 55,
-        "hitRate": 0.4741,
-        "stdError": 0.0464,
+        "n": 108,
+        "correct": 48,
+        "hitRate": 0.4444,
+        "stdError": 0.0478,
         "ci95": {
-          "low": 0.3856,
-          "high": 0.5644
+          "low": 0.3542,
+          "high": 0.5385
         }
       },
       "all": {
-        "n": 219,
-        "correct": 113,
-        "hitRate": 0.516,
-        "stdError": 0.0338,
+        "n": 213,
+        "correct": 111,
+        "hitRate": 0.5211,
+        "stdError": 0.0342,
         "ci95": {
-          "low": 0.4501,
-          "high": 0.5813
+          "low": 0.4543,
+          "high": 0.5872
         }
       }
     },
     "duration": {
       "high": {
-        "n": 80,
-        "correct": 53,
-        "hitRate": 0.6625,
-        "stdError": 0.0529,
+        "n": 75,
+        "correct": 48,
+        "hitRate": 0.64,
+        "stdError": 0.0554,
         "ci95": {
-          "low": 0.5536,
-          "high": 0.7565
+          "low": 0.527,
+          "high": 0.7394
         }
       },
       "medium": {
-        "n": 150,
-        "correct": 94,
-        "hitRate": 0.6267,
-        "stdError": 0.0395,
+        "n": 132,
+        "correct": 88,
+        "hitRate": 0.6667,
+        "stdError": 0.041,
         "ci95": {
-          "low": 0.547,
-          "high": 0.7
+          "low": 0.5825,
+          "high": 0.7414
         }
       },
       "low": {
@@ -135,13 +135,13 @@
         "ci95": null
       },
       "all": {
-        "n": 230,
-        "correct": 147,
-        "hitRate": 0.6391,
-        "stdError": 0.0317,
+        "n": 207,
+        "correct": 136,
+        "hitRate": 0.657,
+        "stdError": 0.033,
         "ci95": {
-          "low": 0.5752,
-          "high": 0.6984
+          "low": 0.59,
+          "high": 0.7183
         }
       }
     }
@@ -150,23 +150,23 @@
     "ge3": {
       "winner": {
         "high": {
-          "n": 36,
-          "correct": 25,
-          "hitRate": 0.6944,
-          "stdError": 0.0768,
+          "n": 34,
+          "correct": 24,
+          "hitRate": 0.7059,
+          "stdError": 0.0781,
           "ci95": {
-            "low": 0.5314,
-            "high": 0.82
+            "low": 0.5383,
+            "high": 0.8317
           }
         },
         "medium": {
-          "n": 118,
-          "correct": 71,
-          "hitRate": 0.6017,
-          "stdError": 0.0451,
+          "n": 117,
+          "correct": 73,
+          "hitRate": 0.6239,
+          "stdError": 0.0448,
           "ci95": {
-            "low": 0.5115,
-            "high": 0.6855
+            "low": 0.5335,
+            "high": 0.7064
           }
         },
         "low": {
@@ -177,13 +177,13 @@
           "ci95": null
         },
         "all": {
-          "n": 154,
-          "correct": 96,
-          "hitRate": 0.6234,
+          "n": 151,
+          "correct": 97,
+          "hitRate": 0.6424,
           "stdError": 0.039,
           "ci95": {
-            "low": 0.5447,
-            "high": 0.696
+            "low": 0.5633,
+            "high": 0.7144
           }
         }
       },
@@ -200,54 +200,54 @@
         },
         "medium": {
           "n": 51,
-          "correct": 32,
-          "hitRate": 0.6275,
-          "stdError": 0.0677,
+          "correct": 36,
+          "hitRate": 0.7059,
+          "stdError": 0.0638,
           "ci95": {
-            "low": 0.4903,
-            "high": 0.7468
+            "low": 0.57,
+            "high": 0.8129
           }
         },
         "low": {
-          "n": 75,
-          "correct": 35,
-          "hitRate": 0.4667,
-          "stdError": 0.0576,
+          "n": 67,
+          "correct": 31,
+          "hitRate": 0.4627,
+          "stdError": 0.0609,
           "ci95": {
-            "low": 0.3582,
-            "high": 0.5784
+            "low": 0.3486,
+            "high": 0.5808
           }
         },
         "all": {
-          "n": 130,
+          "n": 122,
           "correct": 70,
-          "hitRate": 0.5385,
-          "stdError": 0.0437,
+          "hitRate": 0.5738,
+          "stdError": 0.0448,
           "ci95": {
-            "low": 0.4529,
-            "high": 0.6218
+            "low": 0.4851,
+            "high": 0.658
           }
         }
       },
       "duration": {
         "high": {
-          "n": 55,
-          "correct": 39,
-          "hitRate": 0.7091,
-          "stdError": 0.0612,
+          "n": 52,
+          "correct": 35,
+          "hitRate": 0.6731,
+          "stdError": 0.0651,
           "ci95": {
-            "low": 0.5786,
-            "high": 0.8123
+            "low": 0.5376,
+            "high": 0.7848
           }
         },
         "medium": {
-          "n": 99,
-          "correct": 60,
-          "hitRate": 0.6061,
-          "stdError": 0.0491,
+          "n": 78,
+          "correct": 51,
+          "hitRate": 0.6538,
+          "stdError": 0.0539,
           "ci95": {
-            "low": 0.5076,
-            "high": 0.6966
+            "low": 0.5433,
+            "high": 0.7499
           }
         },
         "low": {
@@ -258,13 +258,13 @@
           "ci95": null
         },
         "all": {
-          "n": 154,
-          "correct": 99,
-          "hitRate": 0.6429,
-          "stdError": 0.0386,
+          "n": 130,
+          "correct": 86,
+          "hitRate": 0.6615,
+          "stdError": 0.0415,
           "ci95": {
-            "low": 0.5645,
-            "high": 0.7142
+            "low": 0.5766,
+            "high": 0.7372
           }
         }
       }
@@ -282,13 +282,13 @@
           }
         },
         "medium": {
-          "n": 47,
-          "correct": 33,
-          "hitRate": 0.7021,
-          "stdError": 0.0667,
+          "n": 51,
+          "correct": 38,
+          "hitRate": 0.7451,
+          "stdError": 0.061,
           "ci95": {
-            "low": 0.5602,
-            "high": 0.8135
+            "low": 0.6113,
+            "high": 0.8445
           }
         },
         "low": {
@@ -299,77 +299,77 @@
           "ci95": null
         },
         "all": {
-          "n": 65,
-          "correct": 44,
-          "hitRate": 0.6769,
-          "stdError": 0.058,
+          "n": 69,
+          "correct": 49,
+          "hitRate": 0.7101,
+          "stdError": 0.0546,
           "ci95": {
-            "low": 0.5561,
-            "high": 0.778
+            "low": 0.5943,
+            "high": 0.8038
           }
         }
       },
       "method": {
         "high": {
-          "n": 2,
+          "n": 3,
           "correct": 2,
-          "hitRate": 1,
-          "stdError": 0,
+          "hitRate": 0.6667,
+          "stdError": 0.2722,
           "ci95": {
-            "low": 0.3424,
-            "high": 1
+            "low": 0.2077,
+            "high": 0.9385
           }
         },
         "medium": {
-          "n": 46,
-          "correct": 21,
-          "hitRate": 0.4565,
-          "stdError": 0.0734,
+          "n": 47,
+          "correct": 22,
+          "hitRate": 0.4681,
+          "stdError": 0.0728,
           "ci95": {
-            "low": 0.3215,
-            "high": 0.5982
+            "low": 0.3333,
+            "high": 0.6077
           }
         },
         "low": {
           "n": 41,
-          "correct": 20,
-          "hitRate": 0.4878,
-          "stdError": 0.0781,
+          "correct": 17,
+          "hitRate": 0.4146,
+          "stdError": 0.0769,
           "ci95": {
-            "low": 0.3425,
-            "high": 0.6352
+            "low": 0.2776,
+            "high": 0.5663
           }
         },
         "all": {
-          "n": 89,
-          "correct": 43,
-          "hitRate": 0.4831,
-          "stdError": 0.053,
+          "n": 91,
+          "correct": 41,
+          "hitRate": 0.4505,
+          "stdError": 0.0522,
           "ci95": {
-            "low": 0.3822,
-            "high": 0.5855
+            "low": 0.3524,
+            "high": 0.5527
           }
         }
       },
       "duration": {
         "high": {
-          "n": 25,
-          "correct": 14,
-          "hitRate": 0.56,
-          "stdError": 0.0993,
+          "n": 23,
+          "correct": 13,
+          "hitRate": 0.5652,
+          "stdError": 0.1034,
           "ci95": {
-            "low": 0.3707,
-            "high": 0.7333
+            "low": 0.3681,
+            "high": 0.7437
           }
         },
         "medium": {
-          "n": 51,
-          "correct": 34,
-          "hitRate": 0.6667,
-          "stdError": 0.066,
+          "n": 54,
+          "correct": 37,
+          "hitRate": 0.6852,
+          "stdError": 0.0632,
           "ci95": {
-            "low": 0.5297,
-            "high": 0.7803
+            "low": 0.5526,
+            "high": 0.7932
           }
         },
         "low": {
@@ -380,13 +380,13 @@
           "ci95": null
         },
         "all": {
-          "n": 76,
-          "correct": 48,
-          "hitRate": 0.6316,
-          "stdError": 0.0553,
+          "n": 77,
+          "correct": 50,
+          "hitRate": 0.6494,
+          "stdError": 0.0544,
           "ci95": {
-            "low": 0.5193,
-            "high": 0.7312
+            "low": 0.538,
+            "high": 0.7465
           }
         }
       }
@@ -397,68 +397,68 @@
       "winner": [
         {
           "th": 50,
-          "n": 154,
-          "correct": 96,
-          "hitRate": 0.6234,
+          "n": 151,
+          "correct": 97,
+          "hitRate": 0.6424,
           "stdError": 0.039,
           "ci95": {
-            "low": 0.5447,
-            "high": 0.696
+            "low": 0.5633,
+            "high": 0.7144
           }
         },
         {
           "th": 55,
-          "n": 131,
-          "correct": 83,
-          "hitRate": 0.6336,
-          "stdError": 0.0421,
+          "n": 126,
+          "correct": 82,
+          "hitRate": 0.6508,
+          "stdError": 0.0425,
           "ci95": {
-            "low": 0.5484,
-            "high": 0.7112
+            "low": 0.5642,
+            "high": 0.7285
           }
         },
         {
           "th": 60,
-          "n": 97,
-          "correct": 64,
-          "hitRate": 0.6598,
-          "stdError": 0.0481,
+          "n": 94,
+          "correct": 61,
+          "hitRate": 0.6489,
+          "stdError": 0.0492,
           "ci95": {
-            "low": 0.561,
-            "high": 0.7464
+            "low": 0.5483,
+            "high": 0.7378
           }
         },
         {
           "th": 65,
-          "n": 74,
-          "correct": 48,
-          "hitRate": 0.6486,
-          "stdError": 0.0555,
+          "n": 71,
+          "correct": 46,
+          "hitRate": 0.6479,
+          "stdError": 0.0567,
           "ci95": {
-            "low": 0.535,
-            "high": 0.7476
+            "low": 0.5318,
+            "high": 0.7488
           }
         },
         {
           "th": 70,
-          "n": 36,
-          "correct": 25,
-          "hitRate": 0.6944,
-          "stdError": 0.0768,
+          "n": 34,
+          "correct": 24,
+          "hitRate": 0.7059,
+          "stdError": 0.0781,
           "ci95": {
-            "low": 0.5314,
-            "high": 0.82
+            "low": 0.5383,
+            "high": 0.8317
           }
         },
         {
           "th": 75,
-          "n": 16,
-          "correct": 14,
-          "hitRate": 0.875,
-          "stdError": 0.0827,
+          "n": 15,
+          "correct": 13,
+          "hitRate": 0.8667,
+          "stdError": 0.0878,
           "ci95": {
-            "low": 0.6398,
-            "high": 0.965
+            "low": 0.6212,
+            "high": 0.9626
           }
         },
         {
@@ -492,90 +492,90 @@
       "method": [
         {
           "th": 30,
-          "n": 130,
+          "n": 122,
           "correct": 70,
-          "hitRate": 0.5385,
-          "stdError": 0.0437,
+          "hitRate": 0.5738,
+          "stdError": 0.0448,
           "ci95": {
-            "low": 0.4529,
-            "high": 0.6218
+            "low": 0.4851,
+            "high": 0.658
           }
         },
         {
           "th": 35,
-          "n": 130,
+          "n": 122,
           "correct": 70,
-          "hitRate": 0.5385,
-          "stdError": 0.0437,
+          "hitRate": 0.5738,
+          "stdError": 0.0448,
           "ci95": {
-            "low": 0.4529,
-            "high": 0.6218
+            "low": 0.4851,
+            "high": 0.658
           }
         },
         {
           "th": 40,
-          "n": 130,
+          "n": 122,
           "correct": 70,
-          "hitRate": 0.5385,
-          "stdError": 0.0437,
+          "hitRate": 0.5738,
+          "stdError": 0.0448,
           "ci95": {
-            "low": 0.4529,
-            "high": 0.6218
+            "low": 0.4851,
+            "high": 0.658
           }
         },
         {
           "th": 45,
-          "n": 99,
-          "correct": 57,
-          "hitRate": 0.5758,
-          "stdError": 0.0497,
+          "n": 91,
+          "correct": 56,
+          "hitRate": 0.6154,
+          "stdError": 0.051,
           "ci95": {
-            "low": 0.4774,
-            "high": 0.6685
+            "low": 0.5127,
+            "high": 0.7087
           }
         },
         {
           "th": 50,
           "n": 55,
-          "correct": 35,
-          "hitRate": 0.6364,
-          "stdError": 0.0649,
+          "correct": 39,
+          "hitRate": 0.7091,
+          "stdError": 0.0612,
           "ci95": {
-            "low": 0.5042,
-            "high": 0.7507
+            "low": 0.5786,
+            "high": 0.8123
           }
         },
         {
           "th": 55,
-          "n": 37,
-          "correct": 28,
-          "hitRate": 0.7568,
-          "stdError": 0.0705,
+          "n": 30,
+          "correct": 19,
+          "hitRate": 0.6333,
+          "stdError": 0.088,
           "ci95": {
-            "low": 0.5988,
-            "high": 0.8664
+            "low": 0.4551,
+            "high": 0.7813
           }
         },
         {
           "th": 60,
-          "n": 20,
-          "correct": 14,
-          "hitRate": 0.7,
-          "stdError": 0.1025,
+          "n": 17,
+          "correct": 11,
+          "hitRate": 0.6471,
+          "stdError": 0.1159,
           "ci95": {
-            "low": 0.481,
-            "high": 0.8545
+            "low": 0.413,
+            "high": 0.8269
           }
         },
         {
           "th": 65,
-          "n": 12,
-          "correct": 9,
-          "hitRate": 0.75,
-          "stdError": 0.125,
+          "n": 7,
+          "correct": 5,
+          "hitRate": 0.7143,
+          "stdError": 0.1707,
           "ci95": {
-            "low": 0.4677,
-            "high": 0.9111
+            "low": 0.3589,
+            "high": 0.9178
           }
         },
         {
@@ -609,89 +609,89 @@
       "duration": [
         {
           "th": 50,
-          "n": 154,
-          "correct": 99,
-          "hitRate": 0.6429,
-          "stdError": 0.0386,
+          "n": 130,
+          "correct": 86,
+          "hitRate": 0.6615,
+          "stdError": 0.0415,
           "ci95": {
-            "low": 0.5645,
-            "high": 0.7142
+            "low": 0.5766,
+            "high": 0.7372
           }
         },
         {
           "th": 55,
-          "n": 134,
-          "correct": 89,
-          "hitRate": 0.6642,
-          "stdError": 0.0408,
+          "n": 130,
+          "correct": 86,
+          "hitRate": 0.6615,
+          "stdError": 0.0415,
           "ci95": {
-            "low": 0.5806,
-            "high": 0.7386
+            "low": 0.5766,
+            "high": 0.7372
           }
         },
         {
           "th": 60,
-          "n": 106,
-          "correct": 69,
-          "hitRate": 0.6509,
-          "stdError": 0.0463,
+          "n": 104,
+          "correct": 68,
+          "hitRate": 0.6538,
+          "stdError": 0.0467,
           "ci95": {
-            "low": 0.5564,
-            "high": 0.735
+            "low": 0.5584,
+            "high": 0.7383
           }
         },
         {
           "th": 65,
-          "n": 87,
-          "correct": 58,
-          "hitRate": 0.6667,
-          "stdError": 0.0505,
+          "n": 83,
+          "correct": 56,
+          "hitRate": 0.6747,
+          "stdError": 0.0514,
           "ci95": {
-            "low": 0.5624,
-            "high": 0.7568
+            "low": 0.5681,
+            "high": 0.7658
           }
         },
         {
           "th": 70,
-          "n": 55,
-          "correct": 39,
-          "hitRate": 0.7091,
-          "stdError": 0.0612,
+          "n": 52,
+          "correct": 35,
+          "hitRate": 0.6731,
+          "stdError": 0.0651,
           "ci95": {
-            "low": 0.5786,
-            "high": 0.8123
+            "low": 0.5376,
+            "high": 0.7848
           }
         },
         {
           "th": 75,
-          "n": 30,
-          "correct": 25,
-          "hitRate": 0.8333,
-          "stdError": 0.068,
+          "n": 31,
+          "correct": 26,
+          "hitRate": 0.8387,
+          "stdError": 0.0661,
           "ci95": {
-            "low": 0.6644,
-            "high": 0.9266
+            "low": 0.6737,
+            "high": 0.9291
           }
         },
         {
           "th": 80,
-          "n": 11,
+          "n": 12,
           "correct": 11,
-          "hitRate": 1,
-          "stdError": 0,
+          "hitRate": 0.9167,
+          "stdError": 0.0798,
           "ci95": {
-            "low": 0.7412,
-            "high": 1
+            "low": 0.6461,
+            "high": 0.9851
           }
         },
         {
           "th": 85,
-          "n": 3,
-          "correct": 3,
+          "n": 4,
+          "correct": 4,
           "hitRate": 1,
           "stdError": 0,
           "ci95": {
-            "low": 0.4385,
+            "low": 0.5101,
             "high": 1
           }
         },
@@ -709,35 +709,35 @@
       "winner": [
         {
           "th": 50,
-          "n": 65,
-          "correct": 44,
-          "hitRate": 0.6769,
-          "stdError": 0.058,
+          "n": 69,
+          "correct": 49,
+          "hitRate": 0.7101,
+          "stdError": 0.0546,
           "ci95": {
-            "low": 0.5561,
-            "high": 0.778
+            "low": 0.5943,
+            "high": 0.8038
           }
         },
         {
           "th": 55,
-          "n": 65,
-          "correct": 44,
-          "hitRate": 0.6769,
-          "stdError": 0.058,
+          "n": 69,
+          "correct": 49,
+          "hitRate": 0.7101,
+          "stdError": 0.0546,
           "ci95": {
-            "low": 0.5561,
-            "high": 0.778
+            "low": 0.5943,
+            "high": 0.8038
           }
         },
         {
           "th": 60,
-          "n": 49,
-          "correct": 35,
-          "hitRate": 0.7143,
-          "stdError": 0.0645,
+          "n": 52,
+          "correct": 38,
+          "hitRate": 0.7308,
+          "stdError": 0.0615,
           "ci95": {
-            "low": 0.5759,
-            "high": 0.8215
+            "low": 0.5975,
+            "high": 0.8323
           }
         },
         {
@@ -804,57 +804,57 @@
       "method": [
         {
           "th": 30,
-          "n": 89,
-          "correct": 43,
-          "hitRate": 0.4831,
-          "stdError": 0.053,
+          "n": 91,
+          "correct": 41,
+          "hitRate": 0.4505,
+          "stdError": 0.0522,
           "ci95": {
-            "low": 0.3822,
-            "high": 0.5855
+            "low": 0.3524,
+            "high": 0.5527
           }
         },
         {
           "th": 35,
-          "n": 89,
-          "correct": 43,
-          "hitRate": 0.4831,
-          "stdError": 0.053,
+          "n": 91,
+          "correct": 41,
+          "hitRate": 0.4505,
+          "stdError": 0.0522,
           "ci95": {
-            "low": 0.3822,
-            "high": 0.5855
+            "low": 0.3524,
+            "high": 0.5527
           }
         },
         {
           "th": 40,
-          "n": 78,
-          "correct": 38,
-          "hitRate": 0.4872,
-          "stdError": 0.0566,
+          "n": 79,
+          "correct": 37,
+          "hitRate": 0.4684,
+          "stdError": 0.0561,
           "ci95": {
-            "low": 0.3795,
-            "high": 0.5961
+            "low": 0.3624,
+            "high": 0.5773
           }
         },
         {
           "th": 45,
-          "n": 63,
+          "n": 65,
           "correct": 33,
-          "hitRate": 0.5238,
-          "stdError": 0.0629,
+          "hitRate": 0.5077,
+          "stdError": 0.062,
           "ci95": {
-            "low": 0.4027,
-            "high": 0.6422
+            "low": 0.3892,
+            "high": 0.6254
           }
         },
         {
           "th": 50,
-          "n": 48,
-          "correct": 23,
-          "hitRate": 0.4792,
-          "stdError": 0.0721,
+          "n": 50,
+          "correct": 24,
+          "hitRate": 0.48,
+          "stdError": 0.0707,
           "ci95": {
-            "low": 0.3447,
-            "high": 0.6167
+            "low": 0.348,
+            "high": 0.6149
           }
         },
         {
@@ -892,13 +892,13 @@
         },
         {
           "th": 70,
-          "n": 2,
+          "n": 3,
           "correct": 2,
-          "hitRate": 1,
-          "stdError": 0,
+          "hitRate": 0.6667,
+          "stdError": 0.2722,
           "ci95": {
-            "low": 0.3424,
-            "high": 1
+            "low": 0.2077,
+            "high": 0.9385
           }
         },
         {
@@ -924,68 +924,68 @@
       "duration": [
         {
           "th": 50,
-          "n": 76,
-          "correct": 48,
-          "hitRate": 0.6316,
-          "stdError": 0.0553,
+          "n": 77,
+          "correct": 50,
+          "hitRate": 0.6494,
+          "stdError": 0.0544,
           "ci95": {
-            "low": 0.5193,
-            "high": 0.7312
+            "low": 0.538,
+            "high": 0.7465
           }
         },
         {
           "th": 55,
-          "n": 76,
-          "correct": 48,
-          "hitRate": 0.6316,
-          "stdError": 0.0553,
+          "n": 77,
+          "correct": 50,
+          "hitRate": 0.6494,
+          "stdError": 0.0544,
           "ci95": {
-            "low": 0.5193,
-            "high": 0.7312
+            "low": 0.538,
+            "high": 0.7465
           }
         },
         {
           "th": 60,
           "n": 64,
-          "correct": 42,
-          "hitRate": 0.6563,
-          "stdError": 0.0594,
+          "correct": 43,
+          "hitRate": 0.6719,
+          "stdError": 0.0587,
           "ci95": {
-            "low": 0.534,
-            "high": 0.7608
+            "low": 0.55,
+            "high": 0.7743
           }
         },
         {
           "th": 65,
-          "n": 48,
+          "n": 47,
           "correct": 29,
-          "hitRate": 0.6042,
-          "stdError": 0.0706,
+          "hitRate": 0.617,
+          "stdError": 0.0709,
           "ci95": {
-            "low": 0.4631,
-            "high": 0.7298
+            "low": 0.4743,
+            "high": 0.7421
           }
         },
         {
           "th": 70,
-          "n": 25,
-          "correct": 14,
-          "hitRate": 0.56,
-          "stdError": 0.0993,
+          "n": 23,
+          "correct": 13,
+          "hitRate": 0.5652,
+          "stdError": 0.1034,
           "ci95": {
-            "low": 0.3707,
-            "high": 0.7333
+            "low": 0.3681,
+            "high": 0.7437
           }
         },
         {
           "th": 75,
-          "n": 8,
-          "correct": 3,
-          "hitRate": 0.375,
-          "stdError": 0.1712,
+          "n": 6,
+          "correct": 2,
+          "hitRate": 0.3333,
+          "stdError": 0.1925,
           "ci95": {
-            "low": 0.1368,
-            "high": 0.6943
+            "low": 0.0968,
+            "high": 0.7
           }
         },
         {
@@ -1022,143 +1022,143 @@
     "ge3": {
       "KO/TKO": {
         "high": {
-          "n": 1,
-          "correct": 0,
-          "hitRate": 0,
-          "stdError": 0,
+          "n": 3,
+          "correct": 2,
+          "hitRate": 0.6667,
+          "stdError": 0.2722,
           "ci95": {
-            "low": 0,
-            "high": 0.7935
+            "low": 0.2077,
+            "high": 0.9385
           }
         },
         "medium": {
-          "n": 25,
-          "correct": 14,
-          "hitRate": 0.56,
-          "stdError": 0.0993,
+          "n": 29,
+          "correct": 20,
+          "hitRate": 0.6897,
+          "stdError": 0.0859,
           "ci95": {
-            "low": 0.3707,
-            "high": 0.7333
+            "low": 0.5077,
+            "high": 0.8272
           }
         },
         "low": {
-          "n": 27,
-          "correct": 15,
-          "hitRate": 0.5556,
-          "stdError": 0.0956,
+          "n": 25,
+          "correct": 10,
+          "hitRate": 0.4,
+          "stdError": 0.098,
           "ci95": {
-            "low": 0.3731,
-            "high": 0.7241
+            "low": 0.234,
+            "high": 0.5926
           }
         },
         "all": {
-          "n": 53,
-          "correct": 29,
-          "hitRate": 0.5472,
-          "stdError": 0.0684,
+          "n": 57,
+          "correct": 32,
+          "hitRate": 0.5614,
+          "stdError": 0.0657,
           "ci95": {
-            "low": 0.4145,
-            "high": 0.6734
+            "low": 0.4328,
+            "high": 0.6823
           }
         },
         "thresholds": [
           {
             "th": 30,
-            "n": 53,
-            "correct": 29,
-            "hitRate": 0.5472,
-            "stdError": 0.0684,
+            "n": 57,
+            "correct": 32,
+            "hitRate": 0.5614,
+            "stdError": 0.0657,
             "ci95": {
-              "low": 0.4145,
-              "high": 0.6734
+              "low": 0.4328,
+              "high": 0.6823
             }
           },
           {
             "th": 35,
-            "n": 53,
-            "correct": 29,
-            "hitRate": 0.5472,
-            "stdError": 0.0684,
+            "n": 57,
+            "correct": 32,
+            "hitRate": 0.5614,
+            "stdError": 0.0657,
             "ci95": {
-              "low": 0.4145,
-              "high": 0.6734
+              "low": 0.4328,
+              "high": 0.6823
             }
           },
           {
             "th": 40,
-            "n": 53,
-            "correct": 29,
-            "hitRate": 0.5472,
-            "stdError": 0.0684,
+            "n": 57,
+            "correct": 32,
+            "hitRate": 0.5614,
+            "stdError": 0.0657,
             "ci95": {
-              "low": 0.4145,
-              "high": 0.6734
+              "low": 0.4328,
+              "high": 0.6823
             }
           },
           {
             "th": 45,
-            "n": 42,
-            "correct": 25,
-            "hitRate": 0.5952,
-            "stdError": 0.0757,
+            "n": 44,
+            "correct": 27,
+            "hitRate": 0.6136,
+            "stdError": 0.0734,
             "ci95": {
-              "low": 0.4449,
-              "high": 0.7296
+              "low": 0.4662,
+              "high": 0.7428
             }
           },
           {
             "th": 50,
-            "n": 26,
-            "correct": 14,
-            "hitRate": 0.5385,
-            "stdError": 0.0978,
+            "n": 32,
+            "correct": 22,
+            "hitRate": 0.6875,
+            "stdError": 0.0819,
             "ci95": {
-              "low": 0.3546,
-              "high": 0.7124
+              "low": 0.5143,
+              "high": 0.8205
             }
           },
           {
             "th": 55,
-            "n": 20,
-            "correct": 11,
-            "hitRate": 0.55,
-            "stdError": 0.1112,
+            "n": 14,
+            "correct": 7,
+            "hitRate": 0.5,
+            "stdError": 0.1336,
             "ci95": {
-              "low": 0.3421,
-              "high": 0.7418
+              "low": 0.268,
+              "high": 0.732
             }
           },
           {
             "th": 60,
-            "n": 11,
-            "correct": 5,
-            "hitRate": 0.4545,
-            "stdError": 0.1501,
+            "n": 8,
+            "correct": 4,
+            "hitRate": 0.5,
+            "stdError": 0.1768,
             "ci95": {
-              "low": 0.2127,
-              "high": 0.7199
+              "low": 0.2152,
+              "high": 0.7848
             }
           },
           {
             "th": 65,
-            "n": 7,
-            "correct": 4,
-            "hitRate": 0.5714,
-            "stdError": 0.187,
+            "n": 4,
+            "correct": 2,
+            "hitRate": 0.5,
+            "stdError": 0.25,
             "ci95": {
-              "low": 0.2505,
-              "high": 0.8418
+              "low": 0.15,
+              "high": 0.85
             }
           },
           {
             "th": 70,
-            "n": 1,
-            "correct": 0,
-            "hitRate": 0,
-            "stdError": 0,
+            "n": 3,
+            "correct": 2,
+            "hitRate": 0.6667,
+            "stdError": 0.2722,
             "ci95": {
-              "low": 0,
-              "high": 0.7935
+              "low": 0.2077,
+              "high": 0.9385
             }
           },
           {
@@ -1195,68 +1195,68 @@
           "ci95": null
         },
         "low": {
-          "n": 14,
-          "correct": 6,
-          "hitRate": 0.4286,
-          "stdError": 0.1323,
+          "n": 10,
+          "correct": 5,
+          "hitRate": 0.5,
+          "stdError": 0.1581,
           "ci95": {
-            "low": 0.2138,
-            "high": 0.6741
+            "low": 0.2366,
+            "high": 0.7634
           }
         },
         "all": {
-          "n": 14,
-          "correct": 6,
-          "hitRate": 0.4286,
-          "stdError": 0.1323,
+          "n": 10,
+          "correct": 5,
+          "hitRate": 0.5,
+          "stdError": 0.1581,
           "ci95": {
-            "low": 0.2138,
-            "high": 0.6741
+            "low": 0.2366,
+            "high": 0.7634
           }
         },
         "thresholds": [
           {
             "th": 30,
-            "n": 14,
-            "correct": 6,
-            "hitRate": 0.4286,
-            "stdError": 0.1323,
+            "n": 10,
+            "correct": 5,
+            "hitRate": 0.5,
+            "stdError": 0.1581,
             "ci95": {
-              "low": 0.2138,
-              "high": 0.6741
+              "low": 0.2366,
+              "high": 0.7634
             }
           },
           {
             "th": 35,
-            "n": 14,
-            "correct": 6,
-            "hitRate": 0.4286,
-            "stdError": 0.1323,
+            "n": 10,
+            "correct": 5,
+            "hitRate": 0.5,
+            "stdError": 0.1581,
             "ci95": {
-              "low": 0.2138,
-              "high": 0.6741
+              "low": 0.2366,
+              "high": 0.7634
             }
           },
           {
             "th": 40,
-            "n": 14,
-            "correct": 6,
-            "hitRate": 0.4286,
-            "stdError": 0.1323,
+            "n": 10,
+            "correct": 5,
+            "hitRate": 0.5,
+            "stdError": 0.1581,
             "ci95": {
-              "low": 0.2138,
-              "high": 0.6741
+              "low": 0.2366,
+              "high": 0.7634
             }
           },
           {
             "th": 45,
-            "n": 8,
-            "correct": 3,
-            "hitRate": 0.375,
-            "stdError": 0.1712,
+            "n": 3,
+            "correct": 2,
+            "hitRate": 0.6667,
+            "stdError": 0.2722,
             "ci95": {
-              "low": 0.1368,
-              "high": 0.6943
+              "low": 0.2077,
+              "high": 0.9385
             }
           },
           {
@@ -1319,142 +1319,142 @@
       },
       "Decision": {
         "high": {
-          "n": 3,
-          "correct": 3,
+          "n": 1,
+          "correct": 1,
           "hitRate": 1,
           "stdError": 0,
           "ci95": {
-            "low": 0.4385,
+            "low": 0.2065,
             "high": 1
           }
         },
         "medium": {
-          "n": 26,
-          "correct": 18,
-          "hitRate": 0.6923,
-          "stdError": 0.0905,
+          "n": 22,
+          "correct": 16,
+          "hitRate": 0.7273,
+          "stdError": 0.095,
           "ci95": {
-            "low": 0.5001,
-            "high": 0.835
+            "low": 0.5185,
+            "high": 0.8685
           }
         },
         "low": {
-          "n": 34,
-          "correct": 14,
-          "hitRate": 0.4118,
-          "stdError": 0.0844,
+          "n": 32,
+          "correct": 16,
+          "hitRate": 0.5,
+          "stdError": 0.0884,
           "ci95": {
-            "low": 0.2637,
-            "high": 0.5778
+            "low": 0.3363,
+            "high": 0.6637
           }
         },
         "all": {
-          "n": 63,
-          "correct": 35,
-          "hitRate": 0.5556,
-          "stdError": 0.0626,
+          "n": 55,
+          "correct": 33,
+          "hitRate": 0.6,
+          "stdError": 0.0661,
           "ci95": {
-            "low": 0.4332,
-            "high": 0.6715
+            "low": 0.4681,
+            "high": 0.7188
           }
         },
         "thresholds": [
           {
             "th": 30,
-            "n": 63,
-            "correct": 35,
-            "hitRate": 0.5556,
-            "stdError": 0.0626,
+            "n": 55,
+            "correct": 33,
+            "hitRate": 0.6,
+            "stdError": 0.0661,
             "ci95": {
-              "low": 0.4332,
-              "high": 0.6715
+              "low": 0.4681,
+              "high": 0.7188
             }
           },
           {
             "th": 35,
-            "n": 63,
-            "correct": 35,
-            "hitRate": 0.5556,
-            "stdError": 0.0626,
+            "n": 55,
+            "correct": 33,
+            "hitRate": 0.6,
+            "stdError": 0.0661,
             "ci95": {
-              "low": 0.4332,
-              "high": 0.6715
+              "low": 0.4681,
+              "high": 0.7188
             }
           },
           {
             "th": 40,
-            "n": 63,
-            "correct": 35,
-            "hitRate": 0.5556,
-            "stdError": 0.0626,
+            "n": 55,
+            "correct": 33,
+            "hitRate": 0.6,
+            "stdError": 0.0661,
             "ci95": {
-              "low": 0.4332,
-              "high": 0.6715
+              "low": 0.4681,
+              "high": 0.7188
             }
           },
           {
             "th": 45,
-            "n": 49,
-            "correct": 29,
-            "hitRate": 0.5918,
-            "stdError": 0.0702,
+            "n": 44,
+            "correct": 27,
+            "hitRate": 0.6136,
+            "stdError": 0.0734,
             "ci95": {
-              "low": 0.4525,
-              "high": 0.7178
+              "low": 0.4662,
+              "high": 0.7428
             }
           },
           {
             "th": 50,
-            "n": 29,
-            "correct": 21,
-            "hitRate": 0.7241,
-            "stdError": 0.083,
+            "n": 23,
+            "correct": 17,
+            "hitRate": 0.7391,
+            "stdError": 0.0916,
             "ci95": {
-              "low": 0.5428,
-              "high": 0.853
+              "low": 0.5353,
+              "high": 0.8745
             }
           },
           {
             "th": 55,
-            "n": 17,
-            "correct": 17,
-            "hitRate": 1,
-            "stdError": 0,
+            "n": 16,
+            "correct": 12,
+            "hitRate": 0.75,
+            "stdError": 0.1083,
             "ci95": {
-              "low": 0.8157,
-              "high": 1
+              "low": 0.505,
+              "high": 0.8982
             }
           },
           {
             "th": 60,
             "n": 9,
-            "correct": 9,
-            "hitRate": 1,
-            "stdError": 0,
+            "correct": 7,
+            "hitRate": 0.7778,
+            "stdError": 0.1386,
             "ci95": {
-              "low": 0.7009,
-              "high": 1
+              "low": 0.4526,
+              "high": 0.9368
             }
           },
           {
             "th": 65,
-            "n": 5,
-            "correct": 5,
-            "hitRate": 1,
-            "stdError": 0,
-            "ci95": {
-              "low": 0.5655,
-              "high": 1
-            }
-          },
-          {
-            "th": 70,
             "n": 3,
             "correct": 3,
             "hitRate": 1,
             "stdError": 0,
             "ci95": {
               "low": 0.4385,
+              "high": 1
+            }
+          },
+          {
+            "th": 70,
+            "n": 1,
+            "correct": 1,
+            "hitRate": 1,
+            "stdError": 0,
+            "ci95": {
+              "low": 0.2065,
               "high": 1
             }
           },
@@ -1480,110 +1480,110 @@
     "lt3": {
       "KO/TKO": {
         "high": {
-          "n": 1,
+          "n": 2,
           "correct": 1,
-          "hitRate": 1,
-          "stdError": 0,
+          "hitRate": 0.5,
+          "stdError": 0.3536,
           "ci95": {
-            "low": 0.2065,
-            "high": 1
+            "low": 0.0945,
+            "high": 0.9055
           }
         },
         "medium": {
-          "n": 20,
+          "n": 21,
           "correct": 15,
-          "hitRate": 0.75,
-          "stdError": 0.0968,
+          "hitRate": 0.7143,
+          "stdError": 0.0986,
           "ci95": {
-            "low": 0.5313,
-            "high": 0.8881
+            "low": 0.5004,
+            "high": 0.8619
           }
         },
         "low": {
-          "n": 17,
-          "correct": 11,
-          "hitRate": 0.6471,
-          "stdError": 0.1159,
+          "n": 19,
+          "correct": 10,
+          "hitRate": 0.5263,
+          "stdError": 0.1145,
           "ci95": {
-            "low": 0.413,
-            "high": 0.8269
+            "low": 0.3171,
+            "high": 0.7267
           }
         },
         "all": {
-          "n": 38,
-          "correct": 27,
-          "hitRate": 0.7105,
-          "stdError": 0.0736,
+          "n": 42,
+          "correct": 26,
+          "hitRate": 0.619,
+          "stdError": 0.0749,
           "ci95": {
-            "low": 0.5524,
-            "high": 0.83
+            "low": 0.4681,
+            "high": 0.75
           }
         },
         "thresholds": [
           {
             "th": 30,
-            "n": 38,
-            "correct": 27,
-            "hitRate": 0.7105,
-            "stdError": 0.0736,
+            "n": 42,
+            "correct": 26,
+            "hitRate": 0.619,
+            "stdError": 0.0749,
             "ci95": {
-              "low": 0.5524,
-              "high": 0.83
+              "low": 0.4681,
+              "high": 0.75
             }
           },
           {
             "th": 35,
-            "n": 38,
-            "correct": 27,
-            "hitRate": 0.7105,
-            "stdError": 0.0736,
+            "n": 42,
+            "correct": 26,
+            "hitRate": 0.619,
+            "stdError": 0.0749,
             "ci95": {
-              "low": 0.5524,
-              "high": 0.83
+              "low": 0.4681,
+              "high": 0.75
             }
           },
           {
             "th": 40,
-            "n": 33,
+            "n": 36,
             "correct": 24,
-            "hitRate": 0.7273,
-            "stdError": 0.0775,
+            "hitRate": 0.6667,
+            "stdError": 0.0786,
             "ci95": {
-              "low": 0.5578,
-              "high": 0.8493
+              "low": 0.5033,
+              "high": 0.7979
             }
           },
           {
             "th": 45,
-            "n": 26,
+            "n": 29,
             "correct": 20,
-            "hitRate": 0.7692,
-            "stdError": 0.0826,
+            "hitRate": 0.6897,
+            "stdError": 0.0859,
             "ci95": {
-              "low": 0.5795,
-              "high": 0.8897
+              "low": 0.5077,
+              "high": 0.8272
             }
           },
           {
             "th": 50,
-            "n": 21,
+            "n": 23,
             "correct": 16,
-            "hitRate": 0.7619,
-            "stdError": 0.0929,
+            "hitRate": 0.6957,
+            "stdError": 0.0959,
             "ci95": {
-              "low": 0.5491,
-              "high": 0.8937
+              "low": 0.4913,
+              "high": 0.844
             }
           },
           {
             "th": 55,
-            "n": 10,
+            "n": 11,
             "correct": 7,
-            "hitRate": 0.7,
-            "stdError": 0.1449,
+            "hitRate": 0.6364,
+            "stdError": 0.145,
             "ci95": {
-              "low": 0.3968,
-              "high": 0.8922
+              "low": 0.3538,
+              "high": 0.8483
             }
           },
           {
@@ -1599,24 +1599,24 @@
           },
           {
             "th": 65,
-            "n": 3,
+            "n": 4,
             "correct": 2,
-            "hitRate": 0.6667,
-            "stdError": 0.2722,
+            "hitRate": 0.5,
+            "stdError": 0.25,
             "ci95": {
-              "low": 0.2077,
-              "high": 0.9385
+              "low": 0.15,
+              "high": 0.85
             }
           },
           {
             "th": 70,
-            "n": 1,
+            "n": 2,
             "correct": 1,
-            "hitRate": 1,
-            "stdError": 0,
+            "hitRate": 0.5,
+            "stdError": 0.3536,
             "ci95": {
-              "low": 0.2065,
-              "high": 1
+              "low": 0.0945,
+              "high": 0.9055
             }
           },
           {
@@ -1649,13 +1649,13 @@
           }
         },
         "medium": {
-          "n": 3,
+          "n": 4,
           "correct": 1,
-          "hitRate": 0.3333,
-          "stdError": 0.2722,
+          "hitRate": 0.25,
+          "stdError": 0.2165,
           "ci95": {
-            "low": 0.0615,
-            "high": 0.7923
+            "low": 0.0456,
+            "high": 0.6994
           }
         },
         "low": {
@@ -1669,40 +1669,51 @@
           }
         },
         "all": {
-          "n": 11,
+          "n": 12,
           "correct": 2,
-          "hitRate": 0.1818,
-          "stdError": 0.1163,
+          "hitRate": 0.1667,
+          "stdError": 0.1076,
           "ci95": {
-            "low": 0.0514,
-            "high": 0.477
+            "low": 0.047,
+            "high": 0.448
           }
         },
         "thresholds": [
           {
             "th": 30,
-            "n": 11,
+            "n": 12,
             "correct": 2,
-            "hitRate": 0.1818,
-            "stdError": 0.1163,
+            "hitRate": 0.1667,
+            "stdError": 0.1076,
             "ci95": {
-              "low": 0.0514,
-              "high": 0.477
+              "low": 0.047,
+              "high": 0.448
             }
           },
           {
             "th": 35,
-            "n": 11,
+            "n": 12,
             "correct": 2,
-            "hitRate": 0.1818,
-            "stdError": 0.1163,
+            "hitRate": 0.1667,
+            "stdError": 0.1076,
             "ci95": {
-              "low": 0.0514,
-              "high": 0.477
+              "low": 0.047,
+              "high": 0.448
             }
           },
           {
             "th": 40,
+            "n": 8,
+            "correct": 2,
+            "hitRate": 0.25,
+            "stdError": 0.1531,
+            "ci95": {
+              "low": 0.0715,
+              "high": 0.5907
+            }
+          },
+          {
+            "th": 45,
             "n": 7,
             "correct": 2,
             "hitRate": 0.2857,
@@ -1713,47 +1724,36 @@
             }
           },
           {
-            "th": 45,
-            "n": 6,
-            "correct": 2,
-            "hitRate": 0.3333,
-            "stdError": 0.1925,
-            "ci95": {
-              "low": 0.0968,
-              "high": 0.7
-            }
-          },
-          {
             "th": 50,
-            "n": 4,
+            "n": 5,
             "correct": 2,
-            "hitRate": 0.5,
-            "stdError": 0.25,
+            "hitRate": 0.4,
+            "stdError": 0.2191,
             "ci95": {
-              "low": 0.15,
-              "high": 0.85
+              "low": 0.1176,
+              "high": 0.7693
             }
           },
           {
             "th": 55,
-            "n": 2,
+            "n": 3,
             "correct": 2,
-            "hitRate": 1,
-            "stdError": 0,
+            "hitRate": 0.6667,
+            "stdError": 0.2722,
             "ci95": {
-              "low": 0.3424,
-              "high": 1
+              "low": 0.2077,
+              "high": 0.9385
             }
           },
           {
             "th": 60,
-            "n": 2,
+            "n": 3,
             "correct": 2,
-            "hitRate": 1,
-            "stdError": 0,
+            "hitRate": 0.6667,
+            "stdError": 0.2722,
             "ci95": {
-              "low": 0.3424,
-              "high": 1
+              "low": 0.2077,
+              "high": 0.9385
             }
           },
           {
@@ -1808,122 +1808,122 @@
           "ci95": null
         },
         "medium": {
-          "n": 23,
-          "correct": 5,
-          "hitRate": 0.2174,
-          "stdError": 0.086,
+          "n": 22,
+          "correct": 6,
+          "hitRate": 0.2727,
+          "stdError": 0.095,
           "ci95": {
-            "low": 0.0966,
-            "high": 0.419
+            "low": 0.1315,
+            "high": 0.4815
           }
         },
         "low": {
-          "n": 17,
-          "correct": 9,
-          "hitRate": 0.5294,
-          "stdError": 0.1211,
+          "n": 15,
+          "correct": 7,
+          "hitRate": 0.4667,
+          "stdError": 0.1288,
           "ci95": {
-            "low": 0.3096,
-            "high": 0.7383
+            "low": 0.2481,
+            "high": 0.6988
           }
         },
         "all": {
-          "n": 40,
-          "correct": 14,
-          "hitRate": 0.35,
-          "stdError": 0.0754,
+          "n": 37,
+          "correct": 13,
+          "hitRate": 0.3514,
+          "stdError": 0.0785,
           "ci95": {
-            "low": 0.2213,
-            "high": 0.5049
+            "low": 0.2183,
+            "high": 0.5124
           }
         },
         "thresholds": [
           {
             "th": 30,
-            "n": 40,
-            "correct": 14,
-            "hitRate": 0.35,
-            "stdError": 0.0754,
+            "n": 37,
+            "correct": 13,
+            "hitRate": 0.3514,
+            "stdError": 0.0785,
             "ci95": {
-              "low": 0.2213,
-              "high": 0.5049
+              "low": 0.2183,
+              "high": 0.5124
             }
           },
           {
             "th": 35,
-            "n": 40,
-            "correct": 14,
-            "hitRate": 0.35,
-            "stdError": 0.0754,
+            "n": 37,
+            "correct": 13,
+            "hitRate": 0.3514,
+            "stdError": 0.0785,
             "ci95": {
-              "low": 0.2213,
-              "high": 0.5049
+              "low": 0.2183,
+              "high": 0.5124
             }
           },
           {
             "th": 40,
-            "n": 38,
-            "correct": 12,
-            "hitRate": 0.3158,
-            "stdError": 0.0754,
+            "n": 35,
+            "correct": 11,
+            "hitRate": 0.3143,
+            "stdError": 0.0785,
             "ci95": {
-              "low": 0.1908,
-              "high": 0.4746
+              "low": 0.1855,
+              "high": 0.4798
             }
           },
           {
             "th": 45,
-            "n": 31,
+            "n": 29,
             "correct": 11,
-            "hitRate": 0.3548,
-            "stdError": 0.0859,
+            "hitRate": 0.3793,
+            "stdError": 0.0901,
             "ci95": {
-              "low": 0.2112,
-              "high": 0.5305
+              "low": 0.2269,
+              "high": 0.56
             }
           },
           {
             "th": 50,
-            "n": 23,
-            "correct": 5,
-            "hitRate": 0.2174,
-            "stdError": 0.086,
+            "n": 22,
+            "correct": 6,
+            "hitRate": 0.2727,
+            "stdError": 0.095,
             "ci95": {
-              "low": 0.0966,
-              "high": 0.419
+              "low": 0.1315,
+              "high": 0.4815
             }
           },
           {
             "th": 55,
-            "n": 18,
+            "n": 16,
             "correct": 4,
-            "hitRate": 0.2222,
-            "stdError": 0.098,
+            "hitRate": 0.25,
+            "stdError": 0.1083,
             "ci95": {
-              "low": 0.09,
-              "high": 0.4521
+              "low": 0.1018,
+              "high": 0.495
             }
           },
           {
             "th": 60,
-            "n": 11,
+            "n": 10,
             "correct": 3,
-            "hitRate": 0.2727,
-            "stdError": 0.1343,
+            "hitRate": 0.3,
+            "stdError": 0.1449,
             "ci95": {
-              "low": 0.0975,
-              "high": 0.5656
+              "low": 0.1078,
+              "high": 0.6032
             }
           },
           {
             "th": 65,
-            "n": 6,
+            "n": 5,
             "correct": 2,
-            "hitRate": 0.3333,
-            "stdError": 0.1925,
+            "hitRate": 0.4,
+            "stdError": 0.2191,
             "ci95": {
-              "low": 0.0968,
-              "high": 0.7
+              "low": 0.1176,
+              "high": 0.7693
             }
           },
           {
@@ -1957,91 +1957,91 @@
   "winnerMethod": {
     "ge3": {
       "all": {
-        "n": 130,
-        "correct": 39,
-        "hitRate": 0.3,
-        "stdError": 0.0402,
+        "n": 122,
+        "correct": 47,
+        "hitRate": 0.3852,
+        "stdError": 0.0441,
         "ci95": {
-          "low": 0.2279,
-          "high": 0.3836
+          "low": 0.3036,
+          "high": 0.4738
         }
       },
       "thresholds": [
         {
           "th": 15,
-          "n": 130,
-          "correct": 39,
-          "hitRate": 0.3,
-          "stdError": 0.0402,
+          "n": 122,
+          "correct": 47,
+          "hitRate": 0.3852,
+          "stdError": 0.0441,
           "ci95": {
-            "low": 0.2279,
-            "high": 0.3836
+            "low": 0.3036,
+            "high": 0.4738
           }
         },
         {
           "th": 20,
-          "n": 130,
-          "correct": 39,
-          "hitRate": 0.3,
-          "stdError": 0.0402,
+          "n": 122,
+          "correct": 47,
+          "hitRate": 0.3852,
+          "stdError": 0.0441,
           "ci95": {
-            "low": 0.2279,
-            "high": 0.3836
+            "low": 0.3036,
+            "high": 0.4738
           }
         },
         {
           "th": 25,
-          "n": 110,
-          "correct": 33,
-          "hitRate": 0.3,
-          "stdError": 0.0437,
+          "n": 107,
+          "correct": 43,
+          "hitRate": 0.4019,
+          "stdError": 0.0474,
           "ci95": {
-            "low": 0.2223,
-            "high": 0.3912
+            "low": 0.3139,
+            "high": 0.4966
           }
         },
         {
           "th": 30,
-          "n": 82,
-          "correct": 25,
-          "hitRate": 0.3049,
-          "stdError": 0.0508,
+          "n": 71,
+          "correct": 31,
+          "hitRate": 0.4366,
+          "stdError": 0.0589,
           "ci95": {
-            "low": 0.2158,
-            "high": 0.4114
+            "low": 0.3275,
+            "high": 0.5523
           }
         },
         {
           "th": 35,
-          "n": 52,
-          "correct": 17,
-          "hitRate": 0.3269,
-          "stdError": 0.0651,
+          "n": 42,
+          "correct": 15,
+          "hitRate": 0.3571,
+          "stdError": 0.0739,
           "ci95": {
-            "low": 0.2152,
-            "high": 0.4624
+            "low": 0.2299,
+            "high": 0.5083
           }
         },
         {
           "th": 40,
-          "n": 19,
-          "correct": 7,
-          "hitRate": 0.3684,
-          "stdError": 0.1107,
+          "n": 14,
+          "correct": 9,
+          "hitRate": 0.6429,
+          "stdError": 0.1281,
           "ci95": {
-            "low": 0.1915,
-            "high": 0.5896
+            "low": 0.3876,
+            "high": 0.8366
           }
         },
         {
           "th": 45,
-          "n": 6,
+          "n": 5,
           "correct": 3,
-          "hitRate": 0.5,
-          "stdError": 0.2041,
+          "hitRate": 0.6,
+          "stdError": 0.2191,
           "ci95": {
-            "low": 0.1876,
-            "high": 0.8124
+            "low": 0.2307,
+            "high": 0.8824
           }
         },
         {
@@ -2075,80 +2075,80 @@
     },
     "lt3": {
       "all": {
-        "n": 64,
+        "n": 67,
         "correct": 22,
-        "hitRate": 0.3438,
-        "stdError": 0.0594,
+        "hitRate": 0.3284,
+        "stdError": 0.0574,
         "ci95": {
-          "low": 0.2392,
-          "high": 0.466
+          "low": 0.2279,
+          "high": 0.4474
         }
       },
       "thresholds": [
         {
           "th": 15,
-          "n": 64,
+          "n": 67,
           "correct": 22,
-          "hitRate": 0.3438,
-          "stdError": 0.0594,
+          "hitRate": 0.3284,
+          "stdError": 0.0574,
           "ci95": {
-            "low": 0.2392,
-            "high": 0.466
+            "low": 0.2279,
+            "high": 0.4474
           }
         },
         {
           "th": 20,
-          "n": 64,
+          "n": 67,
           "correct": 22,
-          "hitRate": 0.3438,
-          "stdError": 0.0594,
+          "hitRate": 0.3284,
+          "stdError": 0.0574,
           "ci95": {
-            "low": 0.2392,
-            "high": 0.466
+            "low": 0.2279,
+            "high": 0.4474
           }
         },
         {
           "th": 25,
-          "n": 56,
+          "n": 59,
           "correct": 21,
-          "hitRate": 0.375,
-          "stdError": 0.0647,
+          "hitRate": 0.3559,
+          "stdError": 0.0623,
           "ci95": {
-            "low": 0.2601,
-            "high": 0.5059
+            "low": 0.246,
+            "high": 0.4834
           }
         },
         {
           "th": 30,
-          "n": 40,
+          "n": 43,
           "correct": 17,
-          "hitRate": 0.425,
-          "stdError": 0.0782,
+          "hitRate": 0.3953,
+          "stdError": 0.0746,
           "ci95": {
-            "low": 0.2851,
-            "high": 0.578
+            "low": 0.2637,
+            "high": 0.5442
           }
         },
         {
           "th": 35,
-          "n": 20,
+          "n": 23,
           "correct": 7,
-          "hitRate": 0.35,
-          "stdError": 0.1067,
+          "hitRate": 0.3043,
+          "stdError": 0.0959,
           "ci95": {
-            "low": 0.1812,
-            "high": 0.5671
+            "low": 0.156,
+            "high": 0.5087
           }
         },
         {
           "th": 40,
-          "n": 9,
+          "n": 10,
           "correct": 4,
-          "hitRate": 0.4444,
-          "stdError": 0.1656,
+          "hitRate": 0.4,
+          "stdError": 0.1549,
           "ci95": {
-            "low": 0.1888,
-            "high": 0.7333
+            "low": 0.1682,
+            "high": 0.6873
           }
         },
         {
@@ -2198,120 +2198,120 @@
   "methodTop2": {
     "ge3": {
       "high": {
-        "n": 2,
-        "correct": 2,
+        "n": 1,
+        "correct": 1,
         "hitRate": 1,
         "stdError": 0,
         "ci95": {
-          "low": 0.3424,
+          "low": 0.2065,
           "high": 1
         }
       },
       "medium": {
-        "n": 79,
-        "correct": 43,
-        "hitRate": 0.5443,
-        "stdError": 0.056,
+        "n": 67,
+        "correct": 40,
+        "hitRate": 0.597,
+        "stdError": 0.0599,
         "ci95": {
-          "low": 0.435,
-          "high": 0.6495
+          "low": 0.4774,
+          "high": 0.7061
         }
       },
       "low": {
-        "n": 49,
-        "correct": 23,
-        "hitRate": 0.4694,
-        "stdError": 0.0713,
+        "n": 54,
+        "correct": 34,
+        "hitRate": 0.6296,
+        "stdError": 0.0657,
         "ci95": {
-          "low": 0.337,
-          "high": 0.6062
+          "low": 0.4963,
+          "high": 0.7458
         }
       },
       "all": {
-        "n": 130,
-        "correct": 68,
-        "hitRate": 0.5231,
-        "stdError": 0.0438,
+        "n": 122,
+        "correct": 75,
+        "hitRate": 0.6148,
+        "stdError": 0.0441,
         "ci95": {
-          "low": 0.4378,
-          "high": 0.607
+          "low": 0.5262,
+          "high": 0.6964
         }
       },
       "thresholds": [
         {
           "th": 40,
-          "n": 125,
-          "correct": 65,
-          "hitRate": 0.52,
-          "stdError": 0.0447,
+          "n": 119,
+          "correct": 73,
+          "hitRate": 0.6134,
+          "stdError": 0.0446,
           "ci95": {
-            "low": 0.4331,
-            "high": 0.6057
+            "low": 0.5237,
+            "high": 0.6961
           }
         },
         {
           "th": 45,
-          "n": 109,
+          "n": 98,
           "correct": 62,
-          "hitRate": 0.5688,
-          "stdError": 0.0474,
+          "hitRate": 0.6327,
+          "stdError": 0.0487,
           "ci95": {
-            "low": 0.4751,
-            "high": 0.6579
+            "low": 0.5339,
+            "high": 0.7214
           }
         },
         {
           "th": 50,
-          "n": 81,
-          "correct": 45,
-          "hitRate": 0.5556,
-          "stdError": 0.0552,
+          "n": 68,
+          "correct": 41,
+          "hitRate": 0.6029,
+          "stdError": 0.0593,
           "ci95": {
-            "low": 0.4473,
-            "high": 0.6588
+            "low": 0.4842,
+            "high": 0.7107
           }
         },
         {
           "th": 55,
-          "n": 52,
-          "correct": 28,
-          "hitRate": 0.5385,
-          "stdError": 0.0691,
+          "n": 37,
+          "correct": 21,
+          "hitRate": 0.5676,
+          "stdError": 0.0814,
           "ci95": {
-            "low": 0.405,
-            "high": 0.6666
+            "low": 0.4091,
+            "high": 0.7133
           }
         },
         {
           "th": 60,
-          "n": 28,
-          "correct": 16,
-          "hitRate": 0.5714,
-          "stdError": 0.0935,
+          "n": 20,
+          "correct": 14,
+          "hitRate": 0.7,
+          "stdError": 0.1025,
           "ci95": {
-            "low": 0.3907,
-            "high": 0.7349
+            "low": 0.481,
+            "high": 0.8545
           }
         },
         {
           "th": 65,
-          "n": 9,
+          "n": 7,
           "correct": 5,
-          "hitRate": 0.5556,
-          "stdError": 0.1656,
+          "hitRate": 0.7143,
+          "stdError": 0.1707,
           "ci95": {
-            "low": 0.2667,
-            "high": 0.8112
+            "low": 0.3589,
+            "high": 0.9178
           }
         },
         {
           "th": 70,
-          "n": 2,
-          "correct": 2,
+          "n": 1,
+          "correct": 1,
           "hitRate": 1,
           "stdError": 0,
           "ci95": {
-            "low": 0.3424,
+            "low": 0.2065,
             "high": 1
           }
         },
@@ -2337,78 +2337,78 @@
         }
       },
       "medium": {
-        "n": 41,
-        "correct": 26,
-        "hitRate": 0.6341,
-        "stdError": 0.0752,
+        "n": 45,
+        "correct": 28,
+        "hitRate": 0.6222,
+        "stdError": 0.0723,
         "ci95": {
-          "low": 0.4812,
-          "high": 0.7641
+          "low": 0.4763,
+          "high": 0.7489
         }
       },
       "low": {
-        "n": 22,
+        "n": 21,
         "correct": 11,
-        "hitRate": 0.5,
-        "stdError": 0.1066,
+        "hitRate": 0.5238,
+        "stdError": 0.109,
         "ci95": {
-          "low": 0.3072,
-          "high": 0.6928
+          "low": 0.3237,
+          "high": 0.7166
         }
       },
       "all": {
-        "n": 64,
-        "correct": 37,
-        "hitRate": 0.5781,
-        "stdError": 0.0617,
+        "n": 67,
+        "correct": 39,
+        "hitRate": 0.5821,
+        "stdError": 0.0603,
         "ci95": {
-          "low": 0.4561,
-          "high": 0.6913
+          "low": 0.4627,
+          "high": 0.6926
         }
       },
       "thresholds": [
         {
           "th": 40,
-          "n": 64,
-          "correct": 37,
-          "hitRate": 0.5781,
-          "stdError": 0.0617,
+          "n": 67,
+          "correct": 39,
+          "hitRate": 0.5821,
+          "stdError": 0.0603,
           "ci95": {
-            "low": 0.4561,
-            "high": 0.6913
+            "low": 0.4627,
+            "high": 0.6926
           }
         },
         {
           "th": 45,
-          "n": 56,
-          "correct": 34,
-          "hitRate": 0.6071,
-          "stdError": 0.0653,
+          "n": 60,
+          "correct": 36,
+          "hitRate": 0.6,
+          "stdError": 0.0632,
           "ci95": {
-            "low": 0.4763,
-            "high": 0.7242
+            "low": 0.4737,
+            "high": 0.7143
           }
         },
         {
           "th": 50,
-          "n": 42,
-          "correct": 26,
-          "hitRate": 0.619,
-          "stdError": 0.0749,
+          "n": 46,
+          "correct": 28,
+          "hitRate": 0.6087,
+          "stdError": 0.072,
           "ci95": {
-            "low": 0.4681,
-            "high": 0.75
+            "low": 0.4646,
+            "high": 0.7361
           }
         },
         {
           "th": 55,
-          "n": 27,
-          "correct": 17,
-          "hitRate": 0.6296,
-          "stdError": 0.0929,
+          "n": 30,
+          "correct": 19,
+          "hitRate": 0.6333,
+          "stdError": 0.088,
           "ci95": {
-            "low": 0.4423,
-            "high": 0.7847
+            "low": 0.4551,
+            "high": 0.7813
           }
         },
         {

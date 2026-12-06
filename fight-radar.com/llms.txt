@@ -8,16 +8,16 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-05, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-06, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
-- Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes; duration OVER 2.5 rounds
+- Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes
 - Alex Pereira vs Sergei Pavlovich (Heavyweight, 3 rounds): winner Sergei Pavlovich; method KO/TKO; duration OVER 1.5 rounds
 - Brandon Moreno vs Charles Johnson (Flyweight, 3 rounds): winner Brandon Moreno; method Decision; duration OVER 1.5 rounds
 - Damian Pinas vs Chris Ewert (Middleweight, 3 rounds): no pick
 - Kyler Phillips vs Ethyn Ewing (Bantamweight, 3 rounds): winner Ethyn Ewing; method Decision; duration OVER 1.5 rounds
-- Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper; method Submission; duration OVER 1.5 rounds
+- Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper
 - Chris Gutierrez vs Cody Haddon (Bantamweight, 3 rounds): winner Cody Haddon; method Decision; duration OVER 1.5 rounds
 - Quentin Pasley vs Junior Tafa (Light Heavyweight, 3 rounds): no pick
 - Jacqueline Cavalcanti vs Michelle Montague (Women's Bantamweight, 3 rounds): winner Jacqueline Cavalcanti; method Decision; duration OVER 1.5 rounds
@@ -28,12 +28,12 @@ Published on 2026-12-05, before these events. Once an event has taken place, its
 - Yair Rodriguez vs Steve Garcia (Featherweight, 5 rounds): winner Steve Garcia; method KO/TKO
 - Daniel Rodriguez vs Roberto Soldic (Welterweight, 3 rounds): winner Roberto Soldic; method Decision; duration OVER 1.5 rounds
 - Chidi Njokuani vs Ignacio Bahamondes (Welterweight, 3 rounds): winner Ignacio Bahamondes; method KO/TKO; duration OVER 1.5 rounds
-- Geoff Neal vs Chris Curtis (Welterweight, 3 rounds): winner Geoff Neal; method Decision; duration OVER 1.5 rounds
+- Geoff Neal vs Chris Curtis (Welterweight, 3 rounds): winner Geoff Neal; method KO/TKO; duration OVER 1.5 rounds
 - Ryan Spann vs Louie Sutherland (Heavyweight, 3 rounds): winner Louie Sutherland; method KO/TKO; duration UNDER 1.5 rounds
 - Kennedy Nzechukwu vs Elisha Ellison (Heavyweight, 3 rounds): winner Kennedy Nzechukwu; method KO/TKO
 - Gilbert Urbina vs Robert Valentin (Middleweight, 3 rounds): winner Gilbert Urbina; method KO/TKO; duration UNDER 1.5 rounds
 - Alden Coria vs Michael Aljarouj (Flyweight, 3 rounds): winner Alden Coria; method Submission; duration OVER 1.5 rounds
-- Diego Ferreira vs MarQuel Mederos (Lightweight, 3 rounds): winner MarQuel Mederos; method Decision; duration OVER 1.5 rounds
+- Diego Ferreira vs MarQuel Mederos (Lightweight, 3 rounds): winner MarQuel Mederos; method KO/TKO; duration OVER 1.5 rounds
 - Magomed Zaynukov vs Piero Guaylupo (Lightweight, 3 rounds): no pick
 - John Garza vs Toshiomi Kazama (Bantamweight, 3 rounds): winner John Garza; method KO/TKO; duration OVER 1.5 rounds
 - Steven Asplund vs Gokhan Saricam (Heavyweight, 3 rounds): winner Steven Asplund; method KO/TKO; duration OVER 1.5 rounds
@@ -41,10 +41,10 @@ Published on 2026-12-05, before these events. Once an event has taken place, its
 
 **UFC Fight Night: Bonfim vs. Brady (2027-01-23, Las Vegas, Nevada, USA)**
 
-- Gabriel Bonfim vs Sean Brady (Welterweight, 5 rounds): winner Gabriel Bonfim; duration OVER 2.5 rounds
+- Gabriel Bonfim vs Sean Brady (Welterweight, 5 rounds): winner Gabriel Bonfim; method Submission; duration OVER 2.5 rounds
 - Pat Sabatini vs Vinicius Oliveira (Featherweight, 3 rounds): winner Vinicius Oliveira; method Submission; duration OVER 1.5 rounds
-- Neil Magny vs Daniil Donchenko (Welterweight, 3 rounds): winner Daniil Donchenko; duration OVER 1.5 rounds
-- Azamat Bekoev vs Eric McConico (Middleweight, 3 rounds): winner Azamat Bekoev; method KO/TKO; duration UNDER 1.5 rounds
+- Neil Magny vs Daniil Donchenko (Welterweight, 3 rounds): winner Daniil Donchenko; method KO/TKO; duration OVER 1.5 rounds
+- Azamat Bekoev vs Eric McConico (Middleweight, 3 rounds): winner Azamat Bekoev; method KO/TKO
 - Yadier del Valle vs Ezra Elliott (Featherweight, 3 rounds): winner Ezra Elliott; method KO/TKO; duration OVER 1.5 rounds
 - Trent Miller vs Nick Klein (Middleweight, 3 rounds): no pick
 - Ramon Taveras vs Roman Gabriel Puga (Featherweight, 3 rounds): no pick
@@ -61,16 +61,16 @@ Published on 2026-12-05, before these events. Once an event has taken place, its
 - Serhiy Sidey vs Louis Lee Scott (Bantamweight, 3 rounds): no pick
 - Cam Nelson vs Sean Clancy Jr. (Welterweight, 3 rounds): no pick
 - Tanner Boser vs Jose Montanha (Heavyweight, 3 rounds): winner Jose Montanha; method KO/TKO
-- Marc-Andre Barriault vs Tresean Gore (Middleweight, 3 rounds): winner Tresean Gore; method KO/TKO; duration OVER 1.5 rounds
+- Marc-Andre Barriault vs Tresean Gore (Middleweight, 3 rounds): winner Tresean Gore; duration OVER 1.5 rounds
 - Gable Steveson vs Terrance Chatman (Heavyweight, 3 rounds): winner Gable Steveson; method KO/TKO
 - Julien Leblanc vs Vlasto Cepo (Middleweight, 3 rounds): method KO/TKO
 
 **UFC Fight Night: Salkilld vs. Saint Denis (2027-02-06, Sydney, New South Wales, Australia)**
 
-- Quillan Salkilld vs Benoit Saint Denis (Lightweight, 5 rounds): winner Quillan Salkilld; method KO/TKO; duration UNDER 2.5 rounds
+- Quillan Salkilld vs Benoit Saint Denis (Lightweight, 5 rounds): winner Quillan Salkilld; method KO/TKO
 - Bogdan Guskov vs Robert Whittaker (Light Heavyweight, 3 rounds): winner Robert Whittaker; method KO/TKO; duration OVER 1.5 rounds
 - Marwan Rahiki vs JooSang Yoo (Featherweight, 3 rounds): winner Marwan Rahiki; method KO/TKO; duration OVER 1.5 rounds
-- Kaan Ofli vs Joanderson Brito (Featherweight, 3 rounds): winner Joanderson Brito; method Decision; duration OVER 1.5 rounds
+- Kaan Ofli vs Joanderson Brito (Featherweight, 3 rounds): winner Joanderson Brito; duration OVER 1.5 rounds
 - George Mangos vs Dagiisuren Chagnaadorj (Featherweight, 3 rounds): no pick
 - Rabindra Dhant vs Ryo Tajima (Bantamweight, 3 rounds): no pick
 - Jiniushiyue vs Takaya Suzuki (Flyweight, 3 rounds): no pick
@@ -79,11 +79,11 @@ Published on 2026-12-05, before these events. Once an event has taken place, its
 
 **UFC Fight Night: Pyfer vs. Nickal (2027-02-13, Cleveland, Ohio, USA)**
 
-- Joe Pyfer vs Bo Nickal (Middleweight, 5 rounds): winner Bo Nickal; method KO/TKO; duration OVER 2.5 rounds
+- Joe Pyfer vs Bo Nickal (Middleweight, 5 rounds): winner Bo Nickal; method KO/TKO
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-05.
+The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-06.
 
 - Winner: 76 of 125 correct (61%)
 - Method: 68 of 139 correct (49%)
