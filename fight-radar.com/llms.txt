@@ -15,6 +15,7 @@ Published on 2026-12-07, before these events. Once an event has taken place, its
 - Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes
 - Alex Pereira vs Sergei Pavlovich (Heavyweight, 3 rounds): winner Sergei Pavlovich; method KO/TKO; duration OVER 1.5 rounds
 - Brandon Moreno vs Charles Johnson (Flyweight, 3 rounds): winner Brandon Moreno; method Decision; duration OVER 1.5 rounds
+- King Green vs Jared Gordon (Catch Weight, 3 rounds): winner King Green; method KO/TKO; duration OVER 1.5 rounds
 - Damian Pinas vs Chris Ewert (Light Heavyweight, 3 rounds): no pick
 - Kyler Phillips vs Ethyn Ewing (Bantamweight, 3 rounds): winner Ethyn Ewing; method Decision; duration OVER 1.5 rounds
 - Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper
@@ -22,6 +23,7 @@ Published on 2026-12-07, before these events. Once an event has taken place, its
 - Quentin Pasley vs Junior Tafa (Light Heavyweight, 3 rounds): no pick
 - Jacqueline Cavalcanti vs Michelle Montague (Women's Bantamweight, 3 rounds): winner Jacqueline Cavalcanti; method Decision; duration OVER 1.5 rounds
 - Malcolm Wellmaker vs John Yannis (Featherweight, 3 rounds): winner John Yannis; method KO/TKO; duration OVER 1.5 rounds
+- Angela Hill vs Shanelle Dyer (Women's Strawweight, 3 rounds): winner Shanelle Dyer; method Decision; duration OVER 1.5 rounds
 - Roque Conceicao vs Nilson Rojas (Flyweight, 3 rounds): no pick
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
@@ -84,7 +86,7 @@ Published on 2026-12-07, before these events. Once an event has taken place, its
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-06.
+The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-07.
 
 - Winner: 76 of 125 correct (61%)
 - Method: 68 of 139 correct (49%)

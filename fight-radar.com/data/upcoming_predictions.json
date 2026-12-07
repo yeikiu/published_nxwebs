@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T03:37:56.878Z",
+  "generatedAt": "2026-12-07T16:11:46.051Z",
   "provenance": {
-    "fightersCsvSha256": "d77d3b916f6bb247fb26cb220822b144fd03329aec92fbf5fec7dea7c59cc3dd",
-    "upcomingEventsSha256": "36c5f543caf07cdb901a66822c4e99d5d967c4ebb0a4be970fe713be5f9546bf",
-    "appVersion": "2.0.11"
+    "fightersCsvSha256": "97b6b5689c9138565b0fbd7d03e12d043d24479710183bd36bc623fa6815e5e1",
+    "upcomingEventsSha256": "6bf39dfb5549b13272e5683b16be4dce1a273e11aa193baf4e61b8727e78d8bc",
+    "appVersion": "2.0.12"
   },
   "summary": {
     "totalEvents": 6,
-    "totalFights": 54,
-    "predictedFights": 39,
+    "totalFights": 56,
+    "predictedFights": 41,
     "noDataFights": 15
   },
   "events": [
@@ -16,7 +16,7 @@
       "dateKey": "12-12-2026",
       "eventName": "UFC 335: Oliveira vs. Lopes",
       "location": "Las Vegas, Nevada, USA",
-      "startTime": "2026-12-12T21:00Z",
+      "startTime": "2026-12-12T22:00Z",
       "fights": [
         {
           "fightId": "b16594385ac4e86f",
@@ -193,6 +193,81 @@
           "radar": {
             "winnerUrl": "http://ufcstats.com/fighter-details/792be9a24df82ed6",
             "method": "decision",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "6135a3fe171e1451",
+          "fighter1": "King Green",
+          "fighter2": "Jared Gordon (Flash)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/887961364be5ceb3",
+          "fighter2Url": "http://ufcstats.com/fighter-details/7026eca45f65377b",
+          "fighter1Image": "img/king_green.png",
+          "fighter2Image": "img/jared_gordon.png",
+          "weightClass": "Catch Weight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "King Green",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 63,
+              "calibratedConfidence": 63,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.63
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 50.6,
+                "calibratedConfidence": 59.1,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.76,
+                  "pKo": 0.66
+                }
+              },
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 25.8,
+                "calibratedConfidence": 25.8,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.76,
+                  "pKo": 0.66
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 58.5,
+                "calibratedConfidence": 58.5,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.59
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/887961364be5ceb3",
+            "method": "ko",
             "duration": {
               "side": "over"
             }
@@ -569,6 +644,81 @@
           "radar": {
             "winnerUrl": "http://ufcstats.com/fighter-details/450bcab0968562c4",
             "method": "ko",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "72640e11f22b2ed6",
+          "fighter1": "Angela Hill (Overkill)",
+          "fighter2": "Shanelle Dyer (The Nightmare)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/f0feeb2192937424",
+          "fighter2Url": "http://ufcstats.com/fighter-details/cfbb3edab781dfd2",
+          "fighter1Image": "img/angela_hill.png",
+          "fighter2Image": "img/shanelle_dyer_the_nightmare.png",
+          "weightClass": "Women's Strawweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Shanelle Dyer",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 69.6,
+              "calibratedConfidence": 69.6,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.3
+              }
+            },
+            "methods": [
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 51.9,
+                "calibratedConfidence": 51.9,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.48,
+                  "pKo": 0.53
+                }
+              },
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 25.4,
+                "calibratedConfidence": 25.4,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.48,
+                  "pKo": 0.53
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 75.5,
+                "calibratedConfidence": 75.5,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.75
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/cfbb3edab781dfd2",
+            "method": "decision",
             "duration": {
               "side": "over"
             }
