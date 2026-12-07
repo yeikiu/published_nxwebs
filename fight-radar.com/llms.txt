@@ -8,19 +8,20 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-06, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-07, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
 - Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes
 - Alex Pereira vs Sergei Pavlovich (Heavyweight, 3 rounds): winner Sergei Pavlovich; method KO/TKO; duration OVER 1.5 rounds
 - Brandon Moreno vs Charles Johnson (Flyweight, 3 rounds): winner Brandon Moreno; method Decision; duration OVER 1.5 rounds
-- Damian Pinas vs Chris Ewert (Middleweight, 3 rounds): no pick
+- Damian Pinas vs Chris Ewert (Light Heavyweight, 3 rounds): no pick
 - Kyler Phillips vs Ethyn Ewing (Bantamweight, 3 rounds): winner Ethyn Ewing; method Decision; duration OVER 1.5 rounds
 - Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper
 - Chris Gutierrez vs Cody Haddon (Bantamweight, 3 rounds): winner Cody Haddon; method Decision; duration OVER 1.5 rounds
 - Quentin Pasley vs Junior Tafa (Light Heavyweight, 3 rounds): no pick
 - Jacqueline Cavalcanti vs Michelle Montague (Women's Bantamweight, 3 rounds): winner Jacqueline Cavalcanti; method Decision; duration OVER 1.5 rounds
+- Malcolm Wellmaker vs John Yannis (Featherweight, 3 rounds): winner John Yannis; method KO/TKO; duration OVER 1.5 rounds
 - Roque Conceicao vs Nilson Rojas (Flyweight, 3 rounds): no pick
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
@@ -88,20 +89,6 @@ The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-
 - Winner: 76 of 125 correct (61%)
 - Method: 68 of 139 correct (49%)
 - Duration: 81 of 117 correct (69%)
-
-The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
-
-## Fight previews
-
-- [Israel Adesanya vs Roman Kopylov](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_israel-adesanya_vs_roman-kopylov.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Ian Machado Garry vs Yaroslav Amosov](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_ian-machado-garry_vs_yaroslav-amosov.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Luke Riley vs Gabriel Santos](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_luke-riley_vs_gabriel-santos.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Magomed Tuchalov vs Ion Cutelaba](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_magomed-tuchalov_vs_ion-cutelaba.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Abdul Hussein vs Hecher Sosa](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_abdul-hussein_vs_hecher-sosa.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Mateusz Rebecki vs Elves Brener](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_mateusz-rebecki_vs_elves-brener.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Bruno Silva vs Jafel Filho](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_bruno-silva_vs_jafel-filho.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Pavel Andrusca vs Mahammadali Osmanli](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_pavel-andrusca_vs_mahammadali-osmanli.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
-- [Marco Tulio vs JunYong Park](https://fight-radar.com/newsletter/2026-12-05/en/newsletter_marco-tulio_vs_junyong-park.html): UFC Fight Night: Adesanya vs. Kopylov, 2026-12-05
 
 ## Sections
 

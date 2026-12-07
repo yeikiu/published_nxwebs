@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T15:58:19.265Z",
+  "generatedAt": "2026-12-07T03:37:56.878Z",
   "provenance": {
-    "fightersCsvSha256": "61ed542bb9741d29e031787ded8ec6d7f74340e55d3d8c355300baea1e2b1a11",
-    "upcomingEventsSha256": "de80f6c4287f59ec596a5c988a6e77021e377088cbb96a613c1fd96c35d59113",
-    "appVersion": "2.0.10"
+    "fightersCsvSha256": "d77d3b916f6bb247fb26cb220822b144fd03329aec92fbf5fec7dea7c59cc3dd",
+    "upcomingEventsSha256": "36c5f543caf07cdb901a66822c4e99d5d967c4ebb0a4be970fe713be5f9546bf",
+    "appVersion": "2.0.11"
   },
   "summary": {
     "totalEvents": 6,
-    "totalFights": 53,
-    "predictedFights": 38,
+    "totalFights": 54,
+    "predictedFights": 39,
     "noDataFights": 15
   },
   "events": [
@@ -32,8 +32,8 @@
             "moneyline": {
               "pick": "Diego Lopes",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 56.2,
-              "calibratedConfidence": 56.2,
+              "rawConfidence": 56.5,
+              "calibratedConfidence": 56.5,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.44
@@ -64,11 +64,11 @@
             "moneyline": {
               "pick": "Sergei Pavlovich",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 50.4,
-              "calibratedConfidence": 50.4,
+              "rawConfidence": 50.7,
+              "calibratedConfidence": 50.7,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
-                "p1": 0.5
+                "p1": 0.49
               }
             },
             "methods": [
@@ -207,7 +207,7 @@
           "fighter1Url": "http://ufcstats.com/fighter-details/fdd22e895a70e4a8",
           "fighter2Url": "http://ufcstats.com/fighter-details/54c2576b7f2f1f57",
           "fighter1Image": "img/damian_pinas_the_baba_yaga.png",
-          "weightClass": "Middleweight",
+          "weightClass": "Light Heavyweight",
           "scheduledRounds": 3,
           "prediction": {
             "methods": [],
@@ -253,7 +253,7 @@
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
-                  "pFinish": 0.33,
+                  "pFinish": 0.32,
                   "pKo": 0.57
                 }
               },
@@ -261,12 +261,12 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 18.5,
-                "calibratedConfidence": 18.5,
+                "rawConfidence": 18.4,
+                "calibratedConfidence": 18.4,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
-                  "pFinish": 0.33,
+                  "pFinish": 0.32,
                   "pKo": 0.57
                 }
               }
@@ -311,8 +311,8 @@
             "moneyline": {
               "pick": "Chase Hooper",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 57.1,
-              "calibratedConfidence": 57.1,
+              "rawConfidence": 56.9,
+              "calibratedConfidence": 56.9,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.57
@@ -355,8 +355,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 47.1,
-                "calibratedConfidence": 47.1,
+                "rawConfidence": 47.2,
+                "calibratedConfidence": 47.2,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -383,8 +383,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 75.3,
-                "calibratedConfidence": 75.3,
+                "rawConfidence": 75.4,
+                "calibratedConfidence": 75.4,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -502,6 +502,81 @@
           "noData": false
         },
         {
+          "fightId": "b12b631121b748eb",
+          "fighter1": "Malcolm Wellmaker (The Machine)",
+          "fighter2": "John Yannis",
+          "fighter1Url": "http://ufcstats.com/fighter-details/2e45d08b3f2f02c8",
+          "fighter2Url": "http://ufcstats.com/fighter-details/450bcab0968562c4",
+          "fighter1Image": "img/malcolm_wellmaker.png",
+          "fighter2Image": "img/john_yannis.png",
+          "weightClass": "Featherweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "John Yannis",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 56.4,
+              "calibratedConfidence": 56.4,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.44
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 51.6,
+                "calibratedConfidence": 59.4,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.67,
+                  "pKo": 0.77
+                }
+              },
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 32.9,
+                "calibratedConfidence": 32.7,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.67,
+                  "pKo": 0.77
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 66.7,
+                "calibratedConfidence": 66.7,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.67
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/450bcab0968562c4",
+            "method": "ko",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
           "fightId": "9e8bbe77760b3dd9",
           "fighter1": "Roque Conceicao",
           "fighter2": "Nilson Rojas (El Rayo)",
@@ -557,8 +632,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 72.4,
-                "calibratedConfidence": 72.4,
+                "rawConfidence": 72.3,
+                "calibratedConfidence": 72.3,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -754,11 +829,11 @@
             "moneyline": {
               "pick": "Geoff Neal",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 52.6,
-              "calibratedConfidence": 52.6,
+              "rawConfidence": 52.3,
+              "calibratedConfidence": 52.3,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
-                "p1": 0.53
+                "p1": 0.52
               }
             },
             "methods": [
@@ -794,8 +869,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 72,
-                "calibratedConfidence": 72,
+                "rawConfidence": 72.1,
+                "calibratedConfidence": 72.1,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -829,8 +904,8 @@
             "moneyline": {
               "pick": "Louie Sutherland",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 61.4,
-              "calibratedConfidence": 61.4,
+              "rawConfidence": 61.2,
+              "calibratedConfidence": 61.2,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.39
@@ -841,7 +916,7 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 44,
+                "rawConfidence": 43.9,
                 "calibratedConfidence": 43.9,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
@@ -854,7 +929,7 @@
                 "pick": "Submission",
                 "predictionKey": "combat_analysis.finish_methods.submission",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 37.1,
+                "rawConfidence": 37,
                 "calibratedConfidence": 32.9,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
@@ -869,8 +944,8 @@
                 "pick": "UNDER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.under_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 57.5,
-                "calibratedConfidence": 57.5,
+                "rawConfidence": 57.4,
+                "calibratedConfidence": 57.4,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.under_1_5_rounds",
                 "metadata": {
@@ -916,8 +991,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 70.7,
-                "calibratedConfidence": 70.7,
+                "rawConfidence": 70.8,
+                "calibratedConfidence": 70.8,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -975,7 +1050,7 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 41.4,
+                "rawConfidence": 41.5,
                 "calibratedConfidence": 43.3,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
@@ -988,8 +1063,8 @@
                 "pick": "Submission",
                 "predictionKey": "combat_analysis.finish_methods.submission",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 40.4,
-                "calibratedConfidence": 43,
+                "rawConfidence": 40.6,
+                "calibratedConfidence": 43.1,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Submission",
@@ -1125,7 +1200,7 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 47.5,
+                "rawConfidence": 47.6,
                 "calibratedConfidence": 44.8,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
@@ -1138,7 +1213,7 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 36.4,
+                "rawConfidence": 36.5,
                 "calibratedConfidence": 32.7,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
@@ -1153,8 +1228,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 67.5,
-                "calibratedConfidence": 67.5,
+                "rawConfidence": 67.4,
+                "calibratedConfidence": 67.4,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -1222,26 +1297,26 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 61.8,
-                "calibratedConfidence": 61.8,
+                "rawConfidence": 57.1,
+                "calibratedConfidence": 57.1,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
-                  "pFinish": 0.77,
-                  "pKo": 0.81
+                  "pFinish": 0.74,
+                  "pKo": 0.77
                 }
               },
               {
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 23.4,
-                "calibratedConfidence": 23.4,
+                "rawConfidence": 26.1,
+                "calibratedConfidence": 26.1,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
-                  "pFinish": 0.77,
-                  "pKo": 0.81
+                  "pFinish": 0.74,
+                  "pKo": 0.77
                 }
               }
             ],
@@ -1285,8 +1360,8 @@
             "moneyline": {
               "pick": "Steven Asplund",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 67.9,
-              "calibratedConfidence": 67.9,
+              "rawConfidence": 67.7,
+              "calibratedConfidence": 67.7,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.68
@@ -1297,8 +1372,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 55.5,
-                "calibratedConfidence": 55.5,
+                "rawConfidence": 55.6,
+                "calibratedConfidence": 55.6,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -1310,8 +1385,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 36.7,
-                "calibratedConfidence": 36.7,
+                "rawConfidence": 36.6,
+                "calibratedConfidence": 36.6,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -1518,8 +1593,8 @@
             "moneyline": {
               "pick": "Vinicius Oliveira",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 51.9,
-              "calibratedConfidence": 51.9,
+              "rawConfidence": 51.6,
+              "calibratedConfidence": 51.6,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.48
@@ -1558,8 +1633,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 70.4,
-                "calibratedConfidence": 70.4,
+                "rawConfidence": 70.2,
+                "calibratedConfidence": 70.2,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -1680,7 +1755,7 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 46,
+                "rawConfidence": 45.9,
                 "calibratedConfidence": 44.4,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
@@ -1693,8 +1768,8 @@
                 "pick": "Submission",
                 "predictionKey": "combat_analysis.finish_methods.submission",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 34.5,
-                "calibratedConfidence": 34.1,
+                "rawConfidence": 34.6,
+                "calibratedConfidence": 34.2,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Submission",
@@ -1727,8 +1802,8 @@
             "moneyline": {
               "pick": "Ezra Elliott",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 61.1,
-              "calibratedConfidence": 61.1,
+              "rawConfidence": 60.9,
+              "calibratedConfidence": 60.9,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.39
@@ -1739,8 +1814,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 47.8,
-                "calibratedConfidence": 47.8,
+                "rawConfidence": 47.7,
+                "calibratedConfidence": 47.7,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -1752,8 +1827,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 36,
-                "calibratedConfidence": 36,
+                "rawConfidence": 36.1,
+                "calibratedConfidence": 36.1,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -1767,8 +1842,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 68.7,
-                "calibratedConfidence": 68.7,
+                "rawConfidence": 68.6,
+                "calibratedConfidence": 68.6,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -2147,8 +2222,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 47.9,
-                "calibratedConfidence": 47.9,
+                "rawConfidence": 48.1,
+                "calibratedConfidence": 48.1,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -2160,8 +2235,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 40.5,
-                "calibratedConfidence": 40.5,
+                "rawConfidence": 40.4,
+                "calibratedConfidence": 40.4,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -2254,8 +2329,8 @@
             "moneyline": {
               "pick": "Jose Montanha",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 56.3,
-              "calibratedConfidence": 56.3,
+              "rawConfidence": 55.6,
+              "calibratedConfidence": 55.6,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.44
@@ -2266,8 +2341,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 62.7,
-                "calibratedConfidence": 62.7,
+                "rawConfidence": 62.8,
+                "calibratedConfidence": 62.8,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -2279,8 +2354,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 23.8,
-                "calibratedConfidence": 23.8,
+                "rawConfidence": 23.7,
+                "calibratedConfidence": 23.7,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -2373,8 +2448,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 53,
-                "calibratedConfidence": 53,
+                "rawConfidence": 53.1,
+                "calibratedConfidence": 53.1,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -2386,8 +2461,8 @@
                 "pick": "Submission",
                 "predictionKey": "combat_analysis.finish_methods.submission",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 32.4,
-                "calibratedConfidence": 32.4,
+                "rawConfidence": 32.3,
+                "calibratedConfidence": 32.3,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Submission",
@@ -2422,8 +2497,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 67.5,
-                "calibratedConfidence": 67.5,
+                "rawConfidence": 67.6,
+                "calibratedConfidence": 67.6,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -2435,8 +2510,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 19.6,
-                "calibratedConfidence": 19.6,
+                "rawConfidence": 19.5,
+                "calibratedConfidence": 19.5,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -2489,26 +2564,26 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 46.8,
-                "calibratedConfidence": 44.6,
+                "rawConfidence": 46.4,
+                "calibratedConfidence": 44.5,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
-                  "pFinish": 0.83,
-                  "pKo": 0.57
+                  "pFinish": 0.82,
+                  "pKo": 0.56
                 }
               },
               {
                 "pick": "Submission",
                 "predictionKey": "combat_analysis.finish_methods.submission",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 35.8,
-                "calibratedConfidence": 32.5,
+                "rawConfidence": 36,
+                "calibratedConfidence": 32.6,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Submission",
-                  "pFinish": 0.83,
-                  "pKo": 0.57
+                  "pFinish": 0.82,
+                  "pKo": 0.56
                 }
               }
             ],
@@ -2536,8 +2611,8 @@
             "moneyline": {
               "pick": "Robert Whittaker",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 57.9,
-              "calibratedConfidence": 57.9,
+              "rawConfidence": 57.6,
+              "calibratedConfidence": 57.6,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.42
@@ -2576,8 +2651,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 60.8,
-                "calibratedConfidence": 60.8,
+                "rawConfidence": 60.9,
+                "calibratedConfidence": 60.9,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -2623,8 +2698,8 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 55.6,
-                "calibratedConfidence": 64.7,
+                "rawConfidence": 55.4,
+                "calibratedConfidence": 64.6,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
@@ -2636,8 +2711,8 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 29.3,
-                "calibratedConfidence": 29.3,
+                "rawConfidence": 29.4,
+                "calibratedConfidence": 29.4,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
@@ -2686,8 +2761,8 @@
             "moneyline": {
               "pick": "Joanderson Brito",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 70.1,
-              "calibratedConfidence": 70.1,
+              "rawConfidence": 69.9,
+              "calibratedConfidence": 69.9,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.3
@@ -2858,8 +2933,8 @@
                 "pick": "OVER 1.5 rounds",
                 "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 67.7,
-                "calibratedConfidence": 67.7,
+                "rawConfidence": 67.6,
+                "calibratedConfidence": 67.6,
                 "reasoningKey": "radar_model.reasoning.duration",
                 "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
@@ -2901,8 +2976,8 @@
             "moneyline": {
               "pick": "Bo Nickal",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 58.4,
-              "calibratedConfidence": 58.4,
+              "rawConfidence": 57.9,
+              "calibratedConfidence": 57.9,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.42

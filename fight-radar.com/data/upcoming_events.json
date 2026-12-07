@@ -57,7 +57,7 @@
           "ufcstats_url": "http://ufcstats.com/fighter-details/54c2576b7f2f1f57",
           "division_ranking": ""
         },
-        "weightClass": "Middleweight",
+        "weightClass": "Light Heavyweight",
         "scheduledRounds": 3
       },
       {
@@ -128,6 +128,20 @@
           "division_ranking": "11"
         },
         "weightClass": "Women's Bantamweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Malcolm Wellmaker (The Machine)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/2e45d08b3f2f02c8",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "John Yannis",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/450bcab0968562c4",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
         "scheduledRounds": 3
       },
       {
