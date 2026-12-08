@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-07, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-08, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
