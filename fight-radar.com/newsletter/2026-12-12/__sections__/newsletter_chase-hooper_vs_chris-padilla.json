@@ -1,0 +1,52 @@
+{
+  "event": "UFC 335: Oliveira vs. Lopes",
+  "event_date": "12 de diciembre de 2026",
+  "event_date_iso": "2026-12-12",
+  "fight": {
+    "fighter_a": "Chase Hooper",
+    "fighter_b": "Chris Padilla",
+    "prediction": "Chase Hooper",
+    "confidence": 56,
+    "band": "medium",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "",
+    "method_prob": 0,
+    "duration": "",
+    "duration_prob": 0,
+    "raw_fighter_a": "Chase Hooper",
+    "raw_fighter_b": "Chris Padilla",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chase+Hooper+%28The+Dream%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chase Hooper</a></strong> llega a este combate sin ranking oficial en el top 15 de peso ligero, con un récord total de carrera de 17-5-1. Su forma reciente muestra altibajos: en los últimos 36 meses acumula 4-2-0 en 6 peleas, incluyendo dos derrotas que conviene no pasar por alto. Pese a ello, su control (92/100) es una de las cifras más altas del radar y sugiere una capacidad notable para imponer ritmo y posición una vez que la pelea entra en terrenos de agarre.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Padilla+%28Taco%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Padilla</a></strong>, también fuera del top 15, presenta un récord total de 18-6-1 y una racha reciente mucho más sólida: 5-0-1 en sus últimas 6 peleas, sin derrotas en ese tramo, aunque con un empate que forma parte de esa cuenta. <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Padilla+%28Taco%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Padilla</a> destaca con un golpeo ofensivo de 54 y, sobre todo, un control de 94 y una amenaza de finalización de 80, los valores más altos de todo el bloque estadístico. Su derribo defensivo de 83 contrasta con un derribo ofensivo más discreto de 29, lo que sugiere que su fortaleza pasa más por neutralizar el juego de piso ajeno que por buscarlo activamente él mismo."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chase+Hooper+%28The+Dream%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chase Hooper</a></strong> llega como favorito con una ligera ventaja en el radar.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Padilla+%28Taco%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Padilla</a></strong> domina el control (94) y no pierde en sus últimas 6 peleas.\nEl desenlace apunta a terminar en pie o sobre la base del dominio posicional, sin una vía de finalización claramente definida."
+    ],
+    "fight_conclusions": [
+      "Ambos peleadores llegan con argumentos sólidos desde el control posicional, lo que promete un enfrentamiento disputado en ese terreno. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chase+Hooper+%28The+Dream%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chase Hooper</a> con un 56% de probabilidad. Por separado, el método más probable de finalización es no definido, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

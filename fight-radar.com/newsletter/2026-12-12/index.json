@@ -1,0 +1,134 @@
+{
+  "event": "UFC 335: Oliveira vs. Lopes",
+  "event_date": "12 de diciembre de 2026",
+  "event_date_iso": "2026-12-12",
+  "generated_at": "2026-12-09T09:07:43Z",
+  "locales": [
+    "en",
+    "es",
+    "fr",
+    "pt"
+  ],
+  "fights": [
+    {
+      "fighter_a": "Charles Oliveira",
+      "fighter_b": "Diego Lopes",
+      "slug_a": "charles-oliveira",
+      "slug_b": "diego-lopes",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_charles-oliveira_vs_diego-lopes.html",
+        "en": "newsletter/2026-12-12/en/newsletter_charles-oliveira_vs_diego-lopes.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_charles-oliveira_vs_diego-lopes.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_charles-oliveira_vs_diego-lopes.html"
+      }
+    },
+    {
+      "fighter_a": "Alex Pereira",
+      "fighter_b": "Sergei Pavlovich",
+      "slug_a": "alex-pereira",
+      "slug_b": "sergei-pavlovich",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_alex-pereira_vs_sergei-pavlovich.html",
+        "en": "newsletter/2026-12-12/en/newsletter_alex-pereira_vs_sergei-pavlovich.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_alex-pereira_vs_sergei-pavlovich.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_alex-pereira_vs_sergei-pavlovich.html"
+      }
+    },
+    {
+      "fighter_a": "Brandon Moreno",
+      "fighter_b": "Charles Johnson",
+      "slug_a": "brandon-moreno",
+      "slug_b": "charles-johnson",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_brandon-moreno_vs_charles-johnson.html",
+        "en": "newsletter/2026-12-12/en/newsletter_brandon-moreno_vs_charles-johnson.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_brandon-moreno_vs_charles-johnson.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_brandon-moreno_vs_charles-johnson.html"
+      }
+    },
+    {
+      "fighter_a": "King Green",
+      "fighter_b": "Jared Gordon",
+      "slug_a": "king-green",
+      "slug_b": "jared-gordon",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_king-green_vs_jared-gordon.html",
+        "en": "newsletter/2026-12-12/en/newsletter_king-green_vs_jared-gordon.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_king-green_vs_jared-gordon.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_king-green_vs_jared-gordon.html"
+      }
+    },
+    {
+      "fighter_a": "Kyler Phillips",
+      "fighter_b": "Ethyn Ewing",
+      "slug_a": "kyler-phillips",
+      "slug_b": "ethyn-ewing",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_kyler-phillips_vs_ethyn-ewing.html",
+        "en": "newsletter/2026-12-12/en/newsletter_kyler-phillips_vs_ethyn-ewing.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_kyler-phillips_vs_ethyn-ewing.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_kyler-phillips_vs_ethyn-ewing.html"
+      }
+    },
+    {
+      "fighter_a": "Chase Hooper",
+      "fighter_b": "Chris Padilla",
+      "slug_a": "chase-hooper",
+      "slug_b": "chris-padilla",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_chase-hooper_vs_chris-padilla.html",
+        "en": "newsletter/2026-12-12/en/newsletter_chase-hooper_vs_chris-padilla.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_chase-hooper_vs_chris-padilla.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_chase-hooper_vs_chris-padilla.html"
+      }
+    },
+    {
+      "fighter_a": "Chris Gutierrez",
+      "fighter_b": "Cody Haddon",
+      "slug_a": "chris-gutierrez",
+      "slug_b": "cody-haddon",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_chris-gutierrez_vs_cody-haddon.html",
+        "en": "newsletter/2026-12-12/en/newsletter_chris-gutierrez_vs_cody-haddon.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_chris-gutierrez_vs_cody-haddon.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_chris-gutierrez_vs_cody-haddon.html"
+      }
+    },
+    {
+      "fighter_a": "Jacqueline Cavalcanti",
+      "fighter_b": "Michelle Montague",
+      "slug_a": "jacqueline-cavalcanti",
+      "slug_b": "michelle-montague",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_jacqueline-cavalcanti_vs_michelle-montague.html",
+        "en": "newsletter/2026-12-12/en/newsletter_jacqueline-cavalcanti_vs_michelle-montague.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_jacqueline-cavalcanti_vs_michelle-montague.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_jacqueline-cavalcanti_vs_michelle-montague.html"
+      }
+    },
+    {
+      "fighter_a": "Malcolm Wellmaker",
+      "fighter_b": "John Yannis",
+      "slug_a": "malcolm-wellmaker",
+      "slug_b": "john-yannis",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_malcolm-wellmaker_vs_john-yannis.html",
+        "en": "newsletter/2026-12-12/en/newsletter_malcolm-wellmaker_vs_john-yannis.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_malcolm-wellmaker_vs_john-yannis.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_malcolm-wellmaker_vs_john-yannis.html"
+      }
+    },
+    {
+      "fighter_a": "Angela Hill",
+      "fighter_b": "Shanelle Dyer",
+      "slug_a": "angela-hill",
+      "slug_b": "shanelle-dyer",
+      "files": {
+        "es": "newsletter/2026-12-12/es/newsletter_angela-hill_vs_shanelle-dyer.html",
+        "en": "newsletter/2026-12-12/en/newsletter_angela-hill_vs_shanelle-dyer.html",
+        "pt": "newsletter/2026-12-12/pt/newsletter_angela-hill_vs_shanelle-dyer.html",
+        "fr": "newsletter/2026-12-12/fr/newsletter_angela-hill_vs_shanelle-dyer.html"
+      }
+    }
+  ]
+}

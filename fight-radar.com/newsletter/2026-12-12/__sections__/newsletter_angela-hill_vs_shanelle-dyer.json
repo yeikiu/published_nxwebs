@@ -1,0 +1,52 @@
+{
+  "event": "UFC 335: Oliveira vs. Lopes",
+  "event_date": "12 de diciembre de 2026",
+  "event_date_iso": "2026-12-12",
+  "fight": {
+    "fighter_a": "Angela Hill",
+    "fighter_b": "Shanelle Dyer",
+    "prediction": "Shanelle Dyer",
+    "confidence": 69,
+    "band": "high",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "DECISIÓN",
+    "method_prob": 51,
+    "duration": "OVER 1.5 rounds",
+    "duration_prob": 75,
+    "raw_fighter_a": "Angela Hill",
+    "raw_fighter_b": "Shanelle Dyer",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\nEste combate enfrenta a <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Angela+Hill+%28Overkill%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Angela Hill</a></strong>, <strong>#14 del ranking</strong> peso paja femenino, con un récord total de carrera de 19-16-0, frente a <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Shanelle+Dyer+%28The+Nightmare%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Shanelle Dyer</a></strong>, sin ranking oficial en el top 15 pero con un historial total de 8-1-0. En los últimos 36 meses, <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Angela+Hill+%28Overkill%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Angela Hill</a> presenta un 3-3-0 en seis peleas —un tramo irregular que incluye tres derrotas—, mientras que <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Shanelle+Dyer+%28The+Nightmare%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Shanelle Dyer</a> suma un 2-0-0 en sus dos últimas presentaciones, una racha mucho más sólida en ese mismo periodo.\nEl radar sitúa a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Shanelle+Dyer+%28The+Nightmare%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Shanelle Dyer</a> por delante en casi todas las métricas de peso: un golpeo ofensivo de <strong>63</strong> frente al <strong>53</strong> de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Angela+Hill+%28Overkill%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Angela Hill</a>, pero sobre todo una superioridad abrumadora en el terreno del derribo, donde marca <strong>100/100</strong> tanto en ataque como en defensa, además de un control de <strong>80</strong> y una amenaza de finalización que toca el máximo de <strong>100</strong>. <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Angela+Hill+%28Overkill%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Angela Hill</a>, por su parte, muestra solidez en la defensa de derribo (<strong>59</strong>) y en el golpeo defensivo (<strong>56</strong>), lo que podría permitirle sostener tramos de la pelea, pero sus números generales quedan por debajo de los de su rival en casi todas las áreas."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Shanelle+Dyer+%28The+Nightmare%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Shanelle Dyer</a></strong> llega como favorita con un <strong>69%</strong> de probabilidad según el radar.\nSu dominio en el derribo y el control divisional (ambos en <strong>100/100</strong>) marca la diferencia clave.\nEl desenlace más probable apunta a la <strong>decisión</strong>, sin importar quién se lleve la victoria."
+    ],
+    "fight_conclusions": [
+      "El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Shanelle+Dyer+%28The+Nightmare%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Shanelle Dyer</a> con un 69% de probabilidad. Por separado, el método más probable de finalización es la decisión, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

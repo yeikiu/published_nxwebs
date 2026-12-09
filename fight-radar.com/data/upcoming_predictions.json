@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T09:57:09.489Z",
+  "generatedAt": "2026-12-09T09:03:49.498Z",
   "provenance": {
-    "fightersCsvSha256": "a5852f922cdf8337610e6adafe8bf3c172513b25f54bdc025ce3d2d99ed8f2a0",
-    "upcomingEventsSha256": "6bf39dfb5549b13272e5683b16be4dce1a273e11aa193baf4e61b8727e78d8bc",
-    "appVersion": "2.0.13"
+    "fightersCsvSha256": "84059f5afc0a0701b1c2a3002a5e1c18fa1fc2f651f4ab82446b0ec85f7abb30",
+    "upcomingEventsSha256": "def8a5d2102a2effa51ccb0a67c872f701b29283040f590320105e764171a515",
+    "appVersion": "2.0.15"
   },
   "summary": {
     "totalEvents": 6,
@@ -2280,13 +2280,13 @@
           "fighter1Image": "img/carlos_prates.png",
           "fighter2Image": "img/michael_morales.png",
           "weightClass": "Welterweight",
-          "scheduledRounds": 5,
+          "scheduledRounds": 3,
           "prediction": {
             "moneyline": {
               "pick": "Michael Morales",
               "titleKey": "betting_markets.fight_winner",
-              "rawConfidence": 59.1,
-              "calibratedConfidence": 59.1,
+              "rawConfidence": 59.2,
+              "calibratedConfidence": 59.2,
               "reasoningKey": "radar_model.reasoning.winner",
               "metadata": {
                 "p1": 0.41
@@ -2297,12 +2297,12 @@
                 "pick": "KO/TKO",
                 "predictionKey": "combat_analysis.finish_methods.ko_tko",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 71.3,
-                "calibratedConfidence": 71.4,
+                "rawConfidence": 68.3,
+                "calibratedConfidence": 69.5,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "KO/TKO",
-                  "pFinish": 0.8,
+                  "pFinish": 0.77,
                   "pKo": 0.89
                 }
               },
@@ -2310,28 +2310,28 @@
                 "pick": "Decision",
                 "predictionKey": "combat_analysis.finish_methods.decision",
                 "titleKey": "betting_markets.method_of_victory",
-                "rawConfidence": 20.2,
-                "calibratedConfidence": 20.2,
+                "rawConfidence": 23.3,
+                "calibratedConfidence": 23.3,
                 "reasoningKey": "radar_model.reasoning.method",
                 "metadata": {
                   "method": "Decision",
-                  "pFinish": 0.8,
+                  "pFinish": 0.77,
                   "pKo": 0.89
                 }
               }
             ],
             "durations": [
               {
-                "pick": "OVER 2.5 rounds",
-                "predictionKey": "combat_analysis.duration_predictions.over_2_5_rounds",
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
                 "titleKey": "betting_markets.total_rounds",
-                "rawConfidence": 60.5,
-                "calibratedConfidence": 60.5,
+                "rawConfidence": 66.2,
+                "calibratedConfidence": 66.2,
                 "reasoningKey": "radar_model.reasoning.duration",
-                "explanationKey": "combat_analysis.bet_explanations.over_2_5_rounds",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
                 "metadata": {
-                  "line": 2.5,
-                  "pOver": 0.61
+                  "line": 1.5,
+                  "pOver": 0.66
                 }
               }
             ]

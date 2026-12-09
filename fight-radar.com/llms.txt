@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-08, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-09, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
@@ -59,7 +59,7 @@ Published on 2026-12-08, before these events. Once an event has taken place, its
 **UFC 336: Van vs. Kape (2027-01-30, Toronto, Ontario, Canada)**
 
 - Joshua Van vs Manel Kape (Flyweight, 5 rounds): winner Joshua Van; method KO/TKO; duration OVER 2.5 rounds
-- Carlos Prates vs Michael Morales (Welterweight, 5 rounds): winner Michael Morales; method KO/TKO; duration OVER 2.5 rounds
+- Carlos Prates vs Michael Morales (Welterweight, 3 rounds): winner Michael Morales; method KO/TKO; duration OVER 1.5 rounds
 - Lance Gibson Jr. vs Michael Johnson (Lightweight, 3 rounds): winner Lance Gibson Jr.; method Decision; duration OVER 1.5 rounds
 - Serhiy Sidey vs Louis Lee Scott (Bantamweight, 3 rounds): no pick
 - Cam Nelson vs Sean Clancy Jr. (Welterweight, 3 rounds): no pick
@@ -86,11 +86,26 @@ Published on 2026-12-08, before these events. Once an event has taken place, its
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-07.
+The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-08.
 
 - Winner: 76 of 125 correct (61%)
 - Method: 68 of 139 correct (49%)
 - Duration: 81 of 117 correct (69%)
+
+The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
+
+## Fight previews
+
+- [Charles Oliveira vs Diego Lopes](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_charles-oliveira_vs_diego-lopes.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Alex Pereira vs Sergei Pavlovich](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_alex-pereira_vs_sergei-pavlovich.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Brandon Moreno vs Charles Johnson](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_brandon-moreno_vs_charles-johnson.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [King Green vs Jared Gordon](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_king-green_vs_jared-gordon.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Kyler Phillips vs Ethyn Ewing](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_kyler-phillips_vs_ethyn-ewing.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Chase Hooper vs Chris Padilla](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_chase-hooper_vs_chris-padilla.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Chris Gutierrez vs Cody Haddon](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_chris-gutierrez_vs_cody-haddon.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Jacqueline Cavalcanti vs Michelle Montague](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_jacqueline-cavalcanti_vs_michelle-montague.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Malcolm Wellmaker vs John Yannis](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_malcolm-wellmaker_vs_john-yannis.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
+- [Angela Hill vs Shanelle Dyer](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_angela-hill_vs_shanelle-dyer.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
 
 ## Sections
 

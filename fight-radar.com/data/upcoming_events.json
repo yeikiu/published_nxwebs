@@ -575,7 +575,7 @@
           "division_ranking": "3"
         },
         "weightClass": "Welterweight",
-        "scheduledRounds": 5
+        "scheduledRounds": 3
       },
       {
         "fighter1": {
@@ -828,7 +828,7 @@
         "fighter2": {
           "name": "Bo Nickal",
           "ufcstats_url": "http://ufcstats.com/fighter-details/35673bf5204524ee",
-          "division_ranking": "13"
+          "division_ranking": "14"
         },
         "weightClass": "Middleweight",
         "scheduledRounds": 5

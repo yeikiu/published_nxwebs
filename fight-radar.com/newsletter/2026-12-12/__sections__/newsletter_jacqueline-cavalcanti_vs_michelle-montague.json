@@ -1,0 +1,52 @@
+{
+  "event": "UFC 335: Oliveira vs. Lopes",
+  "event_date": "12 de diciembre de 2026",
+  "event_date_iso": "2026-12-12",
+  "fight": {
+    "fighter_a": "Jacqueline Cavalcanti",
+    "fighter_b": "Michelle Montague",
+    "prediction": "Jacqueline Cavalcanti",
+    "confidence": 61,
+    "band": "medium",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "DECISIÓN",
+    "method_prob": 70,
+    "duration": "OVER 1.5 rounds",
+    "duration_prob": 74,
+    "raw_fighter_a": "Jacqueline Cavalcanti",
+    "raw_fighter_b": "Michelle Montague",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\nEste combate dentro del peso gallo femenino enfrenta a dos nombres que buscan acercarse a la cima del ranking divisional. <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Jacqueline+Cavalcanti\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Jacqueline Cavalcanti</a></strong>, <strong>#9 del ranking peso gallo femenino</strong>, llega con un récord total de carrera de 10-2-0, aunque su tramo más reciente pinta un panorama más ajustado: en los últimos 36 meses acumula 4-1-0 en 5 peleas, con una derrota el 16-05-2026 que rompió una racha de cuatro victorias consecutivas. Su mayor fortaleza está en el apartado defensivo, con un derribo defensivo de 84 sobre 100 y un golpeo defensivo de 61, números que sugieren una peleadora difícil de dominar en el suelo o en los intercambios.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Michelle+Montague+%28The+Wild+One%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Michelle Montague</a></strong>, <strong>#11 del ranking peso gallo femenino</strong>, se presenta invicta con un récord total de 8-0-0, y en los últimos 36 meses suma 2-0-0 en 2 peleas, la más reciente el 25-04-2026. Su perfil estadístico destaca por el control, con una cifra de 93 sobre 100 que la posiciona como una amenaza real una vez que logra imponer su ritmo, apoyada por un derribo ofensivo de 54. Sin embargo, su golpeo defensivo (42) queda por debajo del de su rival, un detalle que podría pesar si la contendiente logra mantener la distancia y capitalizar su defensa ante el derribo."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Jacqueline+Cavalcanti\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Jacqueline Cavalcanti</a></strong> llega como favorita con un 61% de probabilidad según el radar.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Michelle+Montague+%28The+Wild+One%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Michelle Montague</a></strong> exhibe un récord total invicto de 8-0-0, sin una sola derrota en su carrera.\nLa vía más probable de cierre es la <strong>decisión</strong>, en un combate pactado a 3 rondas."
+    ],
+    "fight_conclusions": [
+      "El cruce entre la solidez defensiva de una y el control dominante de la otra apunta a una pelea reñida y técnica. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Jacqueline+Cavalcanti\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Jacqueline Cavalcanti</a> con un 61% de probabilidad. Por separado, el método más probable de finalización es la decisión, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}
