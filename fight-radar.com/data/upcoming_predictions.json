@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09T09:03:49.498Z",
+  "generatedAt": "2026-12-10T09:57:11.848Z",
   "provenance": {
-    "fightersCsvSha256": "84059f5afc0a0701b1c2a3002a5e1c18fa1fc2f651f4ab82446b0ec85f7abb30",
-    "upcomingEventsSha256": "def8a5d2102a2effa51ccb0a67c872f701b29283040f590320105e764171a515",
-    "appVersion": "2.0.15"
+    "fightersCsvSha256": "a9d78a57866d4e6448912a7b6f9e1632d46f35f683421705c623321736303d42",
+    "upcomingEventsSha256": "2b3b9629fb04ec4e166b581ee768f5b9407de69623046822b421a861e4e173ad",
+    "appVersion": "2.0.16"
   },
   "summary": {
     "totalEvents": 6,
-    "totalFights": 56,
-    "predictedFights": 41,
-    "noDataFights": 15
+    "totalFights": 62,
+    "predictedFights": 46,
+    "noDataFights": 16
   },
   "events": [
     {
@@ -3166,6 +3166,371 @@
           "radar": {
             "winnerUrl": "http://ufcstats.com/fighter-details/35673bf5204524ee",
             "method": "ko",
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "b74764a1495985e3",
+          "fighter1": "Cody Garbrandt (No Love)",
+          "fighter2": "Carlos Vera (Pequeno)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/d8c7c61b176e3994",
+          "fighter2Url": "http://ufcstats.com/fighter-details/07f959e6596307bb",
+          "fighter1Image": "img/cody_garbrandt.png",
+          "fighter2Image": "img/carlos_vera.png",
+          "weightClass": "Bantamweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Carlos Vera",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 61.7,
+              "calibratedConfidence": 61.7,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.38
+              }
+            },
+            "methods": [
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 55.2,
+                "calibratedConfidence": 55.2,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.45,
+                  "pKo": 0.4
+                }
+              },
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 27,
+                "calibratedConfidence": 27,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.45,
+                  "pKo": 0.4
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 65.6,
+                "calibratedConfidence": 65.6,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.66
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/07f959e6596307bb",
+            "method": "decision",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "a06c745325ae4892",
+          "fighter1": "Jovan Leka",
+          "fighter2": "Thomas Petersen (The Train)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/182a73d5b4e57871",
+          "fighter2Url": "http://ufcstats.com/fighter-details/764d39074a352e33",
+          "fighter1Image": "img/jovan_leka_1.png",
+          "fighter2Image": "img/thomas_petersen.png",
+          "weightClass": "Heavyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Jovan Leka",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 57.3,
+              "calibratedConfidence": 57.3,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.57
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 68.5,
+                "calibratedConfidence": 68.5,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.84,
+                  "pKo": 0.82
+                }
+              },
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 16.2,
+                "calibratedConfidence": 16.2,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.84,
+                  "pKo": 0.82
+                }
+              }
+            ],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/182a73d5b4e57871",
+            "method": "ko",
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "5bb4af0c1a0bf372",
+          "fighter1": "Taner Trembley",
+          "fighter2": "Manolo Zecchini (Angelo Veneziano)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/00b8dd0fbe2fbfd9",
+          "fighter2Url": "http://ufcstats.com/fighter-details/fd7ab338e4953644",
+          "fighter2Image": "img/manolo_zecchini.png",
+          "weightClass": "Featherweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "methods": [],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": null,
+            "method": null,
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": true,
+          "noDataReason": "missing_fighter"
+        },
+        {
+          "fightId": "713458f7c86e75ae",
+          "fighter1": "Mitch Raposo",
+          "fighter2": "Alex Perez",
+          "fighter1Url": "http://ufcstats.com/fighter-details/0be6776db31d98ec",
+          "fighter2Url": "http://ufcstats.com/fighter-details/ab2b4ff41d6ebe0f",
+          "fighter1Image": "img/mitch_raposo.png",
+          "fighter2Image": "img/alex_perez.png",
+          "weightClass": "Flyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Mitch Raposo",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 59.3,
+              "calibratedConfidence": 59.3,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.59
+              }
+            },
+            "methods": [
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 48.4,
+                "calibratedConfidence": 45,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.52,
+                  "pKo": 0.6
+                }
+              },
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 30.9,
+                "calibratedConfidence": 30.9,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.52,
+                  "pKo": 0.6
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 79.5,
+                "calibratedConfidence": 79.5,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.79
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/0be6776db31d98ec",
+            "method": "decision",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "0d469ef2958ab575",
+          "fighter1": "Sean King III (The King of New Orleans)",
+          "fighter2": "Ollie Schmid (The Hungarian Stallion)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/41523699f37d400c",
+          "fighter2Url": "http://ufcstats.com/fighter-details/b701f095e6ccb149",
+          "fighter1Image": "img/sean_king_iii_the_king_of_new_orleans.png",
+          "fighter2Image": "img/ollie_schmid_the_hungarian_stallion.png",
+          "weightClass": "Featherweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Sean King III",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 71.7,
+              "calibratedConfidence": 71.7,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.72
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 46,
+                "calibratedConfidence": 46,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.79,
+                  "pKo": 0.58
+                }
+              },
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 33.5,
+                "calibratedConfidence": 33.5,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.79,
+                  "pKo": 0.58
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 61.5,
+                "calibratedConfidence": 61.5,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.62
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/41523699f37d400c",
+            "method": "ko",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "302f51f7a76c122d",
+          "fighter1": "Cezary Oleksiejczuk",
+          "fighter2": "Ryan Loder (Man of Steel)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/084532da3d25f3b8",
+          "fighter2Url": "http://ufcstats.com/fighter-details/d5bab53a1a603aac",
+          "fighter1Image": "img/cezary_oleksiejczuk.png",
+          "fighter2Image": "img/ryan_loder.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Cezary Oleksiejczuk",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 72.7,
+              "calibratedConfidence": 72.7,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.73
+              }
+            },
+            "methods": [
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 43,
+                "calibratedConfidence": 43,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.7,
+                  "pKo": 0.39
+                }
+              },
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 29.6,
+                "calibratedConfidence": 29.6,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.7,
+                  "pKo": 0.39
+                }
+              }
+            ],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/084532da3d25f3b8",
+            "method": "submission",
             "duration": null
           },
           "contradictions": [],

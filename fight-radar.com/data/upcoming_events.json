@@ -832,6 +832,90 @@
         },
         "weightClass": "Middleweight",
         "scheduledRounds": 5
+      },
+      {
+        "fighter1": {
+          "name": "Cody Garbrandt (No Love)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/d8c7c61b176e3994",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Carlos Vera (Pequeno)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/07f959e6596307bb",
+          "division_ranking": ""
+        },
+        "weightClass": "Bantamweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Jovan Leka",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/182a73d5b4e57871",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Thomas Petersen (The Train)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/764d39074a352e33",
+          "division_ranking": ""
+        },
+        "weightClass": "Heavyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Taner Trembley",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/00b8dd0fbe2fbfd9",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Manolo Zecchini (Angelo Veneziano)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/fd7ab338e4953644",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Mitch Raposo",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/0be6776db31d98ec",
+          "division_ranking": "12"
+        },
+        "fighter2": {
+          "name": "Alex Perez",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/ab2b4ff41d6ebe0f",
+          "division_ranking": ""
+        },
+        "weightClass": "Flyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Sean King III (The King of New Orleans)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/41523699f37d400c",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Ollie Schmid (The Hungarian Stallion)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/b701f095e6ccb149",
+          "division_ranking": ""
+        },
+        "weightClass": "Featherweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Cezary Oleksiejczuk",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/084532da3d25f3b8",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Ryan Loder (Man of Steel)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/d5bab53a1a603aac",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
       }
     ],
     "ufcEventId": 1355,

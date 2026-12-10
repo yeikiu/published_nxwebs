@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-09, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-10, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
 
@@ -83,6 +83,12 @@ Published on 2026-12-09, before these events. Once an event has taken place, its
 **UFC Fight Night: Pyfer vs. Nickal (2027-02-13, Cleveland, Ohio, USA)**
 
 - Joe Pyfer vs Bo Nickal (Middleweight, 5 rounds): winner Bo Nickal; method KO/TKO
+- Cody Garbrandt vs Carlos Vera (Bantamweight, 3 rounds): winner Carlos Vera; method Decision; duration OVER 1.5 rounds
+- Jovan Leka vs Thomas Petersen (Heavyweight, 3 rounds): winner Jovan Leka; method KO/TKO
+- Taner Trembley vs Manolo Zecchini (Featherweight, 3 rounds): no pick
+- Mitch Raposo vs Alex Perez (Flyweight, 3 rounds): winner Mitch Raposo; method Decision; duration OVER 1.5 rounds
+- Sean King III vs Ollie Schmid (Featherweight, 3 rounds): winner Sean King III; method KO/TKO; duration OVER 1.5 rounds
+- Cezary Oleksiejczuk vs Ryan Loder (Middleweight, 3 rounds): winner Cezary Oleksiejczuk; method Submission
 
 **Track record**
 
