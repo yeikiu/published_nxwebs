@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T09:57:11.848Z",
+  "generatedAt": "2026-12-10T11:48:04.674Z",
   "provenance": {
-    "fightersCsvSha256": "a9d78a57866d4e6448912a7b6f9e1632d46f35f683421705c623321736303d42",
-    "upcomingEventsSha256": "2b3b9629fb04ec4e166b581ee768f5b9407de69623046822b421a861e4e173ad",
-    "appVersion": "2.0.16"
+    "fightersCsvSha256": "6136c206ac51e1163e117a6d6e0c4d6052124da3a25ca8b7fee830138daec33f",
+    "upcomingEventsSha256": "a4a7a2b6f50981a4b49edf8159ef72a7079a2d0f61781b23fdf68b4c651dab87",
+    "appVersion": "2.0.17"
   },
   "summary": {
     "totalEvents": 6,
