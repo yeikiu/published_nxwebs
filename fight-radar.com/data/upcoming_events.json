@@ -1,195 +1,4 @@
 {
-  "12-12-2026": {
-    "date": "12-12-2026",
-    "name": "UFC 335: Oliveira vs. Lopes",
-    "location": "Las Vegas, Nevada, USA",
-    "fights": [
-      {
-        "fighter1": {
-          "name": "Charles Oliveira (Do Bronxs)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/07225ba28ae309b6",
-          "division_ranking": "3"
-        },
-        "fighter2": {
-          "name": "Diego Lopes",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/f166e93d04a8c274",
-          "division_ranking": ""
-        },
-        "weightClass": "Lightweight",
-        "scheduledRounds": 5
-      },
-      {
-        "fighter1": {
-          "name": "Alex Pereira (Poatan)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/e5549c82bfb5582d",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Sergei Pavlovich",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/f14cf73e51b29254",
-          "division_ranking": "3"
-        },
-        "weightClass": "Heavyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Brandon Moreno (The Assassin Baby)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/792be9a24df82ed6",
-          "division_ranking": "8"
-        },
-        "fighter2": {
-          "name": "Charles Johnson (InnerG)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/814e5233e2acf2ee",
-          "division_ranking": "14"
-        },
-        "weightClass": "Flyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "King Green",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/887961364be5ceb3",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Jared Gordon (Flash)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/7026eca45f65377b",
-          "division_ranking": ""
-        },
-        "weightClass": "Catch Weight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Damian Pinas (The Baba Yaga)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/fdd22e895a70e4a8",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Chris Ewert",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/54c2576b7f2f1f57",
-          "division_ranking": ""
-        },
-        "weightClass": "Light Heavyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Kyler Phillips (The Matrix)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/60425d07ef4b91a7",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Ethyn Ewing (The Professor Finesser)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/d776b5814f2400b4",
-          "division_ranking": ""
-        },
-        "weightClass": "Bantamweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Chase Hooper (The Dream)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/971246648e162f0d",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Chris Padilla (Taco)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/06626b6287e1ae1e",
-          "division_ranking": ""
-        },
-        "weightClass": "Lightweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Chris Gutierrez (El Guapo)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/45f0cc9d18f35137",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Cody Haddon",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/8e6654e9f0461b8f",
-          "division_ranking": ""
-        },
-        "weightClass": "Bantamweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Quentin Pasley",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/15b1f83a90302adf",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Junior Tafa (The Juggernaut)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/c15fa95b9a12fde4",
-          "division_ranking": ""
-        },
-        "weightClass": "Light Heavyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Jacqueline Cavalcanti",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/e3964ece586e0635",
-          "division_ranking": "9"
-        },
-        "fighter2": {
-          "name": "Michelle Montague (The Wild One)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/ca80d72da81d7224",
-          "division_ranking": "11"
-        },
-        "weightClass": "Women's Bantamweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Malcolm Wellmaker (The Machine)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/2e45d08b3f2f02c8",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "John Yannis",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/450bcab0968562c4",
-          "division_ranking": ""
-        },
-        "weightClass": "Featherweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Angela Hill (Overkill)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/f0feeb2192937424",
-          "division_ranking": "14"
-        },
-        "fighter2": {
-          "name": "Shanelle Dyer (The Nightmare)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/cfbb3edab781dfd2",
-          "division_ranking": ""
-        },
-        "weightClass": "Women's Strawweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Roque Conceicao",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/b4ebc1539a08054b",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Nilson Rojas (El Rayo)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/bf60dd3256801649",
-          "division_ranking": ""
-        },
-        "weightClass": "Flyweight",
-        "scheduledRounds": 3
-      }
-    ],
-    "ufcEventId": 1349,
-    "startTime": "2026-12-12T22:00Z"
-  },
   "16-01-2027": {
     "date": "16-01-2027",
     "name": "UFC Fight Night: Rodriguez vs. Garcia",
@@ -579,6 +388,20 @@
       },
       {
         "fighter1": {
+          "name": "Gable Steveson",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f7e856a73c96048e",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Terrance Chatman (The Answer)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/23a81656507b56a3",
+          "division_ranking": ""
+        },
+        "weightClass": "Heavyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
           "name": "Lance Gibson Jr. (Fearless)",
           "ufcstats_url": "http://ufcstats.com/fighter-details/07bc580bdf3eb9c8",
           "division_ranking": ""
@@ -589,6 +412,20 @@
           "division_ranking": ""
         },
         "weightClass": "Lightweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Marc-Andre Barriault (Powerbar)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/8e9eb3fc86db0f7d",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Tresean Gore (Mr. Vicious)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/147e70aa6cc48cfc",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
         "scheduledRounds": 3
       },
       {
@@ -628,34 +465,6 @@
         "fighter2": {
           "name": "Jose Montanha",
           "ufcstats_url": "http://ufcstats.com/fighter-details/1f8cd7634e8286ff",
-          "division_ranking": ""
-        },
-        "weightClass": "Heavyweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Marc-Andre Barriault (Powerbar)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/8e9eb3fc86db0f7d",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Tresean Gore (Mr. Vicious)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/147e70aa6cc48cfc",
-          "division_ranking": ""
-        },
-        "weightClass": "Middleweight",
-        "scheduledRounds": 3
-      },
-      {
-        "fighter1": {
-          "name": "Gable Steveson",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/f7e856a73c96048e",
-          "division_ranking": ""
-        },
-        "fighter2": {
-          "name": "Terrance Chatman (The Answer)",
-          "ufcstats_url": "http://ufcstats.com/fighter-details/23a81656507b56a3",
           "division_ranking": ""
         },
         "weightClass": "Heavyweight",
@@ -920,5 +729,40 @@
     ],
     "ufcEventId": 1355,
     "startTime": "2027-02-13T22:00Z"
+  },
+  "20-02-2027": {
+    "date": "20-02-2027",
+    "name": "UFC 337: Strickland vs. Imavov",
+    "location": "Orlando, Florida, USA",
+    "fights": [
+      {
+        "fighter1": {
+          "name": "Sean Strickland",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/0d8011111be000b2",
+          "division_ranking": "0"
+        },
+        "fighter2": {
+          "name": "Nassourdine Imavov (The Sniper)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/881bf86d4cba8578",
+          "division_ranking": "3"
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 5
+      },
+      {
+        "fighter1": {
+          "name": "Jorge Masvidal (Gamebred)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/47b9e0e7703a4868",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Mike Perry (Platinum)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f2b6fdb20675b11c",
+          "division_ranking": ""
+        },
+        "weightClass": "Welterweight",
+        "scheduledRounds": 3
+      }
+    ]
   }
 }

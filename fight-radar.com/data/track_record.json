@@ -1,22 +1,469 @@
 {
-  "generatedAt": "2026-12-10T11:56:03.421Z",
+  "generatedAt": "2026-12-13T05:53:26.523Z",
   "provenance": {
-    "appVersion": "2.0.17",
+    "appVersion": "2.0.19",
     "radarCompetitorId": "fight-radar"
   },
   "summary": {
-    "totalEvents": 20,
-    "totalFights": 257,
-    "abstentions": 113,
-    "winnerCorrect": 76,
-    "winnerAttempts": 125,
-    "methodCorrect": 68,
-    "methodAttempts": 139,
-    "durationCorrect": 81,
-    "durationAttempts": 117,
-    "dimensionsWithConfidence": 381
+    "totalEvents": 21,
+    "totalFights": 270,
+    "abstentions": 116,
+    "winnerCorrect": 81,
+    "winnerAttempts": 134,
+    "methodCorrect": 72,
+    "methodAttempts": 147,
+    "durationCorrect": 86,
+    "durationAttempts": 125,
+    "dimensionsWithConfidence": 407
   },
   "events": [
+    {
+      "dateKey": "12-12-2026",
+      "eventName": "UFC 335: Oliveira vs. Lopes",
+      "location": "Las Vegas, Nevada, USA",
+      "fights": [
+        {
+          "fightId": "b16594385ac4e86f",
+          "fightOrder": 1,
+          "fighter1": "Charles Oliveira",
+          "fighter2": "Diego Lopes",
+          "fighter1Url": "http://ufcstats.com/fighter-details/07225ba28ae309b6",
+          "fighter2Url": "http://ufcstats.com/fighter-details/f166e93d04a8c274",
+          "fighter1Image": "img/charles_oliveira.png",
+          "fighter2Image": "img/diego_lopes.png",
+          "scheduledRounds": 5,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/f166e93d04a8c274",
+            "resultType": "KO",
+            "round": 1,
+            "time": "0:58"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/f166e93d04a8c274",
+              "label": "Diego Lopes",
+              "correct": true,
+              "rawConfidence": 56.5,
+              "calibratedConfidence": 56.5
+            }
+          },
+          "pickedAt": "2026-12-06T16:05:16.967651+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "4bb5ec7d1e05fd55",
+          "fightOrder": 2,
+          "fighter1": "Alex Pereira",
+          "fighter2": "Sergei Pavlovich",
+          "fighter1Url": "http://ufcstats.com/fighter-details/e5549c82bfb5582d",
+          "fighter2Url": "http://ufcstats.com/fighter-details/f14cf73e51b29254",
+          "fighter1Image": "img/alex_pereira.png",
+          "fighter2Image": "img/sergei_pavlovich.png",
+          "weightClass": "Heavyweight",
+          "scheduledRounds": 5,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/e5549c82bfb5582d",
+            "resultType": "KO",
+            "round": 2,
+            "time": "2:28"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/f14cf73e51b29254",
+              "label": "Sergei Pavlovich",
+              "correct": false,
+              "rawConfidence": 50.7,
+              "calibratedConfidence": 50.7
+            },
+            "method": {
+              "value": "ko",
+              "correct": true,
+              "rawConfidence": 68.2,
+              "calibratedConfidence": 69.4
+            },
+            "duration": {
+              "value": "over",
+              "correct": false,
+              "rawConfidence": 55.7,
+              "calibratedConfidence": 55.7
+            }
+          },
+          "pickedAt": "2026-11-25T22:23:01.202054+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "811ae0a68567bf83",
+          "fightOrder": 3,
+          "fighter1": "Brandon Moreno",
+          "fighter2": "Charles Johnson",
+          "fighter1Url": "http://ufcstats.com/fighter-details/792be9a24df82ed6",
+          "fighter2Url": "http://ufcstats.com/fighter-details/814e5233e2acf2ee",
+          "fighter1Image": "img/brandon_moreno.png",
+          "fighter2Image": "img/charles_johnson.png",
+          "weightClass": "Flyweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/792be9a24df82ed6",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/792be9a24df82ed6",
+              "label": "Brandon Moreno",
+              "correct": true,
+              "rawConfidence": 64.5,
+              "calibratedConfidence": 64.5
+            },
+            "method": {
+              "value": "decision",
+              "correct": true,
+              "rawConfidence": 59,
+              "calibratedConfidence": 66.3
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 78.3,
+              "calibratedConfidence": 78.3
+            }
+          },
+          "pickedAt": "2026-10-15T21:44:36.855132+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "6135a3fe171e1451",
+          "fightOrder": 4,
+          "fighter1": "King Green",
+          "fighter2": "Jared Gordon",
+          "fighter1Url": "http://ufcstats.com/fighter-details/887961364be5ceb3",
+          "fighter2Url": "http://ufcstats.com/fighter-details/7026eca45f65377b",
+          "fighter1Image": "img/king_green.png",
+          "fighter2Image": "img/jared_gordon.png",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/7026eca45f65377b",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/887961364be5ceb3",
+              "label": "King Green",
+              "correct": false,
+              "rawConfidence": 63,
+              "calibratedConfidence": 63
+            },
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 50.6,
+              "calibratedConfidence": 59.1
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 58.5,
+              "calibratedConfidence": 58.5
+            }
+          },
+          "pickedAt": "2026-12-07T16:19:09.665084+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "28932600fc3f0d4a",
+          "fightOrder": 5,
+          "fighter1": "Damian Pinas",
+          "fighter2": "Chris Ewert",
+          "fighter1Url": "http://ufcstats.com/fighter-details/fdd22e895a70e4a8",
+          "fighter2Url": "http://ufcstats.com/fighter-details/54c2576b7f2f1f57",
+          "fighter1Image": "img/damian_pinas_the_baba_yaga.png",
+          "weightClass": "Light_Heavyweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/fdd22e895a70e4a8",
+            "resultType": "KO",
+            "round": 1,
+            "time": "2:31"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        },
+        {
+          "fightId": "021f52c802fe20fe",
+          "fightOrder": 6,
+          "fighter1": "Kyler Phillips",
+          "fighter2": "Ethyn Ewing",
+          "fighter1Url": "http://ufcstats.com/fighter-details/60425d07ef4b91a7",
+          "fighter2Url": "http://ufcstats.com/fighter-details/d776b5814f2400b4",
+          "fighter1Image": "img/kyler_phillips.png",
+          "fighter2Image": "img/ethyn_ewing_the_professor_finesser.png",
+          "weightClass": "Bantamweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/d776b5814f2400b4",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/d776b5814f2400b4",
+              "label": "Ethyn Ewing",
+              "correct": true,
+              "rawConfidence": 57.9,
+              "calibratedConfidence": 57.9
+            },
+            "method": {
+              "value": "decision",
+              "correct": true,
+              "rawConfidence": 67.5,
+              "calibratedConfidence": 67.5
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 76.9,
+              "calibratedConfidence": 76.9
+            }
+          },
+          "pickedAt": "2026-11-17T09:07:31.314252+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "87d3d26a1e2d2f3b",
+          "fightOrder": 7,
+          "fighter1": "Chase Hooper",
+          "fighter2": "Chris Padilla",
+          "fighter1Url": "http://ufcstats.com/fighter-details/971246648e162f0d",
+          "fighter2Url": "http://ufcstats.com/fighter-details/06626b6287e1ae1e",
+          "fighter1Image": "img/chase_hooper.png",
+          "fighter2Image": "img/chris_padilla.png",
+          "weightClass": "Lightweight",
+          "scheduledRounds": 3,
+          "actual": null,
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/971246648e162f0d",
+              "label": "Chase Hooper",
+              "correct": null,
+              "rawConfidence": 56.9,
+              "calibratedConfidence": 56.9
+            }
+          },
+          "pickedAt": "2026-12-06T16:05:16.967651+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "803f8cbf200f0bb6",
+          "fightOrder": 8,
+          "fighter1": "Chris Gutierrez",
+          "fighter2": "Cody Haddon",
+          "fighter1Url": "http://ufcstats.com/fighter-details/45f0cc9d18f35137",
+          "fighter2Url": "http://ufcstats.com/fighter-details/8e6654e9f0461b8f",
+          "fighter1Image": "img/chris_gutierrez.png",
+          "fighter2Image": "img/cody_haddon.png",
+          "weightClass": "Bantamweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/8e6654e9f0461b8f",
+            "resultType": "Submission",
+            "round": 2,
+            "time": "1:36"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/8e6654e9f0461b8f",
+              "label": "Cody Haddon",
+              "correct": true,
+              "rawConfidence": 62.1,
+              "calibratedConfidence": 62.1
+            },
+            "method": {
+              "value": "decision",
+              "correct": false,
+              "rawConfidence": 47.2,
+              "calibratedConfidence": 47.2
+            },
+            "duration": {
+              "value": "over",
+              "correct": false,
+              "rawConfidence": 75.4,
+              "calibratedConfidence": 75.4
+            }
+          },
+          "pickedAt": "2026-11-29T20:43:37.34452+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "0d342e399f32212f",
+          "fightOrder": 9,
+          "fighter1": "Quentin Pasley",
+          "fighter2": "Junior Tafa",
+          "fighter1Url": "http://ufcstats.com/fighter-details/15b1f83a90302adf",
+          "fighter2Url": "http://ufcstats.com/fighter-details/c15fa95b9a12fde4",
+          "fighter1Image": "img/quentin_pasley.png",
+          "fighter2Image": "img/junior_tafa.png",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/c15fa95b9a12fde4",
+            "resultType": "KO",
+            "round": 1,
+            "time": "3:54"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        },
+        {
+          "fightId": "1513986729da69e1",
+          "fightOrder": 10,
+          "fighter1": "Jacqueline Cavalcanti",
+          "fighter2": "Michelle Montague",
+          "fighter1Url": "http://ufcstats.com/fighter-details/e3964ece586e0635",
+          "fighter2Url": "http://ufcstats.com/fighter-details/ca80d72da81d7224",
+          "fighter1Image": "img/jacqueline_cavalcanti.png",
+          "fighter2Image": "img/michelle_montague_the_wild_one.png",
+          "weightClass": "W_Bantamweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/ca80d72da81d7224",
+            "resultType": "Submission",
+            "round": 2,
+            "time": "2:20"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/e3964ece586e0635",
+              "label": "Jacqueline Cavalcanti",
+              "correct": false,
+              "rawConfidence": 61,
+              "calibratedConfidence": 61
+            },
+            "method": {
+              "value": "decision",
+              "correct": false,
+              "rawConfidence": 70.5,
+              "calibratedConfidence": 70.5
+            },
+            "duration": {
+              "value": "over",
+              "correct": false,
+              "rawConfidence": 74.8,
+              "calibratedConfidence": 74.8
+            }
+          },
+          "pickedAt": "2026-11-25T22:23:01.202054+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "b12b631121b748eb",
+          "fightOrder": 11,
+          "fighter1": "Malcolm Wellmaker",
+          "fighter2": "John Yannis",
+          "fighter1Url": "http://ufcstats.com/fighter-details/2e45d08b3f2f02c8",
+          "fighter2Url": "http://ufcstats.com/fighter-details/450bcab0968562c4",
+          "fighter1Image": "img/malcolm_wellmaker.png",
+          "fighter2Image": "img/john_yannis.png",
+          "weightClass": "Featherweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/450bcab0968562c4",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/450bcab0968562c4",
+              "label": "John Yannis",
+              "correct": true,
+              "rawConfidence": 56.4,
+              "calibratedConfidence": 56.4
+            },
+            "method": {
+              "value": "ko",
+              "correct": false,
+              "rawConfidence": 51.6,
+              "calibratedConfidence": 59.4
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 66.7,
+              "calibratedConfidence": 66.7
+            }
+          },
+          "pickedAt": "2026-12-07T03:45:39.296356+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "72640e11f22b2ed6",
+          "fightOrder": 12,
+          "fighter1": "Angela Hill",
+          "fighter2": "Shanelle Dyer",
+          "fighter1Url": "http://ufcstats.com/fighter-details/f0feeb2192937424",
+          "fighter2Url": "http://ufcstats.com/fighter-details/cfbb3edab781dfd2",
+          "fighter1Image": "img/angela_hill.png",
+          "fighter2Image": "img/shanelle_dyer_the_nightmare.png",
+          "weightClass": "W_Strawweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/f0feeb2192937424",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": {
+            "winner": {
+              "value": "http://ufcstats.com/fighter-details/cfbb3edab781dfd2",
+              "label": "Shanelle Dyer",
+              "correct": false,
+              "rawConfidence": 69.6,
+              "calibratedConfidence": 69.6
+            },
+            "method": {
+              "value": "decision",
+              "correct": true,
+              "rawConfidence": 51.9,
+              "calibratedConfidence": 51.9
+            },
+            "duration": {
+              "value": "over",
+              "correct": true,
+              "rawConfidence": 75.5,
+              "calibratedConfidence": 75.5
+            }
+          },
+          "pickedAt": "2026-12-07T16:19:09.665084+00:00",
+          "abstained": false
+        },
+        {
+          "fightId": "9e8bbe77760b3dd9",
+          "fightOrder": 13,
+          "fighter1": "Roque Conceicao",
+          "fighter2": "Nilson Rojas",
+          "fighter1Url": "http://ufcstats.com/fighter-details/b4ebc1539a08054b",
+          "fighter2Url": "http://ufcstats.com/fighter-details/bf60dd3256801649",
+          "fighter1Image": "img/roque_conceicao_1.png",
+          "fighter2Image": "img/nilson_rojas_el_rayo.png",
+          "weightClass": "Flyweight",
+          "scheduledRounds": 3,
+          "actual": {
+            "winner": "http://ufcstats.com/fighter-details/b4ebc1539a08054b",
+            "resultType": "Decision",
+            "round": 3,
+            "time": "5:00"
+          },
+          "pick": null,
+          "pickedAt": null,
+          "abstained": true
+        }
+      ]
+    },
     {
       "dateKey": "05-12-2026",
       "eventName": "UFC Fight Night: Adesanya vs. Kopylov",

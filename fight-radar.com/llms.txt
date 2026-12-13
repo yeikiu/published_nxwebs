@@ -8,23 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-10, before these events. Once an event has taken place, its graded picks move to the track record.
-
-**UFC 335: Oliveira vs. Lopes (2026-12-12, Las Vegas, Nevada, USA)**
-
-- Charles Oliveira vs Diego Lopes (Lightweight, 5 rounds): winner Diego Lopes
-- Alex Pereira vs Sergei Pavlovich (Heavyweight, 3 rounds): winner Sergei Pavlovich; method KO/TKO; duration OVER 1.5 rounds
-- Brandon Moreno vs Charles Johnson (Flyweight, 3 rounds): winner Brandon Moreno; method Decision; duration OVER 1.5 rounds
-- King Green vs Jared Gordon (Catch Weight, 3 rounds): winner King Green; method KO/TKO; duration OVER 1.5 rounds
-- Damian Pinas vs Chris Ewert (Light Heavyweight, 3 rounds): no pick
-- Kyler Phillips vs Ethyn Ewing (Bantamweight, 3 rounds): winner Ethyn Ewing; method Decision; duration OVER 1.5 rounds
-- Chase Hooper vs Chris Padilla (Lightweight, 3 rounds): winner Chase Hooper
-- Chris Gutierrez vs Cody Haddon (Bantamweight, 3 rounds): winner Cody Haddon; method Decision; duration OVER 1.5 rounds
-- Quentin Pasley vs Junior Tafa (Light Heavyweight, 3 rounds): no pick
-- Jacqueline Cavalcanti vs Michelle Montague (Women's Bantamweight, 3 rounds): winner Jacqueline Cavalcanti; method Decision; duration OVER 1.5 rounds
-- Malcolm Wellmaker vs John Yannis (Featherweight, 3 rounds): winner John Yannis; method KO/TKO; duration OVER 1.5 rounds
-- Angela Hill vs Shanelle Dyer (Women's Strawweight, 3 rounds): winner Shanelle Dyer; method Decision; duration OVER 1.5 rounds
-- Roque Conceicao vs Nilson Rojas (Flyweight, 3 rounds): no pick
+Published on 2026-12-13, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
 
@@ -38,7 +22,7 @@ Published on 2026-12-10, before these events. Once an event has taken place, its
 - Alden Coria vs Michael Aljarouj (Flyweight, 3 rounds): winner Alden Coria; method Submission; duration OVER 1.5 rounds
 - Diego Ferreira vs MarQuel Mederos (Lightweight, 3 rounds): winner MarQuel Mederos; method KO/TKO; duration OVER 1.5 rounds
 - Magomed Zaynukov vs Piero Guaylupo (Lightweight, 3 rounds): no pick
-- John Garza vs Toshiomi Kazama (Bantamweight, 3 rounds): winner John Garza; method KO/TKO; duration OVER 1.5 rounds
+- John Garza vs Toshiomi Kazama (Bantamweight, 3 rounds): winner John Garza; duration OVER 1.5 rounds
 - Steven Asplund vs Gokhan Saricam (Heavyweight, 3 rounds): winner Steven Asplund; method KO/TKO; duration OVER 1.5 rounds
 - Sam Hughes vs Karolina Kowalkiewicz (Women's Strawweight, 3 rounds): winner Sam Hughes; method Decision; duration OVER 1.5 rounds
 
@@ -48,11 +32,11 @@ Published on 2026-12-10, before these events. Once an event has taken place, its
 - Pat Sabatini vs Vinicius Oliveira (Featherweight, 3 rounds): winner Vinicius Oliveira; method Submission; duration OVER 1.5 rounds
 - Neil Magny vs Daniil Donchenko (Welterweight, 3 rounds): winner Daniil Donchenko; method KO/TKO; duration OVER 1.5 rounds
 - Azamat Bekoev vs Eric McConico (Middleweight, 3 rounds): winner Azamat Bekoev; method KO/TKO
-- Yadier del Valle vs Ezra Elliott (Featherweight, 3 rounds): winner Ezra Elliott; method KO/TKO; duration OVER 1.5 rounds
+- Yadier del Valle vs Ezra Elliott (Featherweight, 3 rounds): winner Ezra Elliott; method Submission; duration OVER 1.5 rounds
 - Trent Miller vs Nick Klein (Middleweight, 3 rounds): no pick
 - Ramon Taveras vs Roman Gabriel Puga (Featherweight, 3 rounds): no pick
 - Jamall Emmers vs Ramiro Jimenez (Featherweight, 3 rounds): no pick
-- Anna Melisano vs Marina Spasic (Women's Strawweight, 3 rounds): method KO/TKO; duration OVER 1.5 rounds
+- Anna Melisano vs Marina Spasic (Women's Strawweight, 3 rounds): winner Anna Melisano; duration OVER 1.5 rounds
 - Ty Miller vs Christopher Alvidrez (Welterweight, 3 rounds): no pick
 - Smilla Sundell vs Melissa Mullins (Women's Bantamweight, 3 rounds): no pick
 
@@ -60,13 +44,13 @@ Published on 2026-12-10, before these events. Once an event has taken place, its
 
 - Joshua Van vs Manel Kape (Flyweight, 5 rounds): winner Joshua Van; method KO/TKO; duration OVER 2.5 rounds
 - Carlos Prates vs Michael Morales (Welterweight, 3 rounds): winner Michael Morales; method KO/TKO; duration OVER 1.5 rounds
-- Lance Gibson Jr. vs Michael Johnson (Lightweight, 3 rounds): winner Lance Gibson Jr.; method Decision; duration OVER 1.5 rounds
+- Gable Steveson vs Terrance Chatman (Heavyweight, 3 rounds): winner Gable Steveson; method KO/TKO
+- Lance Gibson Jr. vs Michael Johnson (Lightweight, 3 rounds): winner Lance Gibson Jr.; method KO/TKO; duration OVER 1.5 rounds
+- Marc-Andre Barriault vs Tresean Gore (Middleweight, 3 rounds): winner Tresean Gore; duration OVER 1.5 rounds
 - Serhiy Sidey vs Louis Lee Scott (Bantamweight, 3 rounds): no pick
 - Cam Nelson vs Sean Clancy Jr. (Welterweight, 3 rounds): no pick
 - Tanner Boser vs Jose Montanha (Heavyweight, 3 rounds): winner Jose Montanha; method KO/TKO
-- Marc-Andre Barriault vs Tresean Gore (Middleweight, 3 rounds): winner Tresean Gore; duration OVER 1.5 rounds
-- Gable Steveson vs Terrance Chatman (Heavyweight, 3 rounds): winner Gable Steveson; method KO/TKO
-- Julien Leblanc vs Vlasto Cepo (Middleweight, 3 rounds): method KO/TKO
+- Julien Leblanc vs Vlasto Cepo (Middleweight, 3 rounds): winner Julien Leblanc; method KO/TKO
 
 **UFC Fight Night: Salkilld vs. Saint Denis (2027-02-06, Sydney, New South Wales, Australia)**
 
@@ -83,20 +67,25 @@ Published on 2026-12-10, before these events. Once an event has taken place, its
 **UFC Fight Night: Pyfer vs. Nickal (2027-02-13, Cleveland, Ohio, USA)**
 
 - Joe Pyfer vs Bo Nickal (Middleweight, 5 rounds): winner Bo Nickal; method KO/TKO
-- Cody Garbrandt vs Carlos Vera (Bantamweight, 3 rounds): winner Carlos Vera; method Decision; duration OVER 1.5 rounds
+- Cody Garbrandt vs Carlos Vera (Bantamweight, 3 rounds): winner Carlos Vera; duration OVER 1.5 rounds
 - Jovan Leka vs Thomas Petersen (Heavyweight, 3 rounds): winner Jovan Leka; method KO/TKO
 - Taner Trembley vs Manolo Zecchini (Featherweight, 3 rounds): no pick
 - Mitch Raposo vs Alex Perez (Flyweight, 3 rounds): winner Mitch Raposo; method Decision; duration OVER 1.5 rounds
 - Sean King III vs Ollie Schmid (Featherweight, 3 rounds): winner Sean King III; method KO/TKO; duration OVER 1.5 rounds
-- Cezary Oleksiejczuk vs Ryan Loder (Middleweight, 3 rounds): winner Cezary Oleksiejczuk; method Submission
+- Cezary Oleksiejczuk vs Ryan Loder (Middleweight, 3 rounds): winner Cezary Oleksiejczuk; method Decision
+
+**UFC 337: Strickland vs. Imavov (2027-02-20, Orlando, Florida, USA)**
+
+- Sean Strickland vs Nassourdine Imavov (Middleweight, 5 rounds): winner Nassourdine Imavov; method Decision; duration OVER 2.5 rounds
+- Jorge Masvidal vs Mike Perry (Welterweight, 3 rounds): no pick
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 20 UFC events from 2026-07-18 to 2026-12-05: 257 fights, 113 of them without a pick. Updated 2026-12-10.
+The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-13.
 
-- Winner: 76 of 125 correct (61%)
-- Method: 68 of 139 correct (49%)
-- Duration: 81 of 117 correct (69%)
+- Winner: 81 of 134 correct (60%)
+- Method: 72 of 147 correct (49%)
+- Duration: 86 of 125 correct (69%)
 
 The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
 
