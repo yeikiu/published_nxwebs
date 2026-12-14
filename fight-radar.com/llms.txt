@@ -87,21 +87,6 @@ The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-
 - Method: 72 of 147 correct (49%)
 - Duration: 86 of 125 correct (69%)
 
-The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
-
-## Fight previews
-
-- [Charles Oliveira vs Diego Lopes](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_charles-oliveira_vs_diego-lopes.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Alex Pereira vs Sergei Pavlovich](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_alex-pereira_vs_sergei-pavlovich.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Brandon Moreno vs Charles Johnson](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_brandon-moreno_vs_charles-johnson.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [King Green vs Jared Gordon](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_king-green_vs_jared-gordon.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Kyler Phillips vs Ethyn Ewing](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_kyler-phillips_vs_ethyn-ewing.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Chase Hooper vs Chris Padilla](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_chase-hooper_vs_chris-padilla.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Chris Gutierrez vs Cody Haddon](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_chris-gutierrez_vs_cody-haddon.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Jacqueline Cavalcanti vs Michelle Montague](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_jacqueline-cavalcanti_vs_michelle-montague.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Malcolm Wellmaker vs John Yannis](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_malcolm-wellmaker_vs_john-yannis.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-- [Angela Hill vs Shanelle Dyer](https://fight-radar.com/newsletter/2026-12-12/en/newsletter_angela-hill_vs_shanelle-dyer.html): UFC 335: Oliveira vs. Lopes, 2026-12-12
-
 ## Sections
 
 - [Home](https://fight-radar.com/#/en): the upcoming UFC cards with the Radar's pick for each fight, and side-by-side fighter comparison with radar charts (striking, takedowns, control, finishing threat)
