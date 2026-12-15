@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T05:53:21.112Z",
+  "generatedAt": "2026-12-15T09:53:36.430Z",
   "provenance": {
-    "fightersCsvSha256": "21d9ba114aaaeaaab5f52d96cc943c9d9c2ef39c37996ce0d79c1c2d8713778b",
-    "upcomingEventsSha256": "1ebd3b3b2ccf77562588b136130d21bb818afe4124bc02712680d1bf7bd24963",
-    "appVersion": "2.0.19"
+    "fightersCsvSha256": "ddca80a204671168d2e5f3e60f85874434f8b34b6bc659978d03d5f065b656ee",
+    "upcomingEventsSha256": "e6a013e527bb0f46ff5566cd07b317b4d2f060b6a80445ec92b2d77f49f42fee",
+    "appVersion": "2.0.20"
   },
   "summary": {
     "totalEvents": 6,
@@ -2743,6 +2743,7 @@
       "dateKey": "20-02-2027",
       "eventName": "UFC 337: Strickland vs. Imavov",
       "location": "Orlando, Florida, USA",
+      "startTime": "2027-02-20T21:00Z",
       "fights": [
         {
           "fightId": "ed6aad946f1a088b",
