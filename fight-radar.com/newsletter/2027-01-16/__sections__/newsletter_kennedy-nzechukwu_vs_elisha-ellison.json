@@ -1,0 +1,52 @@
+{
+  "event": "UFC Fight Night: Rodriguez vs. Garcia",
+  "event_date": "16 de enero de 2027",
+  "event_date_iso": "2027-01-16",
+  "fight": {
+    "fighter_a": "Kennedy Nzechukwu",
+    "fighter_b": "Elisha Ellison",
+    "prediction": "Kennedy Nzechukwu",
+    "confidence": 61,
+    "band": "medium",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "KO / TKO",
+    "method_prob": 61,
+    "duration": "",
+    "duration_prob": 0,
+    "raw_fighter_a": "Kennedy Nzechukwu",
+    "raw_fighter_b": "Elisha Ellison",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Kennedy+Nzechukwu+%28Chosen%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Kennedy Nzechukwu</a></strong>, sin ranking oficial en el top 15 de peso pesado, llega con un récord total de carrera de 14-7-1, aunque su tramo reciente pinta un panorama más complicado: en los últimos 36 meses acumula 2-3-1 en seis peleas, con tres derrotas y un empate incluidos en ese lapso. Es una forma irregular, pero su perfil estadístico sigue siendo imponente en el terreno que más importa: una amenaza de finalización de 100/100, respaldada por un golpeo ofensivo de 47 y una defensa de derribos sólida de 80.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Elisha+Ellison+%28The+Snack+Panther%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Elisha Ellison</a></strong>, también fuera del top 15, arrastra un récord total de carrera de 5-3-0 y llega en una racha negativa: 0-2-0 en sus últimas dos peleas, ambas derrotas. Su fortaleza se concentra en la defensa de derribos, con un notable 100/100, pero su golpeo ofensivo de apenas 38 y, sobre todo, una amenaza de finalización de 0, dejan ver las limitaciones de su arsenal frente a un rival que puede resolver el enfrentamiento en cualquier instante de las tres rondas pactadas."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Kennedy+Nzechukwu+%28Chosen%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Kennedy Nzechukwu</a></strong> llega como favorito claro ante <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Elisha+Ellison+%28The+Snack+Panther%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Elisha Ellison</a> en este choque de peso pesado.\nSu amenaza de finalización de <strong>100/100</strong> marca la diferencia frente a un rival sin razonamiento similar en ese rubro.\nEl desenlace más probable apunta a un <strong>KO/TKO</strong>, sin importar de qué lado caiga la decisión."
+    ],
+    "fight_conclusions": [
+      "Este duelo divisional enfrenta la capacidad de finalización de un lado contra la solidez defensiva del otro. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Kennedy+Nzechukwu+%28Chosen%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Kennedy Nzechukwu</a> con un 61% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

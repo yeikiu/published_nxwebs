@@ -762,6 +762,20 @@
         },
         "weightClass": "Welterweight",
         "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Charles Jourdain (Air)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f1d64ae34e088832",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Rob Font",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/05339613bf8e9808",
+          "division_ranking": ""
+        },
+        "weightClass": "Bantamweight",
+        "scheduledRounds": 3
       }
     ],
     "ufcEventId": 1356,

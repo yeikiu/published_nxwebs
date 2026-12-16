@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-15, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-16, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
 
@@ -78,14 +78,32 @@ Published on 2026-12-15, before these events. Once an event has taken place, its
 
 - Sean Strickland vs Nassourdine Imavov (Middleweight, 5 rounds): winner Nassourdine Imavov; method Decision; duration OVER 2.5 rounds
 - Jorge Masvidal vs Mike Perry (Welterweight, 3 rounds): no pick
+- Charles Jourdain vs Rob Font (Bantamweight, 3 rounds): winner Charles Jourdain; duration OVER 1.5 rounds
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-13.
+The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-15.
 
 - Winner: 81 of 134 correct (60%)
 - Method: 72 of 147 correct (49%)
 - Duration: 86 of 125 correct (69%)
+
+The fight previews below each include radar charts, the Radar's pick for each market and a written breakdown. English links; replace /en/ with /es/, /pt/ or /fr/ for Spanish, Portuguese or French.
+
+## Fight previews
+
+- [Yair Rodriguez vs Steve Garcia](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_yair-rodriguez_vs_steve-garcia.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Daniel Rodriguez vs Roberto Soldic](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_daniel-rodriguez_vs_roberto-soldic.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Chidi Njokuani vs Ignacio Bahamondes](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_chidi-njokuani_vs_ignacio-bahamondes.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Geoff Neal vs Chris Curtis](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_geoff-neal_vs_chris-curtis.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Ryan Spann vs Louie Sutherland](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_ryan-spann_vs_louie-sutherland.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Kennedy Nzechukwu vs Elisha Ellison](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_kennedy-nzechukwu_vs_elisha-ellison.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Gilbert Urbina vs Robert Valentin](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_gilbert-urbina_vs_robert-valentin.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Alden Coria vs Michael Aljarouj](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_alden-coria_vs_michael-aljarouj.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Diego Ferreira vs MarQuel Mederos](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_diego-ferreira_vs_marquel-mederos.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [John Garza vs Toshiomi Kazama](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_john-garza_vs_toshiomi-kazama.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Steven Asplund vs Gokhan Saricam](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_steven-asplund_vs_gokhan-saricam.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
+- [Sam Hughes vs Karolina Kowalkiewicz](https://fight-radar.com/newsletter/2027-01-16/en/newsletter_sam-hughes_vs_karolina-kowalkiewicz.html): UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16
 
 ## Sections
 

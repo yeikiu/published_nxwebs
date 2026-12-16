@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T09:53:36.430Z",
+  "generatedAt": "2026-12-16T09:02:29.184Z",
   "provenance": {
-    "fightersCsvSha256": "ddca80a204671168d2e5f3e60f85874434f8b34b6bc659978d03d5f065b656ee",
-    "upcomingEventsSha256": "e6a013e527bb0f46ff5566cd07b317b4d2f060b6a80445ec92b2d77f49f42fee",
-    "appVersion": "2.0.20"
+    "fightersCsvSha256": "8573494ea28fe8fd7248d916a05fa460c20e7ee1913ed208e984062430e860f4",
+    "upcomingEventsSha256": "9e04595957d583eae50db7b4c83238aa570ba38de17793ccde642052b64ab4f1",
+    "appVersion": "2.0.21"
   },
   "summary": {
     "totalEvents": 6,
-    "totalFights": 51,
-    "predictedFights": 37,
+    "totalFights": 52,
+    "predictedFights": 38,
     "noDataFights": 14
   },
   "events": [
@@ -2842,6 +2842,54 @@
           "contradictions": [],
           "noData": true,
           "noDataReason": "no_prediction"
+        },
+        {
+          "fightId": "8b2aa70616e92b20",
+          "fighter1": "Charles Jourdain (Air)",
+          "fighter2": "Rob Font",
+          "fighter1Url": "http://ufcstats.com/fighter-details/f1d64ae34e088832",
+          "fighter2Url": "http://ufcstats.com/fighter-details/05339613bf8e9808",
+          "fighter1Image": "img/charles_jourdain.png",
+          "fighter2Image": "img/rob_font.png",
+          "weightClass": "Bantamweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Charles Jourdain",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 65.6,
+              "calibratedConfidence": 65.6,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.66
+              }
+            },
+            "methods": [],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 69.7,
+                "calibratedConfidence": 69.7,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.7
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/f1d64ae34e088832",
+            "method": null,
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
         }
       ]
     }

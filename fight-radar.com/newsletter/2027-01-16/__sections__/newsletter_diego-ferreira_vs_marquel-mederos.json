@@ -1,0 +1,52 @@
+{
+  "event": "UFC Fight Night: Rodriguez vs. Garcia",
+  "event_date": "16 de enero de 2027",
+  "event_date_iso": "2027-01-16",
+  "fight": {
+    "fighter_a": "Diego Ferreira",
+    "fighter_b": "MarQuel Mederos",
+    "prediction": "MarQuel Mederos",
+    "confidence": 71,
+    "band": "high",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "KO / TKO",
+    "method_prob": 47,
+    "duration": "OVER 1.5 rounds",
+    "duration_prob": 67,
+    "raw_fighter_a": "Diego Ferreira",
+    "raw_fighter_b": "MarQuel Mederos",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Diego+Ferreira\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Diego Ferreira</a></strong> llega a este combate sin ranking oficial en el top 15 del peso ligero, apoyado en un récord total de carrera de 20-7-0. Sin embargo, su tramo reciente pinta un panorama más irregular: en los últimos 36 meses acumula 2-2-0 en 4 peleas, con dos derrotas de por medio que incluyen una caída tan reciente como el 13 de septiembre de 2025. El radar le reconoce un golpeo defensivo sólido (59/100) y una capacidad de finalización notable (50/100), pero su control en el suelo (26/100) queda muy por debajo del de su rival.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=MarQuel+Mederos\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">MarQuel Mederos</a></strong>, también fuera del top 15 divisional, exhibe un perfil mucho más consistente: 12-1-1 de récord total y, lo más relevante, 4-0-1 en sus últimos 36 meses y 5 combates, sin derrotas y solo un empate en el camino. Su defensa de derribo (75/100) es la métrica más dominante de todo el enfrentamiento, lo que sugiere que podría neutralizar cualquier intento de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Diego+Ferreira\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Diego Ferreira</a> por llevar la pelea al suelo. Además, su golpeo ofensivo (60/100) supera al de su oponente, dándole una ligera ventaja también en el intercambio de pie."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=MarQuel+Mederos\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">MarQuel Mederos</a></strong> llega como favorito claro con su invicto reciente intacto.\n<a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Diego+Ferreira\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Diego Ferreira</a> acumula altibajos en los últimos 36 meses, con <strong>2 derrotas</strong> de por medio.\nEl golpeo manda: la vía más probable de cierre es <strong>KO/TKO</strong>."
+    ],
+    "fight_conclusions": [
+      "Con una amenaza de finalización más baja sobre el papel pero una base defensiva muy superior, <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=MarQuel+Mederos\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">MarQuel Mederos</a> parece en mejor posición para imponer su ritmo durante las tres rondas pactadas. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=MarQuel+Mederos\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">MarQuel Mederos</a> con un 71% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T05:59:28.844Z",
+  "generatedAt": "2026-12-15T10:00:59.040Z",
   "provenance": {
-    "appVersion": "2.0.19",
+    "appVersion": "2.0.20",
     "radarCompetitorId": "fight-radar"
   },
   "summary": {
@@ -180,6 +180,7 @@
           "fighter1Url": "http://ufcstats.com/fighter-details/fdd22e895a70e4a8",
           "fighter2Url": "http://ufcstats.com/fighter-details/54c2576b7f2f1f57",
           "fighter1Image": "img/damian_pinas_the_baba_yaga.png",
+          "fighter2Image": "img/chris_ewert_el_tanke.png",
           "weightClass": "Light_Heavyweight",
           "scheduledRounds": 3,
           "actual": {

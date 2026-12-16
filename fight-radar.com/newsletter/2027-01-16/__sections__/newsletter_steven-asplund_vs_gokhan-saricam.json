@@ -1,0 +1,52 @@
+{
+  "event": "UFC Fight Night: Rodriguez vs. Garcia",
+  "event_date": "16 de enero de 2027",
+  "event_date_iso": "2027-01-16",
+  "fight": {
+    "fighter_a": "Steven Asplund",
+    "fighter_b": "Gokhan Saricam",
+    "prediction": "Steven Asplund",
+    "confidence": 72,
+    "band": "high",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "KO / TKO",
+    "method_prob": 57,
+    "duration": "OVER 1.5 rounds",
+    "duration_prob": 56,
+    "raw_fighter_a": "Steven Asplund",
+    "raw_fighter_b": "Gokhan Saricam",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Steven+Asplund+%28Concrete%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Steven Asplund</a></strong> llega a este combate sin ranking oficial en el top 15 de peso pesado, con un récord total de carrera de 8-2-0. En los últimos 36 meses su forma reciente es de 2-1-0 en 3 peleas, un tramo que incluye 1 derrota, aunque cierra ese ciclo con una victoria el 08-08-2026 tras caer el 14-03-2026. Su golpeo ofensivo se sitúa en 53 y el defensivo en 48, cifras que lo muestran como un peleador equilibrado sobre sus pies, respaldado además por un control de 55 y una defensa de derribo perfecta de 100.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Gokhan+Saricam\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Gokhan Saricam</a></strong>, también fuera del top 15, acumula un récord total de carrera de 12-2-0, superior en el cómputo histórico al de su rival. Sin embargo, en los últimos 36 meses su muestra es más reducida: apenas 1-0-0 en una sola pelea, resuelta con victoria el 18-04-2026. Lo que más llama la atención en su perfil es la amenaza de finalización, que marca 100, el valor máximo posible, aunque su golpeo defensivo de apenas 38 sugiere vulnerabilidad si el intercambio se prolonga. Esa combinación de poder letal pero defensa cuestionable es la clave de este duelo."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Steven+Asplund+%28Concrete%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Steven Asplund</a></strong> llega como favorito con un <strong>72%</strong> de probabilidad a su favor.\nAmbos peleadores destacan por su <strong>derribo defensivo al 100</strong>, por lo que la pelea probablemente se resolverá de pie.\nEl <strong>KO/TKO</strong> asoma como la vía de finalización más probable para este duelo de peso pesado."
+    ],
+    "fight_conclusions": [
+      "Con tres asaltos por delante y ningún margen para errores prolongados, el factor defensivo podría inclinar la balanza. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Steven+Asplund+%28Concrete%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Steven Asplund</a> con un 72% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

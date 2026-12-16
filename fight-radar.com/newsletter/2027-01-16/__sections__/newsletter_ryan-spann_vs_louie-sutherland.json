@@ -1,0 +1,52 @@
+{
+  "event": "UFC Fight Night: Rodriguez vs. Garcia",
+  "event_date": "16 de enero de 2027",
+  "event_date_iso": "2027-01-16",
+  "fight": {
+    "fighter_a": "Ryan Spann",
+    "fighter_b": "Louie Sutherland",
+    "prediction": "Louie Sutherland",
+    "confidence": 61,
+    "band": "medium",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "KO / TKO",
+    "method_prob": 43,
+    "duration": "UNDER 1.5 rounds",
+    "duration_prob": 57,
+    "raw_fighter_a": "Ryan Spann",
+    "raw_fighter_b": "Louie Sutherland",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ryan+Spann+%28Superman%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ryan Spann</a></strong>, sin ranking oficial en el top 15 del peso pesado, llega con un récord total de carrera de 24-12-0, pero su tramo reciente pinta un panorama más parejo: 3-3-0 en las últimas 6 peleas de los últimos 36 meses, con una derrota en su presentación más reciente (05-09-2026). Lo que sostiene su candidatura es un dato que sobresale sobre cualquier otro en este análisis: una amenaza de finalización de <strong>100/100</strong>, acompañada de un derribo defensivo sólido de 56/100 y un control de 60/100. Es un peleador capaz de cambiar el rumbo de la pelea en un instante, aunque su golpeo ofensivo (37) y defensivo (36) no sean su punto fuerte.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Louie+Sutherland+%28Vanilla+Gorilla%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Louie Sutherland</a></strong>, también fuera del top 15 de la división, acumula un récord total de 11-6-0 y una forma reciente más cuesta arriba: 1-3-0 en 4 peleas durante los últimos 36 meses, incluida una derrota en su última presentación (08-08-2026). Pese a ello, el radar lo respalda con cifras ofensivas superiores: golpeo ofensivo de <strong>69/100</strong> y un control que domina la comparación con <strong>83/100</strong>. Su amenaza de finalización, sin embargo, se queda en 0, lo que sugiere que su camino hacia la victoria pasaría más por el volumen y la posición que por un golpe aislado. El contraste entre ambos perfiles —poder explosivo de un lado, control y volumen del otro— es lo que define este enfrentamiento de peso pesado a 3 rondas."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Louie+Sutherland+%28Vanilla+Gorilla%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Louie Sutherland</a></strong> llega como favorito claro ante <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ryan+Spann+%28Superman%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ryan Spann</a> en este duelo de peso pesado.\nLa amenaza de finalización de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ryan+Spann+%28Superman%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ryan Spann</a> marca <strong>100/100</strong>, un dato que ningún pronóstico puede ignorar.\nEl desenlace más probable apunta a un <strong>nocaut (KO/TKO)</strong>, venga de donde venga."
+    ],
+    "fight_conclusions": [
+      "Las métricas de control y golpeo ofensivo terminan inclinando la balanza en este análisis. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Louie+Sutherland+%28Vanilla+Gorilla%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Louie Sutherland</a> con un 61% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "event": "UFC Fight Night: Rodriguez vs. Garcia",
+  "event_date": "16 de enero de 2027",
+  "event_date_iso": "2027-01-16",
+  "fight": {
+    "fighter_a": "Daniel Rodriguez",
+    "fighter_b": "Roberto Soldic",
+    "prediction": "Roberto Soldic",
+    "confidence": 66,
+    "band": "medium",
+    "stats": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "stats_b": {
+      "STR_OFF": 50,
+      "STR_DEF": 50,
+      "TD_OFF": 50,
+      "TD_DEF": 0,
+      "CTRL": 0,
+      "FIN_THREAT": 0
+    },
+    "method": "DECISIÓN",
+    "method_prob": 49,
+    "duration": "OVER 1.5 rounds",
+    "duration_prob": 64,
+    "raw_fighter_a": "Daniel Rodriguez",
+    "raw_fighter_b": "Roberto Soldic",
+    "rounds": 3,
+    "has_prediction": true,
+    "card_label": "COMBATE",
+    "is_women": false,
+    "division": ""
+  },
+  "sections_es": {
+    "intro": "",
+    "breakdowns": [
+      "(COMBATE):\nEste combate en peso wélter enfrenta a dos perfiles muy distintos. <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Daniel+Rodriguez+%28D-Rod%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Daniel Rodriguez</a></strong>, <strong>#15 del ranking</strong>, llega con un récord total de carrera de 20-6-0, pero su tramo reciente preocupa: en los últimos 36 meses acumula 3-2-0 en 5 peleas, con dos derrotas incluidas en ese lapso, la más reciente apenas el 01-08-2026. Es un peleador con golpeo defensivo sólido (59/100) y buen derribo defensivo (65/100), pero su amenaza de finalización se queda corta, en 33/100.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Roberto+Soldic+%28Robocop%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Roberto Soldic</a></strong>, sin ranking oficial en el top 15, presenta un perfil mucho más contundente sobre el papel. Su récord total de carrera es de 22-4-0 (1 NC), y en los últimos 36 meses registra 1-0-0 en 1 pelea, con su última presentación el 03-10-2026. Las cifras del radar lo respaldan con fuerza: domina el control con un 99/100, el derribo ofensivo marca 100/100 y el derribo defensivo llega a 85/100, además de un golpeo defensivo de 75/100. Su amenaza de finalización, sin embargo, aparece en 0/100, lo que sugiere que su camino hacia la victoria pasaría más por el desgaste posicional que por una acción explosiva."
+    ],
+    "quick_reads": [
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Roberto+Soldic+%28Robocop%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Roberto Soldic</a></strong> llega como favorito con un 66% de probabilidad según el radar.\n<a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Daniel+Rodriguez+%28D-Rod%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Daniel Rodriguez</a>, <strong>#15 del ranking peso wélter</strong>, arrastra forma irregular en los últimos 36 meses.\nEl método más probable de finalización es la <strong>decisión</strong>, sin importar quién se lleve la victoria."
+    ],
+    "fight_conclusions": [
+      "La diferencia en control y derribo parece decantar la balanza en este duelo divisional. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Roberto+Soldic+%28Robocop%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Roberto Soldic</a> con un 66% de probabilidad. Por separado, el método más probable de finalización es decisión, independientemente de quién gane."
+    ],
+    "conclusion": ""
+  }
+}

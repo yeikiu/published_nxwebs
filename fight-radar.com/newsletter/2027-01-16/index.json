@@ -1,0 +1,158 @@
+{
+  "event": "UFC Fight Night: Rodriguez vs. Garcia",
+  "event_date": "16 de enero de 2027",
+  "event_date_iso": "2027-01-16",
+  "generated_at": "2026-12-16T09:06:39Z",
+  "locales": [
+    "en",
+    "es",
+    "fr",
+    "pt"
+  ],
+  "fights": [
+    {
+      "fighter_a": "Yair Rodriguez",
+      "fighter_b": "Steve Garcia",
+      "slug_a": "yair-rodriguez",
+      "slug_b": "steve-garcia",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_yair-rodriguez_vs_steve-garcia.html",
+        "en": "newsletter/2027-01-16/en/newsletter_yair-rodriguez_vs_steve-garcia.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_yair-rodriguez_vs_steve-garcia.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_yair-rodriguez_vs_steve-garcia.html"
+      }
+    },
+    {
+      "fighter_a": "Daniel Rodriguez",
+      "fighter_b": "Roberto Soldic",
+      "slug_a": "daniel-rodriguez",
+      "slug_b": "roberto-soldic",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_daniel-rodriguez_vs_roberto-soldic.html",
+        "en": "newsletter/2027-01-16/en/newsletter_daniel-rodriguez_vs_roberto-soldic.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_daniel-rodriguez_vs_roberto-soldic.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_daniel-rodriguez_vs_roberto-soldic.html"
+      }
+    },
+    {
+      "fighter_a": "Chidi Njokuani",
+      "fighter_b": "Ignacio Bahamondes",
+      "slug_a": "chidi-njokuani",
+      "slug_b": "ignacio-bahamondes",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_chidi-njokuani_vs_ignacio-bahamondes.html",
+        "en": "newsletter/2027-01-16/en/newsletter_chidi-njokuani_vs_ignacio-bahamondes.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_chidi-njokuani_vs_ignacio-bahamondes.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_chidi-njokuani_vs_ignacio-bahamondes.html"
+      }
+    },
+    {
+      "fighter_a": "Geoff Neal",
+      "fighter_b": "Chris Curtis",
+      "slug_a": "geoff-neal",
+      "slug_b": "chris-curtis",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_geoff-neal_vs_chris-curtis.html",
+        "en": "newsletter/2027-01-16/en/newsletter_geoff-neal_vs_chris-curtis.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_geoff-neal_vs_chris-curtis.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_geoff-neal_vs_chris-curtis.html"
+      }
+    },
+    {
+      "fighter_a": "Ryan Spann",
+      "fighter_b": "Louie Sutherland",
+      "slug_a": "ryan-spann",
+      "slug_b": "louie-sutherland",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_ryan-spann_vs_louie-sutherland.html",
+        "en": "newsletter/2027-01-16/en/newsletter_ryan-spann_vs_louie-sutherland.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_ryan-spann_vs_louie-sutherland.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_ryan-spann_vs_louie-sutherland.html"
+      }
+    },
+    {
+      "fighter_a": "Kennedy Nzechukwu",
+      "fighter_b": "Elisha Ellison",
+      "slug_a": "kennedy-nzechukwu",
+      "slug_b": "elisha-ellison",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_kennedy-nzechukwu_vs_elisha-ellison.html",
+        "en": "newsletter/2027-01-16/en/newsletter_kennedy-nzechukwu_vs_elisha-ellison.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_kennedy-nzechukwu_vs_elisha-ellison.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_kennedy-nzechukwu_vs_elisha-ellison.html"
+      }
+    },
+    {
+      "fighter_a": "Gilbert Urbina",
+      "fighter_b": "Robert Valentin",
+      "slug_a": "gilbert-urbina",
+      "slug_b": "robert-valentin",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_gilbert-urbina_vs_robert-valentin.html",
+        "en": "newsletter/2027-01-16/en/newsletter_gilbert-urbina_vs_robert-valentin.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_gilbert-urbina_vs_robert-valentin.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_gilbert-urbina_vs_robert-valentin.html"
+      }
+    },
+    {
+      "fighter_a": "Alden Coria",
+      "fighter_b": "Michael Aljarouj",
+      "slug_a": "alden-coria",
+      "slug_b": "michael-aljarouj",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_alden-coria_vs_michael-aljarouj.html",
+        "en": "newsletter/2027-01-16/en/newsletter_alden-coria_vs_michael-aljarouj.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_alden-coria_vs_michael-aljarouj.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_alden-coria_vs_michael-aljarouj.html"
+      }
+    },
+    {
+      "fighter_a": "Diego Ferreira",
+      "fighter_b": "MarQuel Mederos",
+      "slug_a": "diego-ferreira",
+      "slug_b": "marquel-mederos",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_diego-ferreira_vs_marquel-mederos.html",
+        "en": "newsletter/2027-01-16/en/newsletter_diego-ferreira_vs_marquel-mederos.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_diego-ferreira_vs_marquel-mederos.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_diego-ferreira_vs_marquel-mederos.html"
+      }
+    },
+    {
+      "fighter_a": "John Garza",
+      "fighter_b": "Toshiomi Kazama",
+      "slug_a": "john-garza",
+      "slug_b": "toshiomi-kazama",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_john-garza_vs_toshiomi-kazama.html",
+        "en": "newsletter/2027-01-16/en/newsletter_john-garza_vs_toshiomi-kazama.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_john-garza_vs_toshiomi-kazama.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_john-garza_vs_toshiomi-kazama.html"
+      }
+    },
+    {
+      "fighter_a": "Steven Asplund",
+      "fighter_b": "Gokhan Saricam",
+      "slug_a": "steven-asplund",
+      "slug_b": "gokhan-saricam",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_steven-asplund_vs_gokhan-saricam.html",
+        "en": "newsletter/2027-01-16/en/newsletter_steven-asplund_vs_gokhan-saricam.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_steven-asplund_vs_gokhan-saricam.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_steven-asplund_vs_gokhan-saricam.html"
+      }
+    },
+    {
+      "fighter_a": "Sam Hughes",
+      "fighter_b": "Karolina Kowalkiewicz",
+      "slug_a": "sam-hughes",
+      "slug_b": "karolina-kowalkiewicz",
+      "files": {
+        "es": "newsletter/2027-01-16/es/newsletter_sam-hughes_vs_karolina-kowalkiewicz.html",
+        "en": "newsletter/2027-01-16/en/newsletter_sam-hughes_vs_karolina-kowalkiewicz.html",
+        "pt": "newsletter/2027-01-16/pt/newsletter_sam-hughes_vs_karolina-kowalkiewicz.html",
+        "fr": "newsletter/2027-01-16/fr/newsletter_sam-hughes_vs_karolina-kowalkiewicz.html"
+      }
+    }
+  ]
+}
