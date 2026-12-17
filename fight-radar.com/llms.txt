@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-16, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-17, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
 
@@ -39,6 +39,7 @@ Published on 2026-12-16, before these events. Once an event has taken place, its
 - Anna Melisano vs Marina Spasic (Women's Strawweight, 3 rounds): winner Anna Melisano; duration OVER 1.5 rounds
 - Ty Miller vs Christopher Alvidrez (Welterweight, 3 rounds): no pick
 - Smilla Sundell vs Melissa Mullins (Women's Bantamweight, 3 rounds): no pick
+- Damian Piwowarczyk vs Felipe Franco (Light Heavyweight, 3 rounds): no pick
 
 **UFC 336: Van vs. Kape (2027-01-30, Toronto, Ontario, Canada)**
 
@@ -63,6 +64,9 @@ Published on 2026-12-16, before these events. Once an event has taken place, its
 - Jiniushiyue vs Takaya Suzuki (Flyweight, 3 rounds): no pick
 - Meng Bo vs BoHyun Park (Women's Strawweight, 3 rounds): no pick
 - Jonathan Micallef vs Sam Patterson (Welterweight, 3 rounds): winner Sam Patterson; method Decision; duration OVER 1.5 rounds
+- Modestas Bukauskas vs Jimmy Crute (Light Heavyweight, 3 rounds): winner Jimmy Crute; method KO/TKO
+- Nina Milosevic vs Josiane Nunes (Women's Bantamweight, 3 rounds): winner Nina Milosevic; duration OVER 1.5 rounds
+- Ben Johnston vs Preston LaGrange (Middleweight, 3 rounds): no pick
 
 **UFC Fight Night: Pyfer vs. Nickal (2027-02-13, Cleveland, Ohio, USA)**
 
@@ -73,16 +77,25 @@ Published on 2026-12-16, before these events. Once an event has taken place, its
 - Mitch Raposo vs Alex Perez (Flyweight, 3 rounds): winner Mitch Raposo; method Decision; duration OVER 1.5 rounds
 - Sean King III vs Ollie Schmid (Featherweight, 3 rounds): winner Sean King III; method KO/TKO; duration OVER 1.5 rounds
 - Cezary Oleksiejczuk vs Ryan Loder (Middleweight, 3 rounds): winner Cezary Oleksiejczuk; method Decision
+- Manon Fiorot vs Wang Cong (Women's Flyweight, 3 rounds): winner Manon Fiorot; method Decision; duration OVER 1.5 rounds
 
 **UFC 337: Strickland vs. Imavov (2027-02-20, Orlando, Florida, USA)**
 
 - Sean Strickland vs Nassourdine Imavov (Middleweight, 5 rounds): winner Nassourdine Imavov; method Decision; duration OVER 2.5 rounds
 - Jorge Masvidal vs Mike Perry (Welterweight, 3 rounds): no pick
 - Charles Jourdain vs Rob Font (Bantamweight, 3 rounds): winner Charles Jourdain; duration OVER 1.5 rounds
+- Caio Borralho vs Gregory Rodrigues (Middleweight, 3 rounds): winner Caio Borralho; method Decision; duration OVER 1.5 rounds
+- Anthony Wint vs Allen Frye Jr. (Heavyweight, 3 rounds): winner Anthony Wint; method KO/TKO; duration OVER 1.5 rounds
+- Maycee Barber vs Carli Judice (Women's Flyweight, 3 rounds): winner Carli Judice; method Decision; duration OVER 1.5 rounds
+- Ryan Gandra vs Brunno Ferreira (Middleweight, 3 rounds): winner Ryan Gandra; method KO/TKO
+- Jessica Andrade vs Tina Black (Women's Strawweight, 3 rounds): winner Tina Black; method KO/TKO; duration OVER 1.5 rounds
+- Luis Hernandez vs Mickey Gall (Middleweight, 3 rounds): winner Luis Hernandez; method Submission
+- Billy Quarantillo vs Adam Livingston (Lightweight, 3 rounds): no pick
+- Mike Davis vs Richie Miranda (Lightweight, 3 rounds): winner Mike Davis; duration OVER 1.5 rounds
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-15.
+The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-16.
 
 - Winner: 81 of 134 correct (60%)
 - Method: 72 of 147 correct (49%)

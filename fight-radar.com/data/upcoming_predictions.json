@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T09:02:29.184Z",
+  "generatedAt": "2026-12-17T10:33:48.976Z",
   "provenance": {
-    "fightersCsvSha256": "8573494ea28fe8fd7248d916a05fa460c20e7ee1913ed208e984062430e860f4",
-    "upcomingEventsSha256": "9e04595957d583eae50db7b4c83238aa570ba38de17793ccde642052b64ab4f1",
-    "appVersion": "2.0.21"
+    "fightersCsvSha256": "7ab569e74620bc54cd4a41f348269b5dd3a5a767fd2208b00672af6b2b394248",
+    "upcomingEventsSha256": "7266644f54120df6d88a26e2c69d63c7a6f88e82631978f127edb7673d4eeb9c",
+    "appVersion": "2.0.22"
   },
   "summary": {
     "totalEvents": 6,
-    "totalFights": 52,
-    "predictedFights": 38,
-    "noDataFights": 14
+    "totalFights": 65,
+    "predictedFights": 48,
+    "noDataFights": 17
   },
   "events": [
     {
@@ -1405,6 +1405,28 @@
           "contradictions": [],
           "noData": true,
           "noDataReason": "missing_fighter"
+        },
+        {
+          "fightId": "e3ee4facd124f1a3",
+          "fighter1": "Damian Piwowarczyk",
+          "fighter2": "Felipe Franco",
+          "fighter1Url": "http://ufcstats.com/fighter-details/30b7ef4026bd7c15",
+          "fighter2Url": "http://ufcstats.com/fighter-details/e564146b9cf6dbef",
+          "fighter2Image": "img/felipe_franco.png",
+          "weightClass": "Light Heavyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "methods": [],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": null,
+            "method": null,
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": true,
+          "noDataReason": "missing_fighter"
         }
       ]
     },
@@ -2331,6 +2353,135 @@
           },
           "contradictions": [],
           "noData": false
+        },
+        {
+          "fightId": "8ffeb1ea3177ebc4",
+          "fighter1": "Modestas Bukauskas (The Baltic Gladiator)",
+          "fighter2": "Jimmy Crute",
+          "fighter1Url": "http://ufcstats.com/fighter-details/476fe566d2df676e",
+          "fighter2Url": "http://ufcstats.com/fighter-details/70e1f8a821b72c8b",
+          "fighter1Image": "img/modestas_bukauskas.png",
+          "fighter2Image": "img/jimmy_crute.png",
+          "weightClass": "Light Heavyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Jimmy Crute",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 50.9,
+              "calibratedConfidence": 50.9,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.49
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 44.6,
+                "calibratedConfidence": 44,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.74,
+                  "pKo": 0.6
+                }
+              },
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 29.8,
+                "calibratedConfidence": 29.8,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.74,
+                  "pKo": 0.6
+                }
+              }
+            ],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/70e1f8a821b72c8b",
+            "method": "ko",
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "7ec752f33f61037f",
+          "fighter1": "Nina Milosevic (Queen Beast)",
+          "fighter2": "Josiane Nunes (Josi)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/eabece0edc2d62ca",
+          "fighter2Url": "http://ufcstats.com/fighter-details/68d35296f566792b",
+          "fighter1Image": "img/nina_milosevic_queen_beast.png",
+          "fighter2Image": "img/josiane_nunes.png",
+          "weightClass": "Women's Bantamweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Nina Milosevic",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 73.9,
+              "calibratedConfidence": 74.4,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.74
+              }
+            },
+            "methods": [],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 70.1,
+                "calibratedConfidence": 70.1,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.7
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/eabece0edc2d62ca",
+            "method": null,
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "83bdc18f64a3cb2e",
+          "fighter1": "Ben Johnston",
+          "fighter2": "Preston LaGrange",
+          "fighter1Url": "http://ufcstats.com/fighter-details/3261aa79bf6caa64",
+          "fighter2Url": "http://ufcstats.com/fighter-details/93666034ca7c65be",
+          "fighter1Image": "img/ben_johnston.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "methods": [],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": null,
+            "method": null,
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": true,
+          "noDataReason": "missing_fighter"
         }
       ]
     },
@@ -2736,6 +2887,81 @@
           },
           "contradictions": [],
           "noData": false
+        },
+        {
+          "fightId": "d871338ca7764fb8",
+          "fighter1": "Manon Fiorot (The Beast)",
+          "fighter2": "Wang Cong (The Joker)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/34ff304266360297",
+          "fighter2Url": "http://ufcstats.com/fighter-details/2997e7fe3c9d3d4a",
+          "fighter1Image": "img/manon_fiorot.png",
+          "fighter2Image": "img/wang_cong.png",
+          "weightClass": "Women's Flyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Manon Fiorot",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 52.4,
+              "calibratedConfidence": 52.4,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.52
+              }
+            },
+            "methods": [
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 55.4,
+                "calibratedConfidence": 64.6,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.45,
+                  "pKo": 0.69
+                }
+              },
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 30.6,
+                "calibratedConfidence": 30.6,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.45,
+                  "pKo": 0.69
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 79.9,
+                "calibratedConfidence": 79.9,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.8
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/34ff304266360297",
+            "method": "decision",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
         }
       ]
     },
@@ -2883,6 +3109,494 @@
           },
           "radar": {
             "winnerUrl": "http://ufcstats.com/fighter-details/f1d64ae34e088832",
+            "method": null,
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "15cecf26f492f9a8",
+          "fighter1": "Caio Borralho (The Natural)",
+          "fighter2": "Gregory Rodrigues (Robocop)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/4126a78111c0855a",
+          "fighter2Url": "http://ufcstats.com/fighter-details/d1c65d2cf2925ddd",
+          "fighter1Image": "img/caio_borralho.png",
+          "fighter2Image": "img/gregory_rodrigues.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Caio Borralho",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 57.1,
+              "calibratedConfidence": 57.1,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.57
+              }
+            },
+            "methods": [
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 46.5,
+                "calibratedConfidence": 44.5,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.54,
+                  "pKo": 0.61
+                }
+              },
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 32.5,
+                "calibratedConfidence": 32.3,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.54,
+                  "pKo": 0.61
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 63.2,
+                "calibratedConfidence": 63.2,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.63
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/4126a78111c0855a",
+            "method": "decision",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "bb865a6a9bd9fbd5",
+          "fighter1": "Anthony Wint (Bow Down)",
+          "fighter2": "Allen Frye Jr.",
+          "fighter1Url": "http://ufcstats.com/fighter-details/b34976c022b24568",
+          "fighter2Url": "http://ufcstats.com/fighter-details/73a78713bd899f4c",
+          "fighter1Image": "img/anthony_wint_bow_down.png",
+          "fighter2Image": "img/allen_frye_jr.png",
+          "weightClass": "Heavyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Anthony Wint",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 51.5,
+              "calibratedConfidence": 63.9,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.51
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 50.4,
+                "calibratedConfidence": 50.4,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.78,
+                  "pKo": 0.64
+                }
+              },
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 27.8,
+                "calibratedConfidence": 27.8,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.78,
+                  "pKo": 0.64
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 57.1,
+                "calibratedConfidence": 57.1,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.57
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/b34976c022b24568",
+            "method": "ko",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "41b9d44971232963",
+          "fighter1": "Maycee Barber (The Future)",
+          "fighter2": "Carli Judice (Crispy)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/6a740daf1b279661",
+          "fighter2Url": "http://ufcstats.com/fighter-details/f1ab6f37492c630a",
+          "fighter1Image": "img/maycee_barber.png",
+          "fighter2Image": "img/carli_judice.png",
+          "weightClass": "Women's Flyweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Carli Judice",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 57.6,
+              "calibratedConfidence": 57.6,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.42
+              }
+            },
+            "methods": [
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 45.4,
+                "calibratedConfidence": 44.2,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.55,
+                  "pKo": 0.6
+                }
+              },
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 32.8,
+                "calibratedConfidence": 32.6,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.55,
+                  "pKo": 0.6
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 75.6,
+                "calibratedConfidence": 75.6,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.76
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/f1ab6f37492c630a",
+            "method": "decision",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "c21129ef700e4c92",
+          "fighter1": "Ryan Gandra (Problema)",
+          "fighter2": "Brunno Ferreira (The Hulk)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/e463ce0a2ca474f4",
+          "fighter2Url": "http://ufcstats.com/fighter-details/1e719d4b676dc19a",
+          "fighter1Image": "img/ryan_gandra.png",
+          "fighter2Image": "img/brunno_ferreira.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Ryan Gandra",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 59.7,
+              "calibratedConfidence": 59.7,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.6
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 57.3,
+                "calibratedConfidence": 65.5,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.77,
+                  "pKo": 0.74
+                }
+              },
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 22.8,
+                "calibratedConfidence": 22.8,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.77,
+                  "pKo": 0.74
+                }
+              }
+            ],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/e463ce0a2ca474f4",
+            "method": "ko",
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "bdbc68335294847b",
+          "fighter1": "Jessica Andrade (Bate Estaca)",
+          "fighter2": "Tina Black",
+          "fighter1Url": "http://ufcstats.com/fighter-details/6a1901c62ab3870f",
+          "fighter2Url": "http://ufcstats.com/fighter-details/a1a91dbf41a029c4",
+          "fighter1Image": "img/jessica_andrade.png",
+          "fighter2Image": "img/tina_black.png",
+          "weightClass": "Women's Strawweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Tina Black",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 72.6,
+              "calibratedConfidence": 73.7,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.27
+              }
+            },
+            "methods": [
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 40.5,
+                "calibratedConfidence": 40.5,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.61,
+                  "pKo": 0.66
+                }
+              },
+              {
+                "pick": "Decision",
+                "predictionKey": "combat_analysis.finish_methods.decision",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 38.6,
+                "calibratedConfidence": 38.6,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Decision",
+                  "pFinish": 0.61,
+                  "pKo": 0.66
+                }
+              }
+            ],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 65.6,
+                "calibratedConfidence": 65.6,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.66
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/a1a91dbf41a029c4",
+            "method": "ko",
+            "duration": {
+              "side": "over"
+            }
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "583ebf64139789db",
+          "fighter1": "Luis Hernandez (The Stache)",
+          "fighter2": "Mickey Gall",
+          "fighter1Url": "http://ufcstats.com/fighter-details/5dad1e8a516e6477",
+          "fighter2Url": "http://ufcstats.com/fighter-details/9e50097a89442158",
+          "fighter1Image": "img/luis_hernandez_the_stache.png",
+          "fighter2Image": "img/mickey_gall.png",
+          "weightClass": "Middleweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Luis Hernandez",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 66.5,
+              "calibratedConfidence": 72.2,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.66
+              }
+            },
+            "methods": [
+              {
+                "pick": "Submission",
+                "predictionKey": "combat_analysis.finish_methods.submission",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 52.9,
+                "calibratedConfidence": 52.9,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "Submission",
+                  "pFinish": 0.81,
+                  "pKo": 0.35
+                }
+              },
+              {
+                "pick": "KO/TKO",
+                "predictionKey": "combat_analysis.finish_methods.ko_tko",
+                "titleKey": "betting_markets.method_of_victory",
+                "rawConfidence": 28.1,
+                "calibratedConfidence": 28.1,
+                "reasoningKey": "radar_model.reasoning.method",
+                "metadata": {
+                  "method": "KO/TKO",
+                  "pFinish": 0.81,
+                  "pKo": 0.35
+                }
+              }
+            ],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/5dad1e8a516e6477",
+            "method": "submission",
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": false
+        },
+        {
+          "fightId": "68248bbe637fb6be",
+          "fighter1": "Billy Quarantillo",
+          "fighter2": "Adam Livingston",
+          "fighter1Url": "http://ufcstats.com/fighter-details/aa171d55d4b5208f",
+          "fighter2Url": "http://ufcstats.com/fighter-details/515890922fe9ce96",
+          "fighter1Image": "img/billy_quarantillo.png",
+          "weightClass": "Lightweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "methods": [],
+            "durations": []
+          },
+          "radar": {
+            "winnerUrl": null,
+            "method": null,
+            "duration": null
+          },
+          "contradictions": [],
+          "noData": true,
+          "noDataReason": "missing_fighter"
+        },
+        {
+          "fightId": "55c2dfda5dd13cf1",
+          "fighter1": "Mike Davis (Beast Boy)",
+          "fighter2": "Richie Miranda (El Machete)",
+          "fighter1Url": "http://ufcstats.com/fighter-details/fb3e61720be4690c",
+          "fighter2Url": "http://ufcstats.com/fighter-details/abde3388a589103c",
+          "fighter1Image": "img/mike_davis.png",
+          "fighter2Image": "img/richie_miranda_el_machete.png",
+          "weightClass": "Lightweight",
+          "scheduledRounds": 3,
+          "prediction": {
+            "moneyline": {
+              "pick": "Mike Davis",
+              "titleKey": "betting_markets.fight_winner",
+              "rawConfidence": 60,
+              "calibratedConfidence": 67.4,
+              "reasoningKey": "radar_model.reasoning.winner",
+              "metadata": {
+                "p1": 0.6
+              }
+            },
+            "methods": [],
+            "durations": [
+              {
+                "pick": "OVER 1.5 rounds",
+                "predictionKey": "combat_analysis.duration_predictions.over_1_5_rounds",
+                "titleKey": "betting_markets.total_rounds",
+                "rawConfidence": 69.6,
+                "calibratedConfidence": 69.6,
+                "reasoningKey": "radar_model.reasoning.duration",
+                "explanationKey": "combat_analysis.bet_explanations.over_1_5_rounds",
+                "metadata": {
+                  "line": 1.5,
+                  "pOver": 0.7
+                }
+              }
+            ]
+          },
+          "radar": {
+            "winnerUrl": "http://ufcstats.com/fighter-details/fb3e61720be4690c",
             "method": null,
             "duration": {
               "side": "over"

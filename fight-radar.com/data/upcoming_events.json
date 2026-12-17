@@ -348,6 +348,20 @@
         },
         "weightClass": "Women's Bantamweight",
         "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Damian Piwowarczyk",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/30b7ef4026bd7c15",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Felipe Franco",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/e564146b9cf6dbef",
+          "division_ranking": ""
+        },
+        "weightClass": "Light Heavyweight",
+        "scheduledRounds": 3
       }
     ],
     "ufcEventId": 1354,
@@ -618,6 +632,48 @@
         },
         "weightClass": "Welterweight",
         "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Modestas Bukauskas (The Baltic Gladiator)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/476fe566d2df676e",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Jimmy Crute",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/70e1f8a821b72c8b",
+          "division_ranking": ""
+        },
+        "weightClass": "Light Heavyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Nina Milosevic (Queen Beast)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/eabece0edc2d62ca",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Josiane Nunes (Josi)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/68d35296f566792b",
+          "division_ranking": ""
+        },
+        "weightClass": "Women's Bantamweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Ben Johnston",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/3261aa79bf6caa64",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Preston LaGrange",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/93666034ca7c65be",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
       }
     ],
     "ufcEventId": 1351,
@@ -725,6 +781,20 @@
         },
         "weightClass": "Middleweight",
         "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Manon Fiorot (The Beast)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/34ff304266360297",
+          "division_ranking": "3"
+        },
+        "fighter2": {
+          "name": "Wang Cong (The Joker)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/2997e7fe3c9d3d4a",
+          "division_ranking": "8"
+        },
+        "weightClass": "Women's Flyweight",
+        "scheduledRounds": 3
       }
     ],
     "ufcEventId": 1355,
@@ -775,6 +845,118 @@
           "division_ranking": ""
         },
         "weightClass": "Bantamweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Caio Borralho (The Natural)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/4126a78111c0855a",
+          "division_ranking": "5"
+        },
+        "fighter2": {
+          "name": "Gregory Rodrigues (Robocop)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/d1c65d2cf2925ddd",
+          "division_ranking": "7"
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Anthony Wint (Bow Down)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/b34976c022b24568",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Allen Frye Jr.",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/73a78713bd899f4c",
+          "division_ranking": ""
+        },
+        "weightClass": "Heavyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Maycee Barber (The Future)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/6a740daf1b279661",
+          "division_ranking": "7"
+        },
+        "fighter2": {
+          "name": "Carli Judice (Crispy)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/f1ab6f37492c630a",
+          "division_ranking": ""
+        },
+        "weightClass": "Women's Flyweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Ryan Gandra (Problema)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/e463ce0a2ca474f4",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Brunno Ferreira (The Hulk)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/1e719d4b676dc19a",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Jessica Andrade (Bate Estaca)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/6a1901c62ab3870f",
+          "division_ranking": "11"
+        },
+        "fighter2": {
+          "name": "Tina Black",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/a1a91dbf41a029c4",
+          "division_ranking": ""
+        },
+        "weightClass": "Women's Strawweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Luis Hernandez (The Stache)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/5dad1e8a516e6477",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Mickey Gall",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/9e50097a89442158",
+          "division_ranking": ""
+        },
+        "weightClass": "Middleweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Billy Quarantillo",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/aa171d55d4b5208f",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Adam Livingston",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/515890922fe9ce96",
+          "division_ranking": ""
+        },
+        "weightClass": "Lightweight",
+        "scheduledRounds": 3
+      },
+      {
+        "fighter1": {
+          "name": "Mike Davis (Beast Boy)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/fb3e61720be4690c",
+          "division_ranking": ""
+        },
+        "fighter2": {
+          "name": "Richie Miranda (El Machete)",
+          "ufcstats_url": "http://ufcstats.com/fighter-details/abde3388a589103c",
+          "division_ranking": ""
+        },
+        "weightClass": "Lightweight",
         "scheduledRounds": 3
       }
     ],
