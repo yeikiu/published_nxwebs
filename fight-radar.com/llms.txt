@@ -8,7 +8,7 @@ Section pages live behind "#" and need JavaScript to render. The .html and .json
 
 **The Radar's pre-fight picks**
 
-Published on 2026-12-17, before these events. Once an event has taken place, its graded picks move to the track record.
+Published on 2026-12-22, before these events. Once an event has taken place, its graded picks move to the track record.
 
 **UFC Fight Night: Rodriguez vs. Garcia (2027-01-16, Dallas, Texas, USA)**
 
@@ -95,7 +95,7 @@ Published on 2026-12-17, before these events. Once an event has taken place, its
 
 **Track record**
 
-The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-16.
+The Radar's pre-fight picks, graded on 21 UFC events from 2026-07-18 to 2026-12-12: 270 fights, 116 of them without a pick. Updated 2026-12-17.
 
 - Winner: 81 of 134 correct (60%)
 - Method: 72 of 147 correct (49%)

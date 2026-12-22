@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T10:33:48.976Z",
+  "generatedAt": "2026-12-22T09:36:24.510Z",
   "provenance": {
-    "fightersCsvSha256": "7ab569e74620bc54cd4a41f348269b5dd3a5a767fd2208b00672af6b2b394248",
+    "fightersCsvSha256": "9e32f869edcbe11acf3913691dca53d32b888ca10e1f1986c2651e87fd9c090a",
     "upcomingEventsSha256": "7266644f54120df6d88a26e2c69d63c7a6f88e82631978f127edb7673d4eeb9c",
-    "appVersion": "2.0.22"
+    "appVersion": "2.0.23"
   },
   "summary": {
     "totalEvents": 6,
