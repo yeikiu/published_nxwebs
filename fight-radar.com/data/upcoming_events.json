@@ -511,12 +511,12 @@
         "fighter1": {
           "name": "Quillan Salkilld",
           "ufcstats_url": "http://ufcstats.com/fighter-details/17734443a833cdf7",
-          "division_ranking": "7"
+          "division_ranking": "8"
         },
         "fighter2": {
           "name": "Benoit Saint Denis (God of War)",
           "ufcstats_url": "http://ufcstats.com/fighter-details/c2299ec916bc7c56",
-          "division_ranking": "6"
+          "division_ranking": "7"
         },
         "weightClass": "Lightweight",
         "scheduledRounds": 5
@@ -749,7 +749,7 @@
         "fighter2": {
           "name": "Alex Perez",
           "ufcstats_url": "http://ufcstats.com/fighter-details/ab2b4ff41d6ebe0f",
-          "division_ranking": ""
+          "division_ranking": "15"
         },
         "weightClass": "Flyweight",
         "scheduledRounds": 3

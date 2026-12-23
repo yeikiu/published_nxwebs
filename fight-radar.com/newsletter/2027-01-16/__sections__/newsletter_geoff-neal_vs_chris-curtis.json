@@ -6,7 +6,7 @@
     "fighter_a": "Geoff Neal",
     "fighter_b": "Chris Curtis",
     "prediction": "Geoff Neal",
-    "confidence": 52,
+    "confidence": 54,
     "band": "medium",
     "stats": {
       "STR_OFF": 50,
@@ -25,9 +25,9 @@
       "FIN_THREAT": 0
     },
     "method": "KO / TKO",
-    "method_prob": 46,
+    "method_prob": 49,
     "duration": "OVER 1.5 rounds",
-    "duration_prob": 72,
+    "duration_prob": 71,
     "raw_fighter_a": "Geoff Neal",
     "raw_fighter_b": "Chris Curtis",
     "rounds": 3,
@@ -39,13 +39,13 @@
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a></strong> llega a este combate con un récord total de carrera de 16-8-0, pero su presente reciente es más complicado de lo que esa cifra sugiere: en los últimos 36 meses acumula un 1-3-0 en 4 peleas, con tres derrotas que pesan en su historial inmediato. Sin ranking oficial en el top 15, <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a> necesita una actuación convincente para frenar la racha negativa y reencontrar el nivel que lo hizo conocido como un peleador físico y explosivo en la distancia media.\nDel otro lado, <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Curtis+%28Action-Man%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Curtis</a></strong> acumula un récord total de carrera de 32-13-0 (con 1 no contest), una trayectoria mucho más extensa. Tampoco figura en el ranking del top 15, y su tramo reciente tampoco ha sido sencillo: 2-3-0 en 5 peleas durante los últimos 36 meses, con tres derrotas en ese lapso. Lo que separa a ambos en el radar es la faceta de control: <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a> domina ese apartado con un 96/100 frente a un discreto 7/100 de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Curtis+%28Action-Man%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Curtis</a>, además de una amenaza de finalización que el radar marca en el máximo, 100/100, muy por encima del 0/100 de su rival. En el golpeo, ambos se mueven en rangos similares —52 ofensivo para <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a> contra 51 para <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Curtis+%28Action-Man%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Curtis</a>—, lo que apunta a un intercambio parejo en el centro del octágono, aunque <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Curtis+%28Action-Man%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Curtis</a> asoma una leve ventaja en el golpeo defensivo (55 frente a 50)."
+      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a></strong> llega a este combate sin ranking oficial en el top 15, con un récord total de carrera de 16-8-0, aunque su tramo reciente preocupa: en los últimos 36 meses acumula un modesto 1-3-0 en 4 peleas, incluyendo tres derrotas. Aun así, el radar destaca su capacidad de control, con un valor de 96 sobre 100, y una amenaza de finalización que toca el máximo de 100, dos métricas que explican por qué sigue siendo el nombre a vigilar en este cruce de peso wélter.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chris+Curtis+%28Action-Man%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chris Curtis</a></strong>, también fuera del top 15, exhibe un récord total de carrera de 32-13-0 (con 1 NC), y en los últimos 36 meses su forma es de 2-3-0 en 5 peleas, con tres derrotas en ese tramo. Su golpeo defensivo (55) es ligeramente superior al de su rival, pero su control (7) y su nula amenaza de finalización (0) contrastan de forma marcada con lo que ofrece <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a> en esos renglones. El golpeo ofensivo está prácticamente parejo entre ambos (52 contra 51), por lo que el combate podría definirse en el terreno del control y la capacidad de cerrar el show antes del límite."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a></strong> entra con ligera ventaja en las encuestas del radar.\nEl control de octágono marca la diferencia: 96/100 frente a un 7/100 del rival.\nEl <strong>KO/TKO</strong> aparece como la vía más probable para cerrar este combate."
+      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a></strong> parte como favorito con ligera ventaja en el radar.\nEl control y la amenaza de finalización inclinan la balanza a su lado.\nEl <strong>KO/TKO</strong> aparece como la vía de cierre más probable del combate."
     ],
     "fight_conclusions": [
-      "El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a> con un 52% de probabilidad. Dada la disparidad en control y amenaza de finalización que muestra el radar, la pelea tiene todos los ingredientes para resolverse antes de la distancia. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+      "Ambos llegan con formas recientes irregulares, lo que añade incertidumbre a un duelo parejo en el golpeo. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Geoff+Neal+%28Handz+of+Steel%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Geoff Neal</a> con un 54% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
     ],
     "conclusion": ""
   }
