@@ -9,43 +9,59 @@
     "confidence": 56,
     "band": "medium",
     "stats": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 41,
+      "STR_DEF": 68,
+      "TD_OFF": 55,
+      "TD_DEF": 53,
+      "CTRL": 51,
+      "FIN_THREAT": 33
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
+      "STR_OFF": 31,
+      "STR_DEF": 43,
+      "TD_OFF": 0,
+      "TD_DEF": 63,
+      "CTRL": 41,
       "FIN_THREAT": 0
     },
+    "iq_a": [
+      58,
+      25,
+      85,
+      78,
+      57,
+      30
+    ],
+    "iq_b": [
+      36,
+      5,
+      78,
+      24,
+      34,
+      35
+    ],
     "method": "SUMISIÓN",
     "method_prob": 47,
     "duration": "OVER 1.5 rounds",
     "duration_prob": 68,
-    "raw_fighter_a": "Alden Coria",
-    "raw_fighter_b": "Michael Aljarouj",
+    "raw_fighter_a": "Alden Coria (Cobra)",
+    "raw_fighter_b": "Michael Aljarouj (The Soldier)",
     "rounds": 3,
     "has_prediction": true,
     "card_label": "COMBATE",
     "is_women": false,
-    "division": ""
+    "division": "Flyweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\nEste combate en peso mosca enfrenta a dos peleadores sin ranking oficial en el top 15, ambos con un récord total de carrera de 13-4-0, aunque con contextos recientes distintos. <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Alden+Coria+%28Cobra%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Alden Coria</a></strong> llega con un registro de 3-1-0 en sus últimos 36 meses (4 peleas), una racha que incluye una derrota reciente el 03-10-2026, pero que también muestra consistencia con tres victorias en ese mismo tramo. <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Michael+Aljarouj+%28The+Soldier%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Michael Aljarouj</a></strong>, por su parte, presenta un 0-1-0 en los últimos 36 meses en una sola pelea, cayendo el 05-09-2026, su única referencia reciente disponible.\nEn el plano estadístico, <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Alden+Coria+%28Cobra%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Alden Coria</a> se apoya en una defensa de golpeo sólida (68 sobre 100) y un derribo ofensivo notable (55), además de un control que se sitúa en 51. <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Michael+Aljarouj+%28The+Soldier%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Michael Aljarouj</a>, en cambio, muestra números más discretos: golpeo ofensivo de 31, defensa de golpeo de 43 y una ausencia total de derribo ofensivo, aunque compensa parcialmente con una defensa de derribo de 63. Esa diferencia en el aspecto ofensivo y en el terreno podría ser la clave para que <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Alden+Coria+%28Cobra%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Alden Coria</a> imponga el ritmo del enfrentamiento a lo largo de las tres rondas pactadas."
+      "(COMBATE):\n<strong>Alden Coria</strong>, fuera del top 15 del peso mosca, acumula un récord total de carrera de 13-4-0 (1 NC) y llega con un tramo reciente de 3-1-0 en sus últimas 4 peleas, en los últimos 36 meses, incluyendo una derrota el 03-10-2026. Su contraparte, <strong>Michael Aljarouj</strong>, también fuera del top 15, presenta un récord total de carrera idéntico en cifras generales, 13-4-0 (2 NC), pero su forma reciente es mucho más escasa: apenas 0-1-0 en una sola pelea dentro de los últimos 36 meses, tras caer el 05-09-2026.\nEl radar expone una brecha clara en el terreno del control: Alden Coria domina con un 51 frente al 41 de Michael Aljarouj, y su derribo ofensivo (55) contrasta con el 0 de su rival en esa misma métrica, lo que sugiere que Alden Coria podría imponer el ritmo si logra llevar la pelea al suelo. En defensa, Michael Aljarouj compensa parte de esa desventaja con un derribo defensivo de 63 por el 53 de Alden Coria, aunque su golpeo ofensivo (31) y defensivo (43) quedan por debajo de los números de Alden Coria (41 y 68 respectivamente). La amenaza de finalización también favorece claramente a Alden Coria, con 33 frente a un 0 en Michael Aljarouj, un dato que respalda la vía de sumisión como el desenlace más probable del enfrentamiento, a disputarse en 3 rondas."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Alden+Coria+%28Cobra%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Alden Coria</a></strong> entra como favorito con un <strong>56%</strong> de probabilidad según el radar.\nLa defensa de golpeo (68) y el control de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Alden+Coria+%28Cobra%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Alden Coria</a> marcan una ventaja clara sobre el terreno.\nLa vía de finalización más probable es la <strong>sumisión</strong>, sin importar quién la ejecute."
+      "<strong>Alden Coria</strong> llega como favorito con una ligera ventaja en el radar.\nSu control en el octágono (51) y derribo ofensivo (55) marcan la diferencia frente a un rival más limitado en ese plano.\nEl método más probable para resolver este duelo divisional es la <strong>sumisión</strong>."
     ],
     "fight_conclusions": [
-      "El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Alden+Coria+%28Cobra%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Alden Coria</a> con un 56% de probabilidad. Por separado, el método más probable de finalización es sumisión, independientemente de quién gane."
+      "El radar favorece a Alden Coria con un 56% de probabilidad. Por separado, el método más probable de finalización es la sumisión, independientemente de quién gane."
     ],
     "conclusion": ""
   }

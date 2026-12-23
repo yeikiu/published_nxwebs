@@ -9,43 +9,59 @@
     "confidence": 65,
     "band": "medium",
     "stats": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
+      "STR_OFF": 53,
+      "STR_DEF": 63,
       "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
+      "TD_DEF": 60,
+      "CTRL": 34,
       "FIN_THREAT": 0
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 42,
+      "STR_DEF": 72,
+      "TD_OFF": 0,
+      "TD_DEF": 100,
+      "CTRL": 47,
+      "FIN_THREAT": 75
     },
+    "iq_a": [
+      64,
+      10,
+      85,
+      60,
+      65,
+      62
+    ],
+    "iq_b": [
+      84,
+      27,
+      85,
+      43,
+      70,
+      60
+    ],
     "method": "KO / TKO",
     "method_prob": 72,
     "duration": "",
     "duration_prob": 0,
-    "raw_fighter_a": "Yair Rodriguez",
-    "raw_fighter_b": "Steve Garcia",
-    "rounds": 3,
+    "raw_fighter_a": "Yair Rodriguez (El Pantera)",
+    "raw_fighter_b": "Steve Garcia (Mean Machine)",
+    "rounds": 5,
     "has_prediction": true,
     "card_label": "MAIN EVENT",
     "is_women": false,
-    "division": ""
+    "division": "Featherweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(MAIN EVENT):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Yair+Rodriguez+%28El+Pantera%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Yair Rodriguez</a></strong>, <strong>#8 del ranking peso pluma</strong>, llega a este combate estelar con un récord total de carrera de 21-6-0 (1 NC), una trayectoria extensa que incluye momentos de gran nivel en la división. Sin embargo, en los últimos 36 meses su forma es más irregular: 1-1-0 en apenas 2 peleas, con una derrota en febrero de 2024 y una victoria en abril de 2025 que le devolvió algo de impulso. Su golpeo defensivo (63) y su derribo defensivo (60) son las piezas que sostienen su propuesta, aunque su control (34) queda por debajo del de su rival.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Steve+Garcia+%28Mean+Machine%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Steve Garcia</a></strong>, <strong>#10 del ranking peso pluma</strong>, acumula un récord total de carrera de 19-6-0 y atraviesa un tramo reciente mucho más sólido: 4-1-0 en sus últimas 5 peleas, con cuatro victorias consecutivas entre julio de 2024 y noviembre de 2025 antes de caer en junio de 2026. Lo que más llama la atención en su perfil es la amenaza de finalización (75), muy por encima de la de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Yair+Rodriguez+%28El+Pantera%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Yair Rodriguez</a>, respaldada por un derribo defensivo perfecto (100) que le permite mantener los intercambios de pie, terreno donde su golpeo ofensivo (42) busca capitalizar los errores del rival. La pelea está programada a 5 asaltos, lo que le da margen para imponer ese desgaste progresivo."
+      "(MAIN EVENT):\n<strong>Yair Rodriguez</strong>, <strong>#8 del ranking peso pluma</strong>, llega a este duelo estelar con un récord total de carrera de 21-6-0 (1 NC), aunque en los últimos 36 meses su forma reciente es más irregular: 1-1-0 en apenas 2 peleas, con una derrota el 24-02-2024 y una victoria más reciente el 12-04-2025. Su golpeo defensivo (63) y su derribo defensivo (60) sostienen una base sólida, pero su control (34) y una amenaza de finalización de apenas 0 pintan un perfil que depende más del volumen que del cierre definitivo.\nDel otro lado, <strong>Steve Garcia</strong>, <strong>#10 del ranking peso pluma</strong>, presenta un récord total de carrera de 19-6-0 y una forma reciente notablemente mejor: 4-1-0 en 5 peleas durante los últimos 36 meses, con la única derrota llegando el 14-06-2026 tras encadenar varias victorias previas. Lo que más destaca del radar es su derribo defensivo de 100 y una amenaza de finalización de 75, cifras que sugieren un peleador capaz de imponerse en los momentos decisivos del combate. Su golpeo defensivo (72) también supera al de Yair Rodriguez, dándole un margen interesante en los intercambios a cinco rondas."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Steve+Garcia+%28Mean+Machine%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Steve Garcia</a></strong> llega como favorito claro en este duelo divisional de peso pluma.\nEl <strong>KO/TKO</strong> se perfila como la vía más probable para cerrar el enfrentamiento.\n<a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Yair+Rodriguez+%28El+Pantera%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Yair Rodriguez</a> busca revertir la lectura con su golpeo defensivo y su experiencia en los cinco asaltos."
+      "<strong>Steve Garcia</strong> llega como favorito con ventaja clara según el radar.\n<strong>Yair Rodriguez</strong> arrastra una racha irregular en los últimos 36 meses.\nEl <strong>KO/TKO</strong> se perfila como la vía más probable de cierre."
     ],
     "fight_conclusions": [
-      "Este enfrentamiento entre dos contendientes del peso pluma promete ritmo alto desde el primer asalto. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Steve+Garcia+%28Mean+Machine%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Steve Garcia</a> con un 65% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+      "El radar favorece a Steve Garcia con un 65% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
     ],
     "conclusion": ""
   }

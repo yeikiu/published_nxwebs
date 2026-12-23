@@ -9,43 +9,59 @@
     "confidence": 69,
     "band": "medium",
     "stats": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 64,
+      "STR_DEF": 59,
+      "TD_OFF": 0,
+      "TD_DEF": 85,
+      "CTRL": 44,
+      "FIN_THREAT": 25
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 47,
+      "STR_DEF": 53,
+      "TD_OFF": 0,
+      "TD_DEF": 44,
+      "CTRL": 21,
+      "FIN_THREAT": 75
     },
+    "iq_a": [
+      85,
+      47,
+      85,
+      45,
+      70,
+      61
+    ],
+    "iq_b": [
+      58,
+      27,
+      85,
+      28,
+      61,
+      60
+    ],
     "method": "KO / TKO",
     "method_prob": 45,
     "duration": "OVER 1.5 rounds",
     "duration_prob": 56,
-    "raw_fighter_a": "Chidi Njokuani",
-    "raw_fighter_b": "Ignacio Bahamondes",
+    "raw_fighter_a": "Chidi Njokuani (Bang Bang)",
+    "raw_fighter_b": "Ignacio Bahamondes (La Jaula)",
     "rounds": 3,
     "has_prediction": true,
     "card_label": "COMBATE",
     "is_women": false,
-    "division": ""
+    "division": "Welterweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chidi+Njokuani+%28Bang+Bang%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chidi Njokuani</a></strong>, fuera del top 15 de peso wélter, acumula un récord total de carrera de 26-12-0 (1 NC), mientras que en los últimos 36 meses su forma reciente marca 4-2-0 en 6 peleas, con dos derrotas que no deben pasarse por alto. Su golpeo ofensivo de 64 y un llamativo derribo defensivo de 85 lo perfilan como un peleador difícil de dominar en el plano físico, aunque su amenaza de finalización se queda en apenas 25, lo que sugiere que depende más de la contención que de la agresión final.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ignacio+Bahamondes+%28La+Jaula%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ignacio Bahamondes</a></strong>, también fuera del top 15 de la división, presenta un récord total de carrera de 18-7-0 y una forma reciente idéntica en volumen: 4-2-0 en sus últimas 6 peleas, también con dos derrotas en ese tramo. Lo que distingue a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ignacio+Bahamondes+%28La+Jaula%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ignacio Bahamondes</a> es su amenaza de finalización de 75, muy por encima de la de su rival, respaldada por un golpeo ofensivo de 47 y defensivo de 53. Este combate, pactado a 3 rondas, se perfila como un choque entre la solidez defensiva de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chidi+Njokuani+%28Bang+Bang%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chidi Njokuani</a> y la capacidad de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ignacio+Bahamondes+%28La+Jaula%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ignacio Bahamondes</a> para generar momentos decisivos."
+      "(COMBATE):\n<strong>Chidi Njokuani</strong>, sin ranking oficial en el top 15 de peso wélter, acumula un récord total de carrera de 26-12-0 (1 NC) y llega con un 4-2-0 en los últimos 36 meses repartido en 6 peleas, un tramo que incluye 2 derrotas recientes. Su mayor fortaleza está en el apartado defensivo: un derribo defensivo de 85/100 lo convierte en un rival difícil de llevar al suelo, aunque su amenaza de finalización se queda en apenas 25/100, lo que sugiere un estilo más conservador y basado en sobrevivir intercambios que en buscar el cierre anticipado.\n<strong>Ignacio Bahamondes</strong>, también fuera del top 15 de la división, presenta un récord total de carrera de 18-7-0 y un idéntico 4-2-0 en 6 peleas durante los últimos 36 meses, con 2 derrotas en ese tramo. Lo que lo distingue es su amenaza de finalización de 75/100, muy por encima de la de su rival, aunque su derribo defensivo (44/100) y su control (21/100) muestran una vulnerabilidad si el combate se alarga o se traslada al suelo. El radar favorece a Ignacio Bahamondes con un 69% de probabilidad, apoyado en su capacidad de generar momentos de peligro real en los 3 asaltos pactados."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ignacio+Bahamondes+%28La+Jaula%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ignacio Bahamondes</a></strong> llega como favorito con un 69% de probabilidad según el radar.\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Chidi+Njokuani+%28Bang+Bang%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Chidi Njokuani</a></strong> impone un derribo defensivo sólido (85/100) que podría neutralizar los intercambios.\nEl <strong>KO/TKO</strong> se perfila como la vía más probable de finalización, sin importar quién gane."
+      "<strong>Ignacio Bahamondes</strong> llega como favorito claro en este duelo de peso wélter.\nSu amenaza de finalización (<strong>75/100</strong>) marca la diferencia frente al control defensivo de <strong>Chidi Njokuani</strong>.\nEl <strong>KO/TKO</strong> aparece como la vía más probable para cerrar el combate."
     ],
     "fight_conclusions": [
-      "Ambos llegan con rachas recientes similares en el papel, pero el radar inclina la balanza hacia la amenaza ofensiva de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ignacio+Bahamondes+%28La+Jaula%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ignacio Bahamondes</a>. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Ignacio+Bahamondes+%28La+Jaula%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Ignacio Bahamondes</a> con un 69% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+      "Ambos llegan con rachas similares en los últimos tres años, pero la diferencia en amenaza de finalización inclina la balanza. El radar favorece a Ignacio Bahamondes con un 69% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
     ],
     "conclusion": ""
   }

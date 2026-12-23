@@ -9,43 +9,59 @@
     "confidence": 68,
     "band": "medium",
     "stats": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
+      "STR_OFF": 44,
+      "STR_DEF": 36,
+      "TD_OFF": 45,
+      "TD_DEF": 77,
+      "CTRL": 5,
       "FIN_THREAT": 0
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 40,
+      "STR_DEF": 25,
+      "TD_OFF": 20,
+      "TD_DEF": 85,
+      "CTRL": 43,
+      "FIN_THREAT": 100
     },
+    "iq_a": [
+      39,
+      5,
+      53,
+      35,
+      74,
+      35
+    ],
+    "iq_b": [
+      28,
+      40,
+      50,
+      32,
+      46,
+      30
+    ],
     "method": "",
     "method_prob": 0,
     "duration": "OVER 1.5 rounds",
     "duration_prob": 58,
-    "raw_fighter_a": "John Garza",
+    "raw_fighter_a": "John Garza (Mowgli)",
     "raw_fighter_b": "Toshiomi Kazama",
     "rounds": 3,
     "has_prediction": true,
     "card_label": "COMBATE",
     "is_women": false,
-    "division": ""
+    "division": "Bantamweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a></strong> llega a este combate con un récord total de carrera de 6-2-0, aunque en los últimos 36 meses muestra una forma irregular: 0-1-0 en apenas una pelea, con una derrota el 11-07-2026 que pesa sobre su historial reciente. Del otro lado, <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Toshiomi+Kazama\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Toshiomi Kazama</a></strong> presenta un récord total de carrera de 11-5-0, con un tramo de 36 meses de 1-1-0 en dos peleas, cayendo el 09-08-2025 y recuperándose con una victoria el 10-08-2024. Ninguno de los dos cuenta con ranking oficial en el top 15 de la división peso gallo, lo que convierte este enfrentamiento en una oportunidad clave para que cualquiera de los dos empiece a escalar en la clasificación.\nEn el terreno estadístico, <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a> se apoya en un sólido derribo defensivo de 77/100, una herramienta que podría ser determinante ante la amenaza de finalización de 100/100 que exhibe <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Toshiomi+Kazama\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Toshiomi Kazama</a>, el dato más llamativo de todo el combate. Sin embargo, el control de 43/100 de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Toshiomi+Kazama\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Toshiomi Kazama</a> contrasta con el modesto 5/100 de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a> en esa misma métrica, sugiriendo que si la pelea se traslada al suelo por tiempo prolongado, el panorama podría complicarse para <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a>. En el striking, ambos muestran cifras similares en golpeo ofensivo (44 contra 40), aunque <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a> luce algo más sólido en defensa (36 frente a 25), lo que podría inclinar los intercambios de pie a su favor."
+      "(COMBATE):\n<strong>John Garza</strong> llega a este combate sin ranking oficial en el top 15 de la división peso gallo, con un récord total de carrera de 6-2-0. Su tramo más reciente, sin embargo, pinta un panorama más complicado: en los últimos 36 meses acumula 0-1-0 en una sola pelea, con una derrota el 11-07-2026 que pesa sobre su forma actual.\nDel otro lado, <strong>Toshiomi Kazama</strong>, también fuera del top 15, presenta un récord total de carrera de 11-5-0, con mayor volumen de actividad profesional que su rival. En los últimos 36 meses su forma es de 1-1-0 en dos peleas, con una derrota el 09-08-2025 y una victoria el 10-08-2024.\nEl radar dibuja estilos opuestos. John Garza domina en el derribo defensivo con un 77, acompañado de un derribo ofensivo de 45, lo que sugiere capacidad tanto para imponer su ritmo como para neutralizar los intentos de llevarlo al suelo. Toshiomi Kazama, en cambio, exhibe una amenaza de finalización de 100 y un control de 43, cifras que lo convierten en un peligro constante una vez que logra posición dominante, aunque su derribo ofensivo (20) y golpeo defensivo (25) quedan por debajo de los de su rival."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a></strong> llega como favorito claro con un <strong>68%</strong> de probabilidad a su favor.\nSu <strong>derribo defensivo de 77/100</strong> podría neutralizar los intentos de control de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Toshiomi+Kazama\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Toshiomi Kazama</a> en el octágono.\nEl método de finalización no se perfila con claridad, por lo que esta podría ser una pelea que llegue a los límites de las <strong>3 rondas</strong>."
+      "<strong>John Garza</strong> llega como favorito con 68% de probabilidad en el radar.\nSu control en el suelo (77/100 en derribo defensivo) marca la diferencia frente a la amenaza de finalización de Toshiomi Kazama.\nEl desenlace más probable queda abierto: el radar no marca una vía de finalización clara para este combate."
     ],
     "fight_conclusions": [
-      "Este duelo divisional en peso gallo promete ser parejo en estadística pero con una lectura clara del radar. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=John+Garza+%28Mowgli%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">John Garza</a> con un 68% de probabilidad. Por separado, el método más probable de finalización no está claramente definido, independientemente de quién gane, por lo que no se descarta que el combate se resuelva en la tarjeta de los jueces tras las 3 rondas pactadas."
+      "El radar favorece a John Garza con un 68% de probabilidad. Por separado, el método más probable de finalización no queda definido con claridad en los datos, independientemente de quién gane, por lo que el combate podría depender de la gestión de la distancia y el control durante las tres rondas pactadas."
     ],
     "conclusion": ""
   }

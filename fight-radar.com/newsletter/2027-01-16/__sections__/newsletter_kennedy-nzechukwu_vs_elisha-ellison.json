@@ -9,43 +9,59 @@
     "confidence": 61,
     "band": "medium",
     "stats": {
-      "STR_OFF": 50,
+      "STR_OFF": 47,
       "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "TD_OFF": 0,
+      "TD_DEF": 80,
+      "CTRL": 36,
+      "FIN_THREAT": 100
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
+      "STR_OFF": 38,
+      "STR_DEF": 34,
+      "TD_OFF": 0,
+      "TD_DEF": 100,
+      "CTRL": 25,
       "FIN_THREAT": 0
     },
+    "iq_a": [
+      55,
+      8,
+      85,
+      20,
+      67,
+      30
+    ],
+    "iq_b": [
+      45,
+      5,
+      81,
+      32,
+      58,
+      30
+    ],
     "method": "KO / TKO",
     "method_prob": 61,
     "duration": "",
     "duration_prob": 0,
-    "raw_fighter_a": "Kennedy Nzechukwu",
-    "raw_fighter_b": "Elisha Ellison",
+    "raw_fighter_a": "Kennedy Nzechukwu (Chosen)",
+    "raw_fighter_b": "Elisha Ellison (The Snack Panther)",
     "rounds": 3,
     "has_prediction": true,
     "card_label": "COMBATE",
     "is_women": false,
-    "division": ""
+    "division": "Heavyweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Kennedy+Nzechukwu+%28Chosen%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Kennedy Nzechukwu</a></strong>, sin ranking oficial en el top 15 del peso pesado, acumula un récord total de carrera de 14-7-1, aunque su tramo reciente preocupa: en los últimos 36 meses exhibe un registro de 2-3-1 en 6 peleas, con tres derrotas y un empate que no pueden pasarse por alto. Aun así, su amenaza de finalización marca un contundente 100 en el radar, una cifra que contrasta con su derribo ofensivo nulo y un control de apenas 36.\nDel otro lado, <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Elisha+Ellison+%28The+Snack+Panther%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Elisha Ellison</a></strong> también aparece sin ranking oficial en el top 15, con un récord total de carrera de 5-3-0. Su presente es aún más complicado: 0-2-0 en sus últimas 2 peleas, sin victorias en ese tramo. Su fortaleza más clara es la defensa de derribo, con un pleno 100 en el radar, pero su golpeo ofensivo (38) y defensivo (34) quedan por debajo de los de su rival. A tres asaltos de duración, ninguno de los dos llega con margen para errores prolongados."
+      "(COMBATE):\n<strong>Kennedy Nzechukwu</strong> llega a este combate sin ranking oficial en el top 15, con un récord total de carrera de 14-7-1. Sin embargo, su tramo más reciente no ha sido sencillo: en los últimos 36 meses acumula 2-3-1 en 6 peleas, un tramo que incluye tres derrotas y un empate, algo que conviene tener presente antes de proyectar demasiada confianza en su favoritismo.\nDel otro lado, <strong>Elisha Ellison</strong> también aparece sin ranking oficial en el top 15, con un récord total de 5-3-0. Su panorama reciente es igualmente complicado: 0-2-0 en sus últimas 2 peleas, sin victorias en ese tramo. En el plano estadístico, Kennedy Nzechukwu domina el apartado de amenaza de finalización con un dato de 100 frente al 0 de Elisha Ellison, mientras que en golpeo ofensivo (47 contra 38) y golpeo defensivo (50 contra 34) también muestra una ligera ventaja. Elisha Ellison, por su parte, exhibe un derribo defensivo sólido de 100, aunque sin aporte ofensivo en esa faceta (0). El combate está pactado a 3 rondas, por lo que cualquier definición deberá llegar dentro de ese límite."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Kennedy+Nzechukwu+%28Chosen%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Kennedy Nzechukwu</a></strong> llega como favorito claro en este duelo de peso pesado.\nNinguno de los dos exhibe un buen momento reciente, pero la defensa de derribo de ambos será clave.\nEl <strong>KO/TKO</strong> se perfila como la vía más probable para cerrar el combate."
+      "<strong>Kennedy Nzechukwu</strong> llega como <strong>favorito claro</strong> pese a un tramo reciente irregular.\nLa <strong>amenaza de finalización</strong> de Kennedy Nzechukwu alcanza un máximo de <strong>100</strong>, muy por encima de su rival.\nEl <strong>KO/TKO</strong> se perfila como la vía más probable para cerrar este duelo divisional."
     ],
     "fight_conclusions": [
-      "Entre dos peleadores que arrastran rachas negativas recientes, la amenaza de finalización se perfila como el factor decisivo. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Kennedy+Nzechukwu+%28Chosen%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Kennedy Nzechukwu</a> con un 61% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+      "El radar favorece a Kennedy Nzechukwu con un 61% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
     ],
     "conclusion": ""
   }

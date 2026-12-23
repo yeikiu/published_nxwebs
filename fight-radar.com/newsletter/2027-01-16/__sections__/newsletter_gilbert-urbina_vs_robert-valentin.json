@@ -9,43 +9,59 @@
     "confidence": 64,
     "band": "medium",
     "stats": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 53,
+      "STR_DEF": 48,
+      "TD_OFF": 0,
+      "TD_DEF": 85,
+      "CTRL": 76,
+      "FIN_THREAT": 100
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 55,
+      "STR_DEF": 33,
+      "TD_OFF": 67,
+      "TD_DEF": 52,
+      "CTRL": 25,
+      "FIN_THREAT": 100
     },
+    "iq_a": [
+      43,
+      8,
+      50,
+      38,
+      74,
+      33
+    ],
+    "iq_b": [
+      37,
+      11,
+      85,
+      40,
+      27,
+      34
+    ],
     "method": "KO / TKO",
     "method_prob": 41,
     "duration": "UNDER 1.5 rounds",
     "duration_prob": 63,
-    "raw_fighter_a": "Gilbert Urbina",
-    "raw_fighter_b": "Robert Valentin",
+    "raw_fighter_a": "Gilbert Urbina (The RGV Bad Boy)",
+    "raw_fighter_b": "Robert Valentin (Robzilla)",
     "rounds": 3,
     "has_prediction": true,
     "card_label": "COMBATE",
     "is_women": false,
-    "division": ""
+    "division": "Middleweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Gilbert+Urbina+%28The+RGV+Bad+Boy%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Gilbert Urbina</a></strong> llega a este combate sin ranking oficial en el top 15, con un récord total de carrera de 8-5-0. Su tramo reciente, sin embargo, pinta un panorama más complicado: en los últimos 36 meses acumula un 1-2-0 en tres peleas, con dos derrotas que no se pueden pasar por alto. Pese a esa racha irregular, el radar le reconoce una defensa de derribo sólida (85/100) y un control notable (76/100), además de una amenaza de finalización que toca el máximo (100/100).\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Robert+Valentin+%28Robzilla%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Robert Valentin</a></strong>, también fuera del top 15 de la división, presenta un récord total de carrera de 13-6-0 con un no-contest en su historial. En los últimos 36 meses su balance es de 2-3-0 en cinco peleas, con tres derrotas que marcan una tendencia reciente cuesta arriba. <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Robert+Valentin+%28Robzilla%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Robert Valentin</a> ofrece un perfil más ofensivo en el golpeo (55/100) y mayor iniciativa en el derribo (67/100), aunque su defensa de golpeo (33/100) y su control (25/100) quedan claramente por debajo de los de su rival. Ambos comparten una amenaza de finalización que el radar sitúa en el tope de la escala, lo que sugiere que este duelo tiene alto potencial de no llegar a las tarjetas en las <strong>3 rondas</strong> pactadas."
+      "(COMBATE):\n<strong>Gilbert Urbina</strong>, sin ranking oficial en el top 15, llega a este combate con un récord total de carrera de 8-5-0, aunque su tramo reciente complica el panorama: en los últimos 36 meses acumula un 1-2-0 en 3 peleas, con dos derrotas que pesan sobre su historial inmediato. Su mayor fortaleza pasa por el terreno defensivo, con un derribo defensivo de 76 y un control de 76, cifras que sugieren que puede neutralizar los intentos de su rival y dictar el ritmo desde la posición dominante cuando la pelea llega al suelo.\n<strong>Robert Valentin</strong>, también sin ranking oficial en el top 15, presenta un récord total de carrera de 13-6-0 (1 NC), pero su forma reciente tampoco ayuda: 2-3-0 en 5 peleas durante los últimos 36 meses, con tres derrotas en ese tramo. Robert Valentin ofrece más variedad ofensiva en el derribo (67 de derribo ofensivo) y un golpeo ofensivo ligeramente superior (55 frente a 53), pero su golpeo defensivo de 33 y un control de apenas 25 lo dejan expuesto si la pelea se alarga o si Gilbert Urbina logra imponer su presión. Ambos peleadores comparten una amenaza de finalización de 100, lo que anticipa un enfrentamiento con final abierto dentro de las 3 rondas pactadas."
     ],
     "quick_reads": [
-      "<a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Gilbert+Urbina+%28The+RGV+Bad+Boy%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Gilbert Urbina</a> llega como <strong>favorito claro</strong> en este duelo de peso medio.\nLa vía más probable para cerrar el enfrentamiento es por <strong>KO/TKO</strong>.\n<a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Robert+Valentin+%28Robzilla%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Robert Valentin</a> aporta volumen y presión pero arrastra un historial reciente adverso."
+      "<strong>Gilbert Urbina</strong> llega con favoritismo claro de cara a este duelo divisional.\nAmbos arrastran rachas negativas recientes, con más derrotas que victorias en los últimos tres años.\nEl <strong>KO/TKO</strong> aparece como la vía de finalización más probable, sin importar quién gane."
     ],
     "fight_conclusions": [
-      "El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Gilbert+Urbina+%28The+RGV+Bad+Boy%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Gilbert Urbina</a> con un 64% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
+      "Este duelo divisional entre dos peleadores que buscan reencauzar su racha reciente promete intensidad desde el inicio. El radar favorece a Gilbert Urbina con un 64% de probabilidad. Por separado, el método más probable de finalización es KO/TKO, independientemente de quién gane."
     ],
     "conclusion": ""
   }

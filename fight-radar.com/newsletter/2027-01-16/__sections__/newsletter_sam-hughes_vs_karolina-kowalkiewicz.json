@@ -9,43 +9,59 @@
     "confidence": 77,
     "band": "high",
     "stats": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
-      "FIN_THREAT": 0
+      "STR_OFF": 48,
+      "STR_DEF": 62,
+      "TD_OFF": 21,
+      "TD_DEF": 74,
+      "CTRL": 60,
+      "FIN_THREAT": 33
     },
     "stats_b": {
-      "STR_OFF": 50,
-      "STR_DEF": 50,
-      "TD_OFF": 50,
-      "TD_DEF": 0,
-      "CTRL": 0,
+      "STR_OFF": 40,
+      "STR_DEF": 45,
+      "TD_OFF": 14,
+      "TD_DEF": 78,
+      "CTRL": 11,
       "FIN_THREAT": 0
     },
+    "iq_a": [
+      39,
+      19,
+      80,
+      81,
+      68,
+      50
+    ],
+    "iq_b": [
+      20,
+      5,
+      74,
+      24,
+      53,
+      35
+    ],
     "method": "DECISIÓN",
     "method_prob": 61,
     "duration": "OVER 1.5 rounds",
     "duration_prob": 86,
-    "raw_fighter_a": "Sam Hughes",
+    "raw_fighter_a": "Sam Hughes (Sampage)",
     "raw_fighter_b": "Karolina Kowalkiewicz",
     "rounds": 3,
     "has_prediction": true,
     "card_label": "COMBATE",
-    "is_women": false,
-    "division": ""
+    "is_women": true,
+    "division": "Women's Strawweight"
   },
   "sections_es": {
     "intro": "",
     "breakdowns": [
-      "(COMBATE):\n<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Sam+Hughes+%28Sampage%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Sam Hughes</a></strong> llega a este combate sin ranking oficial en el top 15, con un récord total de carrera de <strong>11-7-0</strong>. En los últimos 36 meses su forma reciente es de <strong>3-2-0 en 5 peleas</strong>, un tramo con dos derrotas que conviene no pasar por alto, pero que también muestra capacidad de reponerse tras los reveses.\nDel otro lado, <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Karolina+Kowalkiewicz\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Karolina Kowalkiewicz</a></strong> también se presenta fuera del top 15, con un récord total de carrera de <strong>16-10-0</strong>. Su dato más preocupante es la forma reciente: <strong>0-3-0 en 3 peleas</strong> en los últimos 36 meses, una racha de tres derrotas consecutivas que pesa en el análisis del radar.\nEstadísticamente, <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Sam+Hughes+%28Sampage%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Sam Hughes</a> se apoya en una defensa de derribo de <strong>74/100</strong> y un control de <strong>60/100</strong>, números que contrastan con el control de apenas <strong>11/100</strong> de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Karolina+Kowalkiewicz\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Karolina Kowalkiewicz</a>. El golpeo ofensivo favorece ligeramente a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Sam+Hughes+%28Sampage%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Sam Hughes</a> (<strong>48</strong> frente a <strong>40</strong>), aunque ambas muestran una defensa de derribo sólida (74 y 78 respectivamente), lo que sugiere que esta pelea podría transitar varios tramos en el suelo sin finalizaciones claras. La amenaza de finalización de <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Karolina+Kowalkiewicz\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Karolina Kowalkiewicz</a>, en <strong>0/100</strong>, refuerza la idea de que el desenlace podría extenderse hasta las tarjetas."
+      "(COMBATE):\n<strong>Sam Hughes</strong>, fuera del top 15 del peso paja femenino, llega a este duelo con un récord total de carrera de 11-7-0. En los últimos 3 años su forma es de 3-2-0 en 5 peleas, incluyendo 2 derrotas recientes que conviene no perder de vista pese a su condición de favorita. Su perfil en el radar la muestra sólida en el control (60/100) y con una defensa de derribos notable (74/100), aunque su amenaza de finalización se mantiene moderada (33/100).\n<strong>Karolina Kowalkiewicz</strong>, también sin ranking oficial en el top 15, acumula un récord total de carrera de 16-10-0, pero su tramo reciente preocupa: 0-3-0 en sus últimas 3 peleas, sin ninguna victoria en ese lapso. Sus números en el radar reflejan esa dificultad actual, con un control de apenas 11/100 y nula amenaza de finalización (0/100), aunque conserva una defensa de derribos alta (78/100) que podría mantenerla en pie durante los tres asaltos. La diferencia en el golpeo ofensivo (48 contra 40) también se inclina hacia Sam Hughes."
     ],
     "quick_reads": [
-      "<strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Sam+Hughes+%28Sampage%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Sam Hughes</a></strong> llega como favorita con un <strong>77% de probabilidad</strong> a su favor.\nLa defensa de derribo propia (<strong>74/100</strong>) marca una ventaja decisiva sobre el ataque de suelo de <strong><a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Karolina+Kowalkiewicz\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Karolina Kowalkiewicz</a></strong>.\nEl camino más probable hacia el desenlace es la <strong>decisión</strong>, sin importar quién se lleve la mano en alto."
+      "<strong>Sam Hughes</strong> llega como favorita clara ante Karolina Kowalkiewicz en el peso paja femenino.\nLa diferencia en <strong>control</strong> (60 frente a 11) marca la ventaja estadística decisiva de esta pelea.\nEl desenlace más probable apunta a una <strong>decisión</strong> tras tres asaltos completos."
     ],
     "fight_conclusions": [
-      "Con una forma reciente más sólida y mejores números defensivos en el suelo, el panorama estadístico se inclina claramente de un lado. El radar favorece a <a href=\"https://fight-radar.com/#/es/data-center/fighter-details?fighter=Sam+Hughes+%28Sampage%29\" class=\"fighter-link\" target=\"_blank\" rel=\"noopener\">Sam Hughes</a> con un 77% de probabilidad. Por separado, el método más probable de finalización es decisión, independientemente de quién gane."
+      "Con ventajas claras en control y golpeo, el panorama estadístico favorece a una de las dos de forma contundente. El radar favorece a Sam Hughes con un 77% de probabilidad. Por separado, el método más probable de finalización es decisión, independientemente de quién gane."
     ],
     "conclusion": ""
   }
